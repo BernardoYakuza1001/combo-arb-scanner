@@ -22,7 +22,7 @@
  {
   "q": "Predict.fun FDV above $400M one day after launch?",
   "cid": "0x44af70916025f6ee9183cbdb77bcea14ee54e5534b0820d2df7934d1cadeb167",
-  "reward": 0.002856517309312409,
+  "reward": 0.00503085821316071,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -32,7 +32,7 @@
  {
   "q": "Will Rapha\u00ebl Glucksmann be on the ballot for the 2027 French presidential election?",
   "cid": "0x7e5a574615c94e01e4ac3279b2d4b25c8d3635bc1c622bcf73ce2a3c7407096f",
-  "reward": 0.0011358644410484932,
+  "reward": 0.0020824181419222374,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -42,7 +42,7 @@
  {
   "q": "Will Cory Booker announce a Presidential run before 2028?",
   "cid": "0x649016d647c3a2e0e97185c51da708afea376cd1f37634de6a31f1f2078b4c12",
-  "reward": 0.0006575231557232918,
+  "reward": 0.0012054591188260348,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -52,7 +52,7 @@
  {
   "q": "Will Jacob Fowler win the 2026-27 Calder Trophy?",
   "cid": "0x3953a1b2640f3af82e77390a4df00100db6ba86a3c59cb590ba26f64b90c261d",
-  "reward": 0.0013220876456409155,
+  "reward": 0.0023206365877128316,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -67,7 +67,13 @@
   "yes": 0.0,
   "no": 0.0,
   "merged": 0.0,
-  "fills": []
+  "fills": [
+   {
+    "ts": 1795895468.6485646,
+    "kind": "pause",
+    "mid": 0.305
+   }
+  ]
  },
  {
   "q": "Will Codex launch a token by December 31, 2026?",
@@ -108,7 +114,7 @@
  {
   "q": "Will New Mexico Lobos Win the 2026 Mountain West Championship?",
   "cid": "0x1946874936c419017969fb0495a36adf3a0385824177a791a976c11535a8036f",
-  "reward": 0.0,
+  "reward": 2.0708802762212206e-32,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
