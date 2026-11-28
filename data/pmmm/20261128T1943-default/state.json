@@ -22,7 +22,7 @@
  {
   "q": "Predict.fun FDV above $400M one day after launch?",
   "cid": "0x44af70916025f6ee9183cbdb77bcea14ee54e5534b0820d2df7934d1cadeb167",
-  "reward": 0.012596380576756156,
+  "reward": 0.01404025403081931,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -32,7 +32,7 @@
  {
   "q": "Will Rapha\u00ebl Glucksmann be on the ballot for the 2027 French presidential election?",
   "cid": "0x7e5a574615c94e01e4ac3279b2d4b25c8d3635bc1c622bcf73ce2a3c7407096f",
-  "reward": 0.005860758445178439,
+  "reward": 0.006801865641233368,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -42,7 +42,7 @@
  {
   "q": "Will Cory Booker announce a Presidential run before 2028?",
   "cid": "0x649016d647c3a2e0e97185c51da708afea376cd1f37634de6a31f1f2078b4c12",
-  "reward": 0.004315991217099854,
+  "reward": 0.005042712947530962,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -52,7 +52,7 @@
  {
   "q": "Will Jacob Fowler win the 2026-27 Calder Trophy?",
   "cid": "0x3953a1b2640f3af82e77390a4df00100db6ba86a3c59cb590ba26f64b90c261d",
-  "reward": 0.006512764625462245,
+  "reward": 0.007576068010946228,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -114,7 +114,7 @@
  {
   "q": "Will New Mexico Lobos Win the 2026 Mountain West Championship?",
   "cid": "0x1946874936c419017969fb0495a36adf3a0385824177a791a976c11535a8036f",
-  "reward": 0.005608939111343637,
+  "reward": 0.008282475078715537,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
