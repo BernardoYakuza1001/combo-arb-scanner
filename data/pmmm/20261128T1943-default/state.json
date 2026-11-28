@@ -22,7 +22,7 @@
  {
   "q": "Predict.fun FDV above $400M one day after launch?",
   "cid": "0x44af70916025f6ee9183cbdb77bcea14ee54e5534b0820d2df7934d1cadeb167",
-  "reward": 0.026874974014726754,
+  "reward": 0.028723667942519918,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -32,7 +32,7 @@
  {
   "q": "Will Rapha\u00ebl Glucksmann be on the ballot for the 2027 French presidential election?",
   "cid": "0x7e5a574615c94e01e4ac3279b2d4b25c8d3635bc1c622bcf73ce2a3c7407096f",
-  "reward": 0.015207508379648463,
+  "reward": 0.016140175375959954,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -42,7 +42,7 @@
  {
   "q": "Will Cory Booker announce a Presidential run before 2028?",
   "cid": "0x649016d647c3a2e0e97185c51da708afea376cd1f37634de6a31f1f2078b4c12",
-  "reward": 0.01116361270978993,
+  "reward": 0.012137133370547988,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -62,7 +62,7 @@
  {
   "q": "Will Ethereum hit $3k by December 31, 2027?",
   "cid": "0xe9a2b149c957c94f6728752bdd42dd703e017d0e4c43fb1ae54b64dad3944704",
-  "reward": 0.003083476527228892,
+  "reward": 0.003299823508680962,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -114,7 +114,7 @@
  {
   "q": "Will New Mexico Lobos Win the 2026 Mountain West Championship?",
   "cid": "0x1946874936c419017969fb0495a36adf3a0385824177a791a976c11535a8036f",
-  "reward": 0.01614558942933307,
+  "reward": 0.016792890884512773,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
