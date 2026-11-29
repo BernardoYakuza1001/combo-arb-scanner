@@ -43,7 +43,7 @@
  {
   "q": "Will Titan launch a token by December 31, 2027?",
   "cid": "0x63998dfe73af15351b85c125f78a9585af806a44f9b360849120f6a61227583c",
-  "reward": 0.048749503608512365,
+  "reward": 0.05091542536106358,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -69,7 +69,7 @@
  {
   "q": "Hotstuff FDV above $50M one day after launch?",
   "cid": "0x14f1e2b95cfaa1b7ffff6201f1994a854da2bef6a831593c5de124746c28848c",
-  "reward": 0.018552668190797653,
+  "reward": 0.019091168762913148,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -89,7 +89,7 @@
  {
   "q": "Will Hyperliquid hit $100 by September 30, 2027?",
   "cid": "0xa79e655fab0c7fbf5143b44ac59da165b7a65d77070fd7ab40ee0b8e2fd20c38",
-  "reward": 0.009729829355866542,
+  "reward": 0.009934440519825794,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -99,7 +99,7 @@
  {
   "q": "Will Manchester City finish in the top 4 of the 2026-27 English Premier League season?",
   "cid": "0x205b11ab2023eedf5b621208c05154c544676d0671ce7be17b0f98d2179a2ff3",
-  "reward": 0.02878569813524151,
+  "reward": 0.029825263976140406,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -125,7 +125,7 @@
  {
   "q": "Arc FDV above $7B one day after launch?",
   "cid": "0x40b58ffad74d4574627026c0a537b098814385c8942bf89812f9804517346e5c",
-  "reward": 0.04099436876487849,
+  "reward": 0.04115673693801999,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -145,7 +145,7 @@
  {
   "q": "Will Union Berlin be relegated from the 2026-27 Bundesliga?",
   "cid": "0x8760f5e3fd565cfadd07f95f0bb872f14aaef87c970941e632488fd00d504868",
-  "reward": 3.408082259387469e-31,
+  "reward": 3.4926432039998363e-31,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
