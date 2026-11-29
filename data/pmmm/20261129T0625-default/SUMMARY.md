@@ -1,4 +1,4 @@
-# PMMM paper run — 2026-11-29 06:26 UTC, 4.08 h
+# PMMM paper run — 2026-11-29 06:26 UTC, 4.17 h
 
 12 markets, $200 each ($2,400 total), quotes at 75% of max spread.
 
@@ -9,15 +9,15 @@ Worst case (all held shares sold at current best bids): trading P&L $+0.00, net 
 
 | Market | Pool $/d | Mid | Avg share | Scored min | Rewards $ | Fills | Merged sets | YES inv | NO inv | Trade P&L $ | Pauses | Tape trades (YES tok) / near mid / closest to my order |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| [Base FDV above $4B one day after launch?](https://polymarket.com/market/base-fdv-above-4b-one-day-after-launch-789) | 3 | 0.25 | 16.5% | 171/246 | 0.06 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
-| [Will Jon Ossoff win the South Carolina Democratic Presidenti](https://polymarket.com/market/will-jon-ossoff-win-the-south-carolina-democratic-presidential-primary-20260728190840246) | 2 | 0.195 | 19.2% | 199/246 | 0.05 | 0 | 0 | 0 | 0 | +0.00 | 1 / 0 stops | 1 (0) / 1 / - |
-| [Will Manchester City qualify for the 2027-28 UEFA Champions ](https://polymarket.com/market/will-manchester-city-qualify-for-the-2027-28-uefa-champions-league) | 4 | 0.28 | 13.1% | 160/246 | 0.05 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
-| [Will Georgia Bulldogs Win the 2026 SEC Championship?](https://polymarket.com/market/will-georgia-bulldogs-win-the-2026-sec-championship-20260731205008163) | 3 | 0.73 | 8.1% | 245/246 | 0.04 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 1 (1) / 1 / +3.0c |
-| [Will Chaos Labs launch a token by June 30, 2027?](https://polymarket.com/market/will-chaos-labs-launch-a-token-by-june-30-2027) | 3 | 0.21 | 8.0% | 216/246 | 0.04 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
-| [Hotstuff FDV above $50M one day after launch?](https://polymarket.com/market/hotstuff-fdv-above-50m-one-day-after-launch) | 5 | 0.195 | 14.6% | 67/246 | 0.03 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 4 (1) / 4 / - |
-| [Arc FDV above $500M one day after launch?](https://polymarket.com/market/arc-fdv-above-500m-one-day-after-launch) | 3 | 0.565 | 0.9% | 158/246 | 0.00 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
-| [Will Bijan Robinson have 8.5+ rushing touchdowns in the 2026](https://polymarket.com/market/bijan-robinson-8pt5-rushing-touchdowns-2026-27) | 4 | 0.665 | 0.0% | 246/246 | 0.00 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
-| [Will Ink launch a token by September 30, 2027?](https://polymarket.com/market/will-ink-launch-a-token-by-september-30-2027) | 3 | 0.715 | 0.0% | 0/246 | 0.00 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
-| [Will Russia enter Khatnie by December 31, 2026?](https://polymarket.com/market/will-russia-enter-khatnie-by-december-31-2026) | 4 | 0.125 | 0.0% | 0/246 | 0.00 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
-| [Will Eintracht Frankfurt qualify for the 2027-28 UEFA Europa](https://polymarket.com/market/will-eintracht-frankfurt-qualify-for-the-2027-28-uefa-europa-league) | 4 | 0.385 | 0.0% | 0/246 | 0.00 | 0 | 0 | 0 | 0 | +0.00 | 1 / 0 stops | 0 (0) / 0 / - |
-| [Will Codex launch a token by December 31, 2026?](https://polymarket.com/market/will-codex-launch-a-token-by-december-31-2026) | 3 | 0.34 | 0.0% | 0/246 | 0.00 | 0 | 0 | 0 | 0 | +0.00 | 1 / 0 stops | 0 (0) / 0 / - |
+| [Base FDV above $4B one day after launch?](https://polymarket.com/market/base-fdv-above-4b-one-day-after-launch-789) | 3 | 0.25 | 16.4% | 176/251 | 0.06 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
+| [Will Jon Ossoff win the South Carolina Democratic Presidenti](https://polymarket.com/market/will-jon-ossoff-win-the-south-carolina-democratic-presidential-primary-20260728190840246) | 2 | 0.2 | 19.3% | 204/251 | 0.05 | 0 | 0 | 0 | 0 | +0.00 | 1 / 0 stops | 1 (0) / 1 / - |
+| [Will Manchester City qualify for the 2027-28 UEFA Champions ](https://polymarket.com/market/will-manchester-city-qualify-for-the-2027-28-uefa-champions-league) | 4 | 0.28 | 13.1% | 160/251 | 0.05 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
+| [Will Georgia Bulldogs Win the 2026 SEC Championship?](https://polymarket.com/market/will-georgia-bulldogs-win-the-2026-sec-championship-20260731205008163) | 3 | 0.73 | 8.3% | 250/251 | 0.04 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 1 (1) / 1 / +3.0c |
+| [Will Chaos Labs launch a token by June 30, 2027?](https://polymarket.com/market/will-chaos-labs-launch-a-token-by-june-30-2027) | 3 | 0.21 | 7.9% | 221/251 | 0.04 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
+| [Hotstuff FDV above $50M one day after launch?](https://polymarket.com/market/hotstuff-fdv-above-50m-one-day-after-launch) | 5 | 0.195 | 14.6% | 67/251 | 0.03 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 4 (1) / 4 / - |
+| [Arc FDV above $500M one day after launch?](https://polymarket.com/market/arc-fdv-above-500m-one-day-after-launch) | 3 | 0.565 | 1.0% | 163/251 | 0.00 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
+| [Will Bijan Robinson have 8.5+ rushing touchdowns in the 2026](https://polymarket.com/market/bijan-robinson-8pt5-rushing-touchdowns-2026-27) | 4 | 0.665 | 0.0% | 251/251 | 0.00 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
+| [Will Ink launch a token by September 30, 2027?](https://polymarket.com/market/will-ink-launch-a-token-by-september-30-2027) | 3 | 0.715 | 0.0% | 0/251 | 0.00 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
+| [Will Russia enter Khatnie by December 31, 2026?](https://polymarket.com/market/will-russia-enter-khatnie-by-december-31-2026) | 4 | 0.125 | 0.0% | 0/251 | 0.00 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
+| [Will Eintracht Frankfurt qualify for the 2027-28 UEFA Europa](https://polymarket.com/market/will-eintracht-frankfurt-qualify-for-the-2027-28-uefa-europa-league) | 4 | 0.385 | 0.0% | 0/251 | 0.00 | 0 | 0 | 0 | 0 | +0.00 | 1 / 0 stops | 0 (0) / 0 / - |
+| [Will Codex launch a token by December 31, 2026?](https://polymarket.com/market/will-codex-launch-a-token-by-december-31-2026) | 3 | 0.34 | 0.0% | 0/251 | 0.00 | 0 | 0 | 0 | 0 | +0.00 | 1 / 0 stops | 0 (0) / 0 / - |
