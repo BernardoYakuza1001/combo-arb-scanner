@@ -1,39 +1,39 @@
-# Cross-venue perp funding — 2026-11-29 18:18 UTC
+# Cross-venue perp funding — 2026-11-30 00:48 UTC
 
 Short the perp on the high-funding venue, long the same coin's perp on the low one. Price-neutral; earns the funding difference.
 Net = funding over 7 days minus taker fees for open+close on both legs. 'Past 7d APR' = what the same pair actually paid over the last week.
 
 | Coin | Short on | Long on | Live APR | Past 7d APR | Net 7d (live) | Net 7d (past) | Price gap | Intervals h |
 |---|---|---|---|---|---|---|---|---|
-| ACE | hl | kucoin | 1462% | 617% | 27.82% | 11.63% | +2.50% | 1/1 |
-| EVAA | kucoin | gate | 1300% | 60% | 24.71% | 0.94% | +0.30% | 4/8 |
-| 哈基米 | bitget | gate | 943% | 54% | 17.86% | 0.82% | -0.25% | 4/4 |
-| ARC | kucoin | gate | 760% | 66% | 14.35% | 1.05% | +0.33% | 4/4 |
-| FIGHT | mexc | kucoin | 570% | 11% | 10.76% | 0.05% | +0.81% | 4/4 |
-| SKHY | gate | kucoin | 557% | 71% | 10.45% | 1.14% | +0.57% | 8/8 |
-| ZHIPUHKD | gate | bitget | 476% | 153% | 8.90% | 2.72% | -1.66% | 8/8 |
-| ME | gate | kucoin | 320% | 62% | 5.91% | 0.97% | +0.09% | 1/4 |
-| TLT | mexc | gate | 284% | 4% | 5.32% | -0.07% | +0.22% | 8/8 |
-| WCT | hl | gate | 285% | 36% | 5.27% | 0.51% | -0.28% | 1/8 |
-| MSTU | bitget | gate | 268% | 11% | 4.92% | -0.02% | -0.82% | 8/8 |
-| SNXX | bitget | gate | 255% | 26% | 4.67% | 0.27% | -0.14% | 8/8 |
-| HAJIMI | kucoin | mexc | 240% | 26% | 4.45% | 0.33% | +1.34% | 4/4 |
-| KORU | bitget | gate | 241% | 21% | 4.41% | 0.18% | -0.09% | 8/8 |
-| THE | kucoin | gate | 241% | 6% | 4.41% | -0.11% | +0.74% | 4/4 |
-| PIPPIN | mexc | kucoin | 231% | -37% | 4.28% | -0.87% | +0.19% | 4/4 |
-| ORCA | gate | bitget | 234% | -8% | 4.26% | -0.38% | +0.06% | 4/4 |
-| RIF | gate | kucoin | 212% | -6% | 3.85% | -0.33% | +0.26% | 4/4 |
-| SKUU | bitget | gate | 189% | 4% | 3.41% | -0.14% | -0.36% | 8/8 |
-| SOXS | gate | bitget | 181% | 23% | 3.25% | 0.22% | -0.12% | 8/8 |
-| MAVIA | mexc | kucoin | 177% | 15% | 3.24% | 0.12% | +0.32% | 4/4 |
-| BROCCOLIF3B | mexc | gate | 172% | -22% | 3.15% | -0.56% | +0.19% | 4/8 |
-| MOVE | kucoin | hl | 174% | -178% | 3.12% | -3.63% | +0.38% | 4/1 |
-| SOXL | bitget | gate | 174% | 23% | 3.11% | 0.23% | -0.05% | 8/8 |
-| ICNT | kucoin | gate | 173% | -10% | 3.09% | -0.40% | +0.22% | 4/8 |
-| ESP | kucoin | gate | 163% | 16% | 2.91% | 0.09% | -0.01% | 4/8 |
-| GRIFFAIN | bitget | hl | 161% | 41% | 2.88% | 0.57% | -0.15% | 4/1 |
-| YB | gate | mexc | 157% | 56% | 2.86% | 0.94% | -0.02% | 4/4 |
-| SOMI | mexc | gate | 153% | 7% | 2.79% | 0.00% | -0.62% | 4/4 |
-| WLFI | mexc | hl | 151% | 10% | 2.76% | 0.06% | +0.01% | 4/1 |
+| ACE | hl | mexc | 1179% | 1278% | 22.47% | 24.39% | +2.60% | 1/1 |
+| EUL | bitget | gate | 1050% | 2% | 19.92% | -0.18% | -0.35% | 4/4 |
+| SKHY | gate | kucoin | 872% | 99% | 16.50% | 1.68% | +0.80% | 8/8 |
+| EVAA | kucoin | bitget | 829% | 87% | 15.66% | 1.43% | +1.28% | 4/4 |
+| BLUR | gate | mexc | 769% | 73% | 14.61% | 1.26% | -0.48% | 1/1 |
+| ZHIPUHKD | gate | bitget | 548% | 174% | 10.28% | 3.12% | -1.22% | 8/8 |
+| AXIS | gate | mexc | 499% | 20% | 9.43% | 0.23% | -0.10% | 4/4 |
+| FIGHT | mexc | kucoin | 476% | 30% | 8.96% | 0.42% | +0.99% | 4/4 |
+| 哈基米 | bitget | gate | 451% | 97% | 8.43% | 1.64% | +0.35% | 4/4 |
+| YB | kucoin | mexc | 386% | 104% | 7.25% | 1.83% | -1.49% | 4/4 |
+| BAS | gate | kucoin | 339% | 17% | 6.29% | 0.11% | -0.22% | 4/4 |
+| CSOPSKHYNIX2L | mexc | kucoin | 330% | 26% | 6.18% | 0.35% | -0.05% | 4/8 |
+| BULLA | mexc | gate | 323% | 31% | 6.05% | 0.46% | +0.01% | 4/4 |
+| STO | gate | mexc | 304% | 5% | 5.69% | -0.05% | -0.43% | 4/4 |
+| BIGTIME | kucoin | gate | 299% | 544% | 5.51% | 10.21% | +0.15% | 4/1 |
+| FOGO | hl | kucoin | 283% | 12% | 5.22% | 0.01% | -1.13% | 1/4 |
+| WLFI | mexc | gate | 262% | 2% | 4.89% | -0.10% | -0.57% | 4/4 |
+| WCT | hl | gate | 263% | 41% | 4.86% | 0.60% | -0.13% | 1/8 |
+| GRVT | bitget | mexc | 260% | 17% | 4.83% | 0.17% | -0.18% | 4/4 |
+| UB | kucoin | mexc | 241% | 32% | 4.46% | 0.45% | -0.17% | 4/4 |
+| HAJIMI | kucoin | mexc | 233% | 47% | 4.30% | 0.73% | +1.38% | 4/4 |
+| SKDD | mexc | gate | 228% | -34% | 4.23% | -0.79% | +0.13% | 8/8 |
+| SPACE | gate | bitget | 223% | 8% | 4.05% | -0.07% | +0.64% | 4/4 |
+| SAHARA | bitget | gate | 197% | 1% | 3.57% | -0.20% | +0.26% | 4/8 |
+| THE | gate | bitget | 192% | 51% | 3.46% | 0.75% | -0.18% | 4/4 |
+| CFG | bitget | gate | 188% | 38% | 3.38% | 0.50% | +0.04% | 4/4 |
+| MOVE | kucoin | gate | 180% | -135% | 3.23% | -2.81% | +0.13% | 4/1 |
+| ESP | kucoin | gate | 169% | 17% | 3.03% | 0.10% | +0.03% | 4/8 |
+| KODEX200 | gate | mexc | 161% | -51% | 2.96% | -1.12% | +0.10% | 4/4 |
+| W | hl | gate | 164% | 4% | 2.95% | -0.12% | -0.16% | 1/4 |
 
-Both live and past-week net > 0.5%/week: 10 pairs: ACE (hl/kucoin), EVAA (kucoin/gate), 哈基米 (bitget/gate), ARC (kucoin/gate), SKHY (gate/kucoin), ZHIPUHKD (gate/bitget), ME (gate/kucoin), WCT (hl/gate), GRIFFAIN (bitget/hl), YB (gate/mexc)
+Both live and past-week net > 0.5%/week: 11 pairs: ACE (hl/mexc), SKHY (gate/kucoin), EVAA (kucoin/bitget), BLUR (gate/mexc), ZHIPUHKD (gate/bitget), 哈基米 (bitget/gate), YB (kucoin/mexc), BIGTIME (kucoin/gate), WCT (hl/gate), HAJIMI (kucoin/mexc), THE (gate/bitget)
