@@ -12,7 +12,7 @@
  {
   "q": "Will the New York Giants make the 2027 NFL Playoffs?",
   "cid": "0x25045cd357a17544a37412283d57f6a468a87290a8aa4f9cae7f8417927d52b9",
-  "reward": 0.03477185021642871,
+  "reward": 0.03543937924917314,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -22,7 +22,7 @@
  {
   "q": "Hotstuff FDV above $50M one day after launch?",
   "cid": "0x14f1e2b95cfaa1b7ffff6201f1994a854da2bef6a831593c5de124746c28848c",
-  "reward": 0.019223982025491047,
+  "reward": 0.020623331581280935,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -38,7 +38,7 @@
  {
   "q": "Will Bournemouth finish in the top 6 of the 2026-27 English Premier League season?",
   "cid": "0x880cc7d7fd7cb0467a27c74bd4a685d34873070bdce622895af0d3a9ba61b6e2",
-  "reward": 0.04888674122296998,
+  "reward": 0.04949310707260387,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -80,13 +80,18 @@
     "ts": 1796022970.6399524,
     "kind": "pause",
     "mid": 0.3055
+   },
+   {
+    "ts": 1796036830.756215,
+    "kind": "pause",
+    "mid": 0.306
    }
   ]
  },
  {
   "q": "Will Hyperliquid hit $100 by March 31, 2027?",
   "cid": "0xab9a659a4fa83e97fa35c70ec0408df17402b9c881f726ca4a61c46ebff5bac5",
-  "reward": 0.03381909923155914,
+  "reward": 0.03451873621709164,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -112,7 +117,7 @@
  {
   "q": "Will Patrik Schick (Leverkusen) be the top goalscorer of the 2026-27 Bundesliga season?",
   "cid": "0xf7483262455459dfcbebb6e3badcaf8cc62ff3a22767592259f0b751e4957388",
-  "reward": 0.05117673414195789,
+  "reward": 0.05215829194786753,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
