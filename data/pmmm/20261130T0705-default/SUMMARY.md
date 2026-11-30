@@ -1,22 +1,22 @@
-# PMMM paper run — 2026-11-30 07:06 UTC, 0.08 h
+# PMMM paper run — 2026-11-30 07:06 UTC, 0.17 h
 
 11 markets, $200 each ($2,200 total), quotes at 75% of max spread.
 
 **Rewards accrued: $0.01  |  Trading P&L (marked at mid): $+0.00  |  Net: $+0.01**
-Per day at this pace: rewards $2.39, net $+2.39
+Per day at this pace: rewards $2.13, net $+2.13
 
-Worst case (all held shares sold at current best bids): trading P&L $+0.00, net $+0.01, per day $+2.39. Fills: 0; cash paid for shares still held: $0.00. Mode: quiet.
+Worst case (all held shares sold at current best bids): trading P&L $+0.00, net $+0.01, per day $+2.13. Fills: 0; cash paid for shares still held: $0.00. Mode: quiet.
 
 | Market | Pool $/d | Mid | Avg share | Scored min | Rewards $ | Fills | Merged sets | YES inv | NO inv | Trade P&L $ | Pauses | Tape trades (YES tok) / near mid / closest to my order |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| [Will the New York Giants make the 2027 NFL Playoffs?](https://polymarket.com/market/will-the-new-york-giants-make-the-2027-nfl-playoffs) | 3 | 0.74 | 17.5% | 6/6 | 0.00 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
-| [Will the Ornn H200 Index be at least $7.50 on December 31, 2](https://polymarket.com/market/will-the-ornn-h200-index-be-at-least-7pt50-on-december-31-2026-20260709164949071) | 3 | 0.236 | 17.8% | 6/6 | 0.00 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
-| [Will Patrik Schick (Leverkusen) be the top goalscorer of the](https://polymarket.com/market/will-patrik-schick-leverkusen-be-the-top-goalscorer-of-the-2026-27-bundesliga-season) | 10 | 0.479 | 4.0% | 6/6 | 0.00 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
-| [Will Bournemouth finish in the top 6 of the 2026-27 English ](https://polymarket.com/market/will-bournemouth-finish-in-the-top-6-of-the-2026-27-english-premier-league-season) | 4 | 0.47 | 14.2% | 3/6 | 0.00 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
-| [Will Hyperliquid hit $100 by March 31, 2027?](https://polymarket.com/market/will-hyperliquid-hit-100-by-march-31-2027) | 5 | 0.24 | 2.4% | 6/6 | 0.00 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
-| [Hotstuff FDV above $50M one day after launch?](https://polymarket.com/market/hotstuff-fdv-above-50m-one-day-after-launch) | 3 | 0.165 | 7.5% | 3/6 | 0.00 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
-| [Will Como finish in the top 4 of the 2026-27 Serie A season?](https://polymarket.com/market/will-como-finish-in-the-top-4-of-the-2026-27-serie-a-season) | 4 | 0.65 | 1.5% | 5/6 | 0.00 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
-| [OpenAI IPO closing market cap above $1.4T?](https://polymarket.com/market/openai-ipo-closing-market-cap-above-1pt4t) | 5 | 0.305 | 0.0% | 0/6 | 0.00 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
-| [Will Eintracht Frankfurt qualify for the 2027-28 UEFA Europa](https://polymarket.com/market/will-eintracht-frankfurt-qualify-for-the-2027-28-uefa-europa-league) | 4 | 0.385 | 0.0% | 0/6 | 0.00 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
-| [Will RISE launch a token by June 30, 2027?](https://polymarket.com/market/will-rise-launch-a-token-by-june-30-2027) | 3 | 0.35 | 0.0% | 0/6 | 0.00 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
-| [Will Codex launch a token by December 31, 2026?](https://polymarket.com/market/will-codex-launch-a-token-by-december-31-2026) | 3 | 0.345 | 0.0% | 0/6 | 0.00 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
+| [Will the New York Giants make the 2027 NFL Playoffs?](https://polymarket.com/market/will-the-new-york-giants-make-the-2027-nfl-playoffs) | 3 | 0.745 | 20.0% | 11/11 | 0.00 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
+| [Will the Ornn H200 Index be at least $7.50 on December 31, 2](https://polymarket.com/market/will-the-ornn-h200-index-be-at-least-7pt50-on-december-31-2026-20260709164949071) | 3 | 0.306 | 16.2% | 10/11 | 0.00 | 0 | 0 | 0 | 0 | +0.00 | 1 / 0 stops | 0 (0) / 0 / - |
+| [Will Patrik Schick (Leverkusen) be the top goalscorer of the](https://polymarket.com/market/will-patrik-schick-leverkusen-be-the-top-goalscorer-of-the-2026-27-bundesliga-season) | 10 | 0.479 | 3.8% | 11/11 | 0.00 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
+| [Will Bournemouth finish in the top 6 of the 2026-27 English ](https://polymarket.com/market/will-bournemouth-finish-in-the-top-6-of-the-2026-27-english-premier-league-season) | 4 | 0.47 | 8.3% | 8/11 | 0.00 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
+| [Will Hyperliquid hit $100 by March 31, 2027?](https://polymarket.com/market/will-hyperliquid-hit-100-by-march-31-2027) | 5 | 0.24 | 2.0% | 11/11 | 0.00 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
+| [Hotstuff FDV above $50M one day after launch?](https://polymarket.com/market/hotstuff-fdv-above-50m-one-day-after-launch) | 3 | 0.165 | 7.4% | 5/11 | 0.00 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
+| [Will Como finish in the top 4 of the 2026-27 Serie A season?](https://polymarket.com/market/will-como-finish-in-the-top-4-of-the-2026-27-serie-a-season) | 4 | 0.65 | 2.6% | 10/11 | 0.00 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
+| [OpenAI IPO closing market cap above $1.4T?](https://polymarket.com/market/openai-ipo-closing-market-cap-above-1pt4t) | 5 | 0.305 | 0.0% | 0/11 | 0.00 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
+| [Will Eintracht Frankfurt qualify for the 2027-28 UEFA Europa](https://polymarket.com/market/will-eintracht-frankfurt-qualify-for-the-2027-28-uefa-europa-league) | 4 | 0.385 | 0.0% | 0/11 | 0.00 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
+| [Will RISE launch a token by June 30, 2027?](https://polymarket.com/market/will-rise-launch-a-token-by-june-30-2027) | 3 | 0.35 | 0.0% | 0/11 | 0.00 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
+| [Will Codex launch a token by December 31, 2026?](https://polymarket.com/market/will-codex-launch-a-token-by-december-31-2026) | 3 | 0.345 | 0.0% | 0/11 | 0.00 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
