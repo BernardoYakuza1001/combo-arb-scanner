@@ -2,7 +2,7 @@
  {
   "q": "Foreign intervention in Gaza by December 31?",
   "cid": "0xead958c3c7b6843fe15731812a148ee5bd69665b5ae58365d4ccfcc8f20d14e8",
-  "reward": 0.00624217736454048,
+  "reward": 0.006679611377657782,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -80,7 +80,7 @@
  {
   "q": "Hotstuff FDV above $50M one day after launch?",
   "cid": "0x14f1e2b95cfaa1b7ffff6201f1994a854da2bef6a831593c5de124746c28848c",
-  "reward": 0.024076902495033956,
+  "reward": 0.024526069624471278,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -100,7 +100,7 @@
  {
   "q": "Will Hyperliquid hit $100 by September 30, 2027?",
   "cid": "0xa79e655fab0c7fbf5143b44ac59da165b7a65d77070fd7ab40ee0b8e2fd20c38",
-  "reward": 0.01289881291394452,
+  "reward": 0.01317740388993706,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -110,7 +110,7 @@
  {
   "q": "Will Manchester City finish in the top 4 of the 2026-27 English Premier League season?",
   "cid": "0x205b11ab2023eedf5b621208c05154c544676d0671ce7be17b0f98d2179a2ff3",
-  "reward": 0.034038343701507656,
+  "reward": 0.0349930218689454,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -162,7 +162,7 @@
  {
   "q": "Will Union Berlin be relegated from the 2026-27 Bundesliga?",
   "cid": "0x8760f5e3fd565cfadd07f95f0bb872f14aaef87c970941e632488fd00d504868",
-  "reward": 4.150556283186753e-31,
+  "reward": 4.207697667942976e-31,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
