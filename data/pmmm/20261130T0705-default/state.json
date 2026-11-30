@@ -12,7 +12,7 @@
  {
   "q": "Will the New York Giants make the 2027 NFL Playoffs?",
   "cid": "0x25045cd357a17544a37412283d57f6a468a87290a8aa4f9cae7f8417927d52b9",
-  "reward": 0.022805178814094516,
+  "reward": 0.023253815588017927,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -38,7 +38,7 @@
  {
   "q": "Will Bournemouth finish in the top 6 of the 2026-27 English Premier League season?",
   "cid": "0x880cc7d7fd7cb0467a27c74bd4a685d34873070bdce622895af0d3a9ba61b6e2",
-  "reward": 0.032620147511483455,
+  "reward": 0.033562790788842764,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -48,7 +48,7 @@
  {
   "q": "Will Como finish in the top 4 of the 2026-27 Serie A season?",
   "cid": "0x52b8fa12cab7a14a5c8e278c891994fc6b7785c5985b44209162de978b032629",
-  "reward": 0.011091977171622176,
+  "reward": 0.011425012400057952,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -58,7 +58,7 @@
  {
   "q": "Will the Ornn H200 Index be at least $7.50 on December 31, 2026?",
   "cid": "0x6eb990d7210ce454ec236e143cf3c9d25ab0cad20dbbf2760bc04a756e16bb7a",
-  "reward": 0.010333576315408589,
+  "reward": 0.01359635919877141,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -74,7 +74,7 @@
  {
   "q": "Will Hyperliquid hit $100 by March 31, 2027?",
   "cid": "0xab9a659a4fa83e97fa35c70ec0408df17402b9c881f726ca4a61c46ebff5bac5",
-  "reward": 0.013323830603153753,
+  "reward": 0.014100178408931867,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -100,7 +100,7 @@
  {
   "q": "Will Patrik Schick (Leverkusen) be the top goalscorer of the 2026-27 Bundesliga season?",
   "cid": "0xf7483262455459dfcbebb6e3badcaf8cc62ff3a22767592259f0b751e4957388",
-  "reward": 0.026783504016566012,
+  "reward": 0.02729007006364212,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
