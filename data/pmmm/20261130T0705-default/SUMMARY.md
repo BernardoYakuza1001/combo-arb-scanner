@@ -1,22 +1,22 @@
-# PMMM paper run — 2026-11-30 07:06 UTC, 0.33 h
+# PMMM paper run — 2026-11-30 07:06 UTC, 0.42 h
 
 11 markets, $200 each ($2,200 total), quotes at 75% of max spread.
 
 **Rewards accrued: $0.03  |  Trading P&L (marked at mid): $+0.00  |  Net: $+0.03**
-Per day at this pace: rewards $1.85, net $+1.85
+Per day at this pace: rewards $1.79, net $+1.79
 
-Worst case (all held shares sold at current best bids): trading P&L $+0.00, net $+0.03, per day $+1.85. Fills: 0; cash paid for shares still held: $0.00. Mode: quiet.
+Worst case (all held shares sold at current best bids): trading P&L $+0.00, net $+0.03, per day $+1.79. Fills: 0; cash paid for shares still held: $0.00. Mode: quiet.
 
 | Market | Pool $/d | Mid | Avg share | Scored min | Rewards $ | Fills | Merged sets | YES inv | NO inv | Trade P&L $ | Pauses | Tape trades (YES tok) / near mid / closest to my order |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| [Will the New York Giants make the 2027 NFL Playoffs?](https://polymarket.com/market/will-the-new-york-giants-make-the-2027-nfl-playoffs) | 3 | 0.735 | 18.8% | 21/21 | 0.01 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
-| [Will Patrik Schick (Leverkusen) be the top goalscorer of the](https://polymarket.com/market/will-patrik-schick-leverkusen-be-the-top-goalscorer-of-the-2026-27-bundesliga-season) | 10 | 0.479 | 3.7% | 21/21 | 0.01 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
-| [Will Bournemouth finish in the top 6 of the 2026-27 English ](https://polymarket.com/market/will-bournemouth-finish-in-the-top-6-of-the-2026-27-english-premier-league-season) | 4 | 0.465 | 9.3% | 18/21 | 0.00 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
-| [Will the Ornn H200 Index be at least $7.50 on December 31, 2](https://polymarket.com/market/will-the-ornn-h200-index-be-at-least-7pt50-on-december-31-2026-20260709164949071) | 3 | 0.306 | 16.2% | 10/21 | 0.00 | 0 | 0 | 0 | 0 | +0.00 | 1 / 0 stops | 0 (0) / 0 / - |
-| [Will Como finish in the top 4 of the 2026-27 Serie A season?](https://polymarket.com/market/will-como-finish-in-the-top-4-of-the-2026-27-serie-a-season) | 4 | 0.65 | 3.7% | 20/21 | 0.00 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
-| [Will Hyperliquid hit $100 by March 31, 2027?](https://polymarket.com/market/will-hyperliquid-hit-100-by-march-31-2027) | 5 | 0.24 | 1.8% | 21/21 | 0.00 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
-| [Hotstuff FDV above $50M one day after launch?](https://polymarket.com/market/hotstuff-fdv-above-50m-one-day-after-launch) | 3 | 0.19 | 7.5% | 8/21 | 0.00 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
-| [OpenAI IPO closing market cap above $1.4T?](https://polymarket.com/market/openai-ipo-closing-market-cap-above-1pt4t) | 5 | 0.305 | 0.0% | 0/21 | 0.00 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
-| [Will Eintracht Frankfurt qualify for the 2027-28 UEFA Europa](https://polymarket.com/market/will-eintracht-frankfurt-qualify-for-the-2027-28-uefa-europa-league) | 4 | 0.385 | 0.0% | 0/21 | 0.00 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
-| [Will RISE launch a token by June 30, 2027?](https://polymarket.com/market/will-rise-launch-a-token-by-june-30-2027) | 3 | 0.35 | 0.0% | 0/21 | 0.00 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
-| [Will Codex launch a token by December 31, 2026?](https://polymarket.com/market/will-codex-launch-a-token-by-december-31-2026) | 3 | 0.345 | 0.0% | 0/21 | 0.00 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
+| [Will the New York Giants make the 2027 NFL Playoffs?](https://polymarket.com/market/will-the-new-york-giants-make-the-2027-nfl-playoffs) | 3 | 0.74 | 18.9% | 26/26 | 0.01 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
+| [Will Patrik Schick (Leverkusen) be the top goalscorer of the](https://polymarket.com/market/will-patrik-schick-leverkusen-be-the-top-goalscorer-of-the-2026-27-bundesliga-season) | 10 | 0.479 | 3.7% | 26/26 | 0.01 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
+| [Will Bournemouth finish in the top 6 of the 2026-27 English ](https://polymarket.com/market/will-bournemouth-finish-in-the-top-6-of-the-2026-27-english-premier-league-season) | 4 | 0.465 | 9.4% | 23/26 | 0.01 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
+| [Will the Ornn H200 Index be at least $7.50 on December 31, 2](https://polymarket.com/market/will-the-ornn-h200-index-be-at-least-7pt50-on-december-31-2026-20260709164949071) | 3 | 0.265 | 16.2% | 10/26 | 0.00 | 0 | 0 | 0 | 0 | +0.00 | 1 / 0 stops | 0 (0) / 0 / - |
+| [Will Como finish in the top 4 of the 2026-27 Serie A season?](https://polymarket.com/market/will-como-finish-in-the-top-4-of-the-2026-27-serie-a-season) | 4 | 0.65 | 3.6% | 25/26 | 0.00 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
+| [Hotstuff FDV above $50M one day after launch?](https://polymarket.com/market/hotstuff-fdv-above-50m-one-day-after-launch) | 3 | 0.19 | 7.5% | 10/26 | 0.00 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
+| [Will Hyperliquid hit $100 by March 31, 2027?](https://polymarket.com/market/will-hyperliquid-hit-100-by-march-31-2027) | 5 | 0.24 | 1.7% | 26/26 | 0.00 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
+| [OpenAI IPO closing market cap above $1.4T?](https://polymarket.com/market/openai-ipo-closing-market-cap-above-1pt4t) | 5 | 0.305 | 0.0% | 0/26 | 0.00 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
+| [Will Eintracht Frankfurt qualify for the 2027-28 UEFA Europa](https://polymarket.com/market/will-eintracht-frankfurt-qualify-for-the-2027-28-uefa-europa-league) | 4 | 0.385 | 0.0% | 0/26 | 0.00 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
+| [Will RISE launch a token by June 30, 2027?](https://polymarket.com/market/will-rise-launch-a-token-by-june-30-2027) | 3 | 0.35 | 0.0% | 0/26 | 0.00 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
+| [Will Codex launch a token by December 31, 2026?](https://polymarket.com/market/will-codex-launch-a-token-by-december-31-2026) | 3 | 0.345 | 0.0% | 0/26 | 0.00 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
