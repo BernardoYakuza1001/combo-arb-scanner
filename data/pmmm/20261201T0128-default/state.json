@@ -2,7 +2,7 @@
  {
   "q": "Will Jacob Fowler win the 2026-27 Calder Trophy?",
   "cid": "0x3953a1b2640f3af82e77390a4df00100db6ba86a3c59cb590ba26f64b90c261d",
-  "reward": 0.01126035661405657,
+  "reward": 0.012741982484327171,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -28,7 +28,7 @@
  {
   "q": "Will Amon-Ra St. Brown have 10+ receiving touchdowns in the 2026-27 NFL regular season?",
   "cid": "0xc39c403f81ecfe89c32f43e05770597bf252fe9d16b3bf5980398b2de4e46ff3",
-  "reward": 0.02003258294237881,
+  "reward": 0.02166818663245866,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -38,7 +38,7 @@
  {
   "q": "Will Hyperliquid hit $100 by March 31, 2027?",
   "cid": "0xab9a659a4fa83e97fa35c70ec0408df17402b9c881f726ca4a61c46ebff5bac5",
-  "reward": 0.02310258985092797,
+  "reward": 0.023539059870156243,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -48,7 +48,7 @@
  {
   "q": "Will Anthropic's valuation hit (HIGH) $1.75T by December 31?",
   "cid": "0xc68fea7daba83292fdd7bb704f26d38c4f678cbc2ff69c4175d47c55e74b4321",
-  "reward": 0.12432693128934416,
+  "reward": 0.1282683162001035,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -84,7 +84,7 @@
  {
   "q": "Will Hibachi launch a token by December 31, 2026?",
   "cid": "0x981219376f9549719659bf3fb65f34da7bed52ad2040a24b8a259d5935048b57",
-  "reward": 0.0,
+  "reward": 4.6375943574642807e-05,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -116,7 +116,7 @@
  {
   "q": "Will the Tampa Bay Buccaneers make the 2027 NFL Playoffs?",
   "cid": "0xe13b12c876d6f949658e0a8380f61a669f4c4f91cdaa4a62e81d90a93f8b7ae3",
-  "reward": 0.0057586586898624535,
+  "reward": 0.006494171973636516,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -132,7 +132,7 @@
  {
   "q": "City Protocol FDV above $500M one day after launch?",
   "cid": "0x626e6c7babb7727ecffd9b7d0aebc6cef7ce4ad531fdf8e3372550663117df67",
-  "reward": 0.03849128048017245,
+  "reward": 0.039324178517075925,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -142,7 +142,7 @@
  {
   "q": "Will Exponent launch a token by December 31, 2027?",
   "cid": "0x98d54453621129d07bfda4840fb6aa59f98fd90663e7fa5ab4541b7ed21da642",
-  "reward": 1.8861057991873922e-30,
+  "reward": 1.9325220812406263e-30,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
