@@ -18,7 +18,7 @@
  {
   "q": "Will the Carolina Panthers win more than 7.5 games in the 2026 NFL Regular Season?",
   "cid": "0x8b9168402c4f221fa94a8d05a4148bcbd2de5cff767ec89064794cc02958b1ac",
-  "reward": 0.0012215817219443643,
+  "reward": 0.002235110572034564,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -38,7 +38,7 @@
  {
   "q": "Will Hyperliquid hit $100 by March 31, 2027?",
   "cid": "0xab9a659a4fa83e97fa35c70ec0408df17402b9c881f726ca4a61c46ebff5bac5",
-  "reward": 0.0004264053881830837,
+  "reward": 0.0008088728994513641,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -48,7 +48,7 @@
  {
   "q": "Will Anthropic's valuation hit (HIGH) $1.75T by December 31?",
   "cid": "0xc68fea7daba83292fdd7bb704f26d38c4f678cbc2ff69c4175d47c55e74b4321",
-  "reward": 0.009276523120594795,
+  "reward": 0.017719956444902568,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -88,7 +88,7 @@
  {
   "q": "Will AS Tren\u010d\u00edn be relegated from the 2026-27 Slovak Nik\u00e9 Liga?",
   "cid": "0xd66be4226bb221554803a2d4233a6b613a52cf5cef5e0cb52b22bf53a7e28fac",
-  "reward": 0.0009487588400841189,
+  "reward": 0.0017262907683716854,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -108,7 +108,7 @@
  {
   "q": "City Protocol FDV above $500M one day after launch?",
   "cid": "0x626e6c7babb7727ecffd9b7d0aebc6cef7ce4ad531fdf8e3372550663117df67",
-  "reward": 0.0009624965529580172,
+  "reward": 0.0017738988562719447,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -118,7 +118,7 @@
  {
   "q": "Will Exponent launch a token by December 31, 2027?",
   "cid": "0x98d54453621129d07bfda4840fb6aa59f98fd90663e7fa5ab4541b7ed21da642",
-  "reward": 4.653089015706903e-32,
+  "reward": 8.530663195462655e-32,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
