@@ -2,7 +2,7 @@
  {
   "q": "Will Jacob Fowler win the 2026-27 Calder Trophy?",
   "cid": "0x3953a1b2640f3af82e77390a4df00100db6ba86a3c59cb590ba26f64b90c261d",
-  "reward": 0.008297104873515369,
+  "reward": 0.00977873074378597,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -28,7 +28,7 @@
  {
   "q": "Will Amon-Ra St. Brown have 10+ receiving touchdowns in the 2026-27 NFL regular season?",
   "cid": "0xc39c403f81ecfe89c32f43e05770597bf252fe9d16b3bf5980398b2de4e46ff3",
-  "reward": 0.016953627142253132,
+  "reward": 0.018327186916108303,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -38,7 +38,7 @@
  {
   "q": "Will Hyperliquid hit $100 by March 31, 2027?",
   "cid": "0xab9a659a4fa83e97fa35c70ec0408df17402b9c881f726ca4a61c46ebff5bac5",
-  "reward": 0.022232575070155653,
+  "reward": 0.022662248271489223,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -48,7 +48,7 @@
  {
   "q": "Will Anthropic's valuation hit (HIGH) $1.75T by December 31?",
   "cid": "0xc68fea7daba83292fdd7bb704f26d38c4f678cbc2ff69c4175d47c55e74b4321",
-  "reward": 0.11914727432779199,
+  "reward": 0.12061342120806533,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -116,7 +116,7 @@
  {
   "q": "Will the Tampa Bay Buccaneers make the 2027 NFL Playoffs?",
   "cid": "0xe13b12c876d6f949658e0a8380f61a669f4c4f91cdaa4a62e81d90a93f8b7ae3",
-  "reward": 0.004024449993323727,
+  "reward": 0.005302917470215928,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -132,7 +132,7 @@
  {
   "q": "City Protocol FDV above $500M one day after launch?",
   "cid": "0x626e6c7babb7727ecffd9b7d0aebc6cef7ce4ad531fdf8e3372550663117df67",
-  "reward": 0.036474337613757554,
+  "reward": 0.037477115167659426,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -142,7 +142,7 @@
  {
   "q": "Will Exponent launch a token by December 31, 2027?",
   "cid": "0x98d54453621129d07bfda4840fb6aa59f98fd90663e7fa5ab4541b7ed21da642",
-  "reward": 1.79099513534825e-30,
+  "reward": 1.839689517134158e-30,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
