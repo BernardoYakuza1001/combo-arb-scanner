@@ -33,7 +33,7 @@
  {
   "q": "Will Amon-Ra St. Brown have 10+ receiving touchdowns in the 2026-27 NFL regular season?",
   "cid": "0xc39c403f81ecfe89c32f43e05770597bf252fe9d16b3bf5980398b2de4e46ff3",
-  "reward": 0.026592445786745876,
+  "reward": 0.02721320728498118,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -43,7 +43,7 @@
  {
   "q": "Will Hyperliquid hit $100 by March 31, 2027?",
   "cid": "0xab9a659a4fa83e97fa35c70ec0408df17402b9c881f726ca4a61c46ebff5bac5",
-  "reward": 0.024792538580071664,
+  "reward": 0.025175183111972938,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -53,7 +53,7 @@
  {
   "q": "Will Anthropic's valuation hit (HIGH) $1.75T by December 31?",
   "cid": "0xc68fea7daba83292fdd7bb704f26d38c4f678cbc2ff69c4175d47c55e74b4321",
-  "reward": 0.13856828441700983,
+  "reward": 0.14180093921780293,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -95,7 +95,7 @@
  {
   "q": "Will Hibachi launch a token by December 31, 2026?",
   "cid": "0x981219376f9549719659bf3fb65f34da7bed52ad2040a24b8a259d5935048b57",
-  "reward": 0.00033080096567853195,
+  "reward": 0.0004256093063798283,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -127,7 +127,7 @@
  {
   "q": "Will the Tampa Bay Buccaneers make the 2027 NFL Playoffs?",
   "cid": "0xe13b12c876d6f949658e0a8380f61a669f4c4f91cdaa4a62e81d90a93f8b7ae3",
-  "reward": 0.008112175354745132,
+  "reward": 0.008615310077052449,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -143,7 +143,7 @@
  {
   "q": "City Protocol FDV above $500M one day after launch?",
   "cid": "0x626e6c7babb7727ecffd9b7d0aebc6cef7ce4ad531fdf8e3372550663117df67",
-  "reward": 0.041709445753810914,
+  "reward": 0.04272541359619127,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -153,7 +153,7 @@
  {
   "q": "Will Exponent launch a token by December 31, 2027?",
   "cid": "0x98d54453621129d07bfda4840fb6aa59f98fd90663e7fa5ab4541b7ed21da642",
-  "reward": 2.0717709274003288e-30,
+  "reward": 2.118187209453563e-30,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
