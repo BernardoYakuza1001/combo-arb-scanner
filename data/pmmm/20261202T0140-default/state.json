@@ -38,7 +38,7 @@
  {
   "q": "Will Exponent launch a token by December 31, 2027?",
   "cid": "0x98d54453621129d07bfda4840fb6aa59f98fd90663e7fa5ab4541b7ed21da642",
-  "reward": 4.293078946224259e-31,
+  "reward": 4.757241766756596e-31,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -48,7 +48,7 @@
  {
   "q": "Will the Ornn H200 Index be at least $7.50 on December 31, 2026?",
   "cid": "0x6eb990d7210ce454ec236e143cf3c9d25ab0cad20dbbf2760bc04a756e16bb7a",
-  "reward": 0.030311397316270184,
+  "reward": 0.03360602220997104,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -58,7 +58,7 @@
  {
   "q": "Will Darius Acuff Jr. win the 2026-27 NBA Rookie of the Year?",
   "cid": "0x9fdd044a58c60de1adfc85582c31852b3f34ba680270f0967fde73daf97c92eb",
-  "reward": 0.042490521424208706,
+  "reward": 0.04841993162921779,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -84,7 +84,7 @@
  {
   "q": "Will Leeds United finish in the top 6 of the 2026-27 English Premier League season?",
   "cid": "0x634c42a18e8b879c538dce8caf5ac76eca8f13760b242207fabd3de9bb6a3d5c",
-  "reward": 0.006670300769896645,
+  "reward": 0.007225027381820842,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -94,7 +94,7 @@
  {
   "q": "Will Spider-Man: Brand New Day be the top grossing movie of 2026?",
   "cid": "0xc4b07998e8f9bf6b95f079d6dc0529f3c6f59698d4e168817ad5f99304de6c57",
-  "reward": 0.014820526135306844,
+  "reward": 0.016210803212966453,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -136,7 +136,7 @@
  {
   "q": "QFEX FDV above $200M one day after launch?",
   "cid": "0xcece7c22c9ca264d5f9b8a7fde41a339ca82f4113a9dcf1c6accf9bf01fb0501",
-  "reward": 0.010227788942644183,
+  "reward": 0.011632483492670544,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
