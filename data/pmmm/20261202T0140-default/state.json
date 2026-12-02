@@ -2,7 +2,7 @@
  {
   "q": "Will Russia enter Khatnie by December 31, 2026?",
   "cid": "0x41026240b7e9da9e447ba71d113c8e09dd0fff1bafa3a4a8ec38febe12d43f7a",
-  "reward": 0.002295136748644896,
+  "reward": 0.0029052080565110457,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -22,7 +22,7 @@
  {
   "q": "Hotstuff FDV above $50M one day after launch?",
   "cid": "0x14f1e2b95cfaa1b7ffff6201f1994a854da2bef6a831593c5de124746c28848c",
-  "reward": 5.5826541532889214e-05,
+  "reward": 0.0002887561741956319,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -32,7 +32,7 @@
  {
   "q": "Will Exponent launch a token by December 31, 2027?",
   "cid": "0x98d54453621129d07bfda4840fb6aa59f98fd90663e7fa5ab4541b7ed21da642",
-  "reward": 1.0211582051711453e-31,
+  "reward": 1.4853210257034846e-31,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -42,7 +42,7 @@
  {
   "q": "Will the Ornn H200 Index be at least $7.50 on December 31, 2026?",
   "cid": "0x6eb990d7210ce454ec236e143cf3c9d25ab0cad20dbbf2760bc04a756e16bb7a",
-  "reward": 0.0072653219819585994,
+  "reward": 0.01055994687565947,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -52,7 +52,7 @@
  {
   "q": "Will Darius Acuff Jr. win the 2026-27 NBA Rookie of the Year?",
   "cid": "0x9fdd044a58c60de1adfc85582c31852b3f34ba680270f0967fde73daf97c92eb",
-  "reward": 0.00615733140261922,
+  "reward": 0.008014059969939731,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -62,7 +62,7 @@
  {
   "q": "Will Stranger Things be the #1 searched TV show on Google this year?",
   "cid": "0xad9b247516741faa96969810f51d57cf6b8a9e76f53fa01e890e68c77abf39e3",
-  "reward": 0.0,
+  "reward": 0.0026315497013470373,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -72,7 +72,7 @@
  {
   "q": "Will Leeds United finish in the top 6 of the 2026-27 English Premier League season?",
   "cid": "0x634c42a18e8b879c538dce8caf5ac76eca8f13760b242207fabd3de9bb6a3d5c",
-  "reward": 0.001828113406686524,
+  "reward": 0.0021868661174983773,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -82,7 +82,7 @@
  {
   "q": "Will Spider-Man: Brand New Day be the top grossing movie of 2026?",
   "cid": "0xc4b07998e8f9bf6b95f079d6dc0529f3c6f59698d4e168817ad5f99304de6c57",
-  "reward": 0.003556956598481211,
+  "reward": 0.005140045713917627,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -92,7 +92,7 @@
  {
   "q": "Arc FDV above $2B one day after launch?",
   "cid": "0xf1f0014243f796793e218c438ddd682cd5ad6b4263a731011130ea6c4af09096",
-  "reward": 0.0033557843107874306,
+  "reward": 0.005033676466181146,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -102,7 +102,7 @@
  {
   "q": "Will QFEX launch a token by June 30, 2027?",
   "cid": "0x972af709ba2bbe6130fbea101cb225802979af3a813bf48593f4a49ebb69127b",
-  "reward": 0.0006835473645103865,
+  "reward": 0.000898957732553338,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -112,7 +112,7 @@
  {
   "q": "QFEX FDV above $200M one day after launch?",
   "cid": "0xcece7c22c9ca264d5f9b8a7fde41a339ca82f4113a9dcf1c6accf9bf01fb0501",
-  "reward": 0.0,
+  "reward": 0.0011071711892099835,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
