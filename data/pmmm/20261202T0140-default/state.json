@@ -18,7 +18,7 @@
  {
   "q": "Linera listed on OKX within 30 days of TGE?",
   "cid": "0xa2c188ca10155463e579974b4942510541fca77d85253edaad01c293bc329c2a",
-  "reward": 0.006465637959236408,
+  "reward": 0.007843344358701676,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -44,7 +44,7 @@
  {
   "q": "Will Exponent launch a token by December 31, 2027?",
   "cid": "0x98d54453621129d07bfda4840fb6aa59f98fd90663e7fa5ab4541b7ed21da642",
-  "reward": 8.516106325668781e-31,
+  "reward": 8.980269146201123e-31,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -54,7 +54,7 @@
  {
   "q": "Will the Ornn H200 Index be at least $7.50 on December 31, 2026?",
   "cid": "0x6eb990d7210ce454ec236e143cf3c9d25ab0cad20dbbf2760bc04a756e16bb7a",
-  "reward": 0.05546601878143401,
+  "reward": 0.058148354959063765,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -64,7 +64,7 @@
  {
   "q": "Will Darius Acuff Jr. win the 2026-27 NBA Rookie of the Year?",
   "cid": "0x9fdd044a58c60de1adfc85582c31852b3f34ba680270f0967fde73daf97c92eb",
-  "reward": 0.05665058743402438,
+  "reward": 0.05714791258762551,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -74,7 +74,7 @@
  {
   "q": "Will Stranger Things be the #1 searched TV show on Google this year?",
   "cid": "0xad9b247516741faa96969810f51d57cf6b8a9e76f53fa01e890e68c77abf39e3",
-  "reward": 0.011988867023421963,
+  "reward": 0.013731107590492894,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -84,13 +84,18 @@
     "ts": 1796177487.5949416,
     "kind": "pause",
     "mid": 0.32799999999999996
+   },
+   {
+    "ts": 1796181282.6262085,
+    "kind": "pause",
+    "mid": 0.259
    }
   ]
  },
  {
   "q": "Will Leeds United finish in the top 6 of the 2026-27 English Premier League season?",
   "cid": "0x634c42a18e8b879c538dce8caf5ac76eca8f13760b242207fabd3de9bb6a3d5c",
-  "reward": 0.011152305604693907,
+  "reward": 0.011702689067815063,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -100,7 +105,7 @@
  {
   "q": "Will Spider-Man: Brand New Day be the top grossing movie of 2026?",
   "cid": "0xc4b07998e8f9bf6b95f079d6dc0529f3c6f59698d4e168817ad5f99304de6c57",
-  "reward": 0.02655629115284806,
+  "reward": 0.027968601036942493,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -110,7 +115,7 @@
  {
   "q": "Arc FDV above $2B one day after launch?",
   "cid": "0xf1f0014243f796793e218c438ddd682cd5ad6b4263a731011130ea6c4af09096",
-  "reward": 0.02623127228444253,
+  "reward": 0.031210463563511103,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -142,7 +147,7 @@
  {
   "q": "QFEX FDV above $200M one day after launch?",
   "cid": "0xcece7c22c9ca264d5f9b8a7fde41a339ca82f4113a9dcf1c6accf9bf01fb0501",
-  "reward": 0.025416323989647795,
+  "reward": 0.0272009647287159,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
