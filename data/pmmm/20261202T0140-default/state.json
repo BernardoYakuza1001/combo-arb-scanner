@@ -23,7 +23,7 @@
  {
   "q": "Linera listed on OKX within 30 days of TGE?",
   "cid": "0xa2c188ca10155463e579974b4942510541fca77d85253edaad01c293bc329c2a",
-  "reward": 0.022254309074351792,
+  "reward": 0.02339856774783515,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -49,7 +49,7 @@
  {
   "q": "Will Exponent launch a token by December 31, 2027?",
   "cid": "0x98d54453621129d07bfda4840fb6aa59f98fd90663e7fa5ab4541b7ed21da642",
-  "reward": 1.5478548633653904e-30,
+  "reward": 1.5942711454186244e-30,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -59,7 +59,7 @@
  {
   "q": "Will the Ornn H200 Index be at least $7.50 on December 31, 2026?",
   "cid": "0x6eb990d7210ce454ec236e143cf3c9d25ab0cad20dbbf2760bc04a756e16bb7a",
-  "reward": 0.09446353420944027,
+  "reward": 0.09726141979300988,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -69,7 +69,7 @@
  {
   "q": "Will Darius Acuff Jr. win the 2026-27 NBA Rookie of the Year?",
   "cid": "0x9fdd044a58c60de1adfc85582c31852b3f34ba680270f0967fde73daf97c92eb",
-  "reward": 0.06516517829678767,
+  "reward": 0.06575147718265775,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -100,7 +100,7 @@
  {
   "q": "Will Leeds United finish in the top 6 of the 2026-27 English Premier League season?",
   "cid": "0x634c42a18e8b879c538dce8caf5ac76eca8f13760b242207fabd3de9bb6a3d5c",
-  "reward": 0.019296116753790848,
+  "reward": 0.02032096018717877,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -110,7 +110,7 @@
  {
   "q": "Will Spider-Man: Brand New Day be the top grossing movie of 2026?",
   "cid": "0xc4b07998e8f9bf6b95f079d6dc0529f3c6f59698d4e168817ad5f99304de6c57",
-  "reward": 0.045482715093430305,
+  "reward": 0.046069101680820145,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -120,7 +120,7 @@
  {
   "q": "Arc FDV above $2B one day after launch?",
   "cid": "0xf1f0014243f796793e218c438ddd682cd5ad6b4263a731011130ea6c4af09096",
-  "reward": 0.08151540881975171,
+  "reward": 0.08513020534201483,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -152,7 +152,7 @@
  {
   "q": "QFEX FDV above $200M one day after launch?",
   "cid": "0xcece7c22c9ca264d5f9b8a7fde41a339ca82f4113a9dcf1c6accf9bf01fb0501",
-  "reward": 0.04964872526533673,
+  "reward": 0.050846948640033106,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
