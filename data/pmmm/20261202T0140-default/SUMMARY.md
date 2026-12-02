@@ -1,23 +1,23 @@
-# PMMM paper run — 2026-12-02 01:42 UTC, 5.08 h
+# PMMM paper run — 2026-12-02 01:42 UTC, 5.17 h
 
 12 markets, $200 each ($2,400 total), quotes at 75% of max spread.
 
-**Rewards accrued: $0.81  |  Trading P&L (marked at mid): $+0.00  |  Net: $+0.81**
-Per day at this pace: rewards $3.83, net $+3.83
+**Rewards accrued: $0.83  |  Trading P&L (marked at mid): $+0.00  |  Net: $+0.83**
+Per day at this pace: rewards $3.84, net $+3.84
 
-Worst case (all held shares sold at current best bids): trading P&L $+0.00, net $+0.81, per day $+3.83. Fills: 0; cash paid for shares still held: $0.00. Mode: quiet.
+Worst case (all held shares sold at current best bids): trading P&L $+0.00, net $+0.83, per day $+3.84. Fills: 0; cash paid for shares still held: $0.00. Mode: quiet.
 
 | Market | Pool $/d | Mid | Avg share | Scored min | Rewards $ | Fills | Merged sets | YES inv | NO inv | Trade P&L $ | Pauses | Tape trades (YES tok) / near mid / closest to my order |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| [Will the Ornn H200 Index be at least $7.50 on December 31, 2](https://polymarket.com/market/will-the-ornn-h200-index-be-at-least-7pt50-on-december-31-2026-20260709164949071) | 4 | 0.326 | 25.5% | 306/306 | 0.22 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 1 (1) / 1 / +10.6c |
-| [Arc FDV above $2B one day after launch?](https://polymarket.com/market/arc-fdv-above-2b-one-day-after-launch) | 5 | 0.395 | 21.1% | 258/306 | 0.19 | 0 | 0 | 0 | 0 | +0.00 | 1 / 0 stops | 4 (1) / 4 / +2.0c |
-| [Will Spider-Man: Brand New Day be the top grossing movie of ](https://polymarket.com/market/will-spider-man-brand-new-day-be-the-top-grossing-movie-of-2026) | 389 | 0.8 | 0.1% | 306/306 | 0.09 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 21 (14) / 21 / +3.0c |
-| [Will Darius Acuff Jr. win the 2026-27 NBA Rookie of the Year](https://polymarket.com/market/will-darius-acuff-jrpt-win-the-2026-27-nba-rookie-of-the-year-20260624161716886) | 12 | 0.385 | 3.4% | 306/306 | 0.09 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
-| [QFEX FDV above $200M one day after launch?](https://polymarket.com/market/qfex-fdv-above-200m-one-day-after-launch) | 3 | 0.5 | 10.8% | 286/306 | 0.06 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
-| [Linera listed on OKX within 30 days of TGE?](https://polymarket.com/market/linera-listed-on-okx-within-30-days-of-tge) | 3 | 0.135 | 11.7% | 236/306 | 0.06 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
-| [Will Stranger Things be the #1 searched TV show on Google th](https://polymarket.com/market/will-stranger-things-be-the-1-searched-tv-show-on-google-this-year-20260730185304519) | 3 | 0.299 | 30.1% | 74/306 | 0.05 | 0 | 0 | 0 | 0 | +0.00 | 2 / 0 stops | 0 (0) / 0 / - |
-| [Will Leeds United finish in the top 6 of the 2026-27 English](https://polymarket.com/market/will-leeds-united-finish-in-the-top-6-of-the-2026-27-english-premier-league-season) | 4 | 0.37 | 4.6% | 305/306 | 0.03 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
-| [Hotstuff FDV above $50M one day after launch?](https://polymarket.com/market/hotstuff-fdv-above-50m-one-day-after-launch) | 3 | 0.185 | 5.1% | 156/306 | 0.02 | 0 | 0 | 0 | 0 | +0.00 | 1 / 0 stops | 3 (3) / 1 / - |
-| [Will QFEX launch a token by June 30, 2027?](https://polymarket.com/market/will-qfex-launch-a-token-by-june-30-2027) | 3 | 0.255 | 12.3% | 43/306 | 0.01 | 0 | 0 | 0 | 0 | +0.00 | 3 / 0 stops | 0 (0) / 0 / - |
-| [Will Russia enter Khatnie by December 31, 2026?](https://polymarket.com/market/will-russia-enter-khatnie-by-december-31-2026) | 8 | 0.269 | 4.4% | 12/306 | 0.00 | 0 | 0 | 0 | 0 | +0.00 | 2 / 0 stops | 0 (0) / 0 / - |
-| [Will Exponent launch a token by December 31, 2027?](https://polymarket.com/market/will-exponent-launch-a-token-by-december-31-2027) | 3 | 0.435 | 0.0% | 306/306 | 0.00 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
+| [Will the Ornn H200 Index be at least $7.50 on December 31, 2](https://polymarket.com/market/will-the-ornn-h200-index-be-at-least-7pt50-on-december-31-2026-20260709164949071) | 4 | 0.326 | 25.5% | 311/311 | 0.22 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 1 (1) / 1 / +10.6c |
+| [Arc FDV above $2B one day after launch?](https://polymarket.com/market/arc-fdv-above-2b-one-day-after-launch) | 5 | 0.395 | 21.3% | 263/311 | 0.19 | 0 | 0 | 0 | 0 | +0.00 | 1 / 0 stops | 4 (1) / 4 / +2.0c |
+| [Will Spider-Man: Brand New Day be the top grossing movie of ](https://polymarket.com/market/will-spider-man-brand-new-day-be-the-top-grossing-movie-of-2026) | 389 | 0.8 | 0.1% | 311/311 | 0.09 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 21 (14) / 21 / +3.0c |
+| [Will Darius Acuff Jr. win the 2026-27 NBA Rookie of the Year](https://polymarket.com/market/will-darius-acuff-jrpt-win-the-2026-27-nba-rookie-of-the-year-20260624161716886) | 12 | 0.385 | 3.3% | 311/311 | 0.09 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
+| [QFEX FDV above $200M one day after launch?](https://polymarket.com/market/qfex-fdv-above-200m-one-day-after-launch) | 3 | 0.5 | 10.7% | 291/311 | 0.06 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
+| [Linera listed on OKX within 30 days of TGE?](https://polymarket.com/market/linera-listed-on-okx-within-30-days-of-tge) | 3 | 0.135 | 11.9% | 241/311 | 0.06 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
+| [Will Stranger Things be the #1 searched TV show on Google th](https://polymarket.com/market/will-stranger-things-be-the-1-searched-tv-show-on-google-this-year-20260730185304519) | 3 | 0.3 | 29.7% | 79/311 | 0.05 | 0 | 0 | 0 | 0 | +0.00 | 2 / 0 stops | 0 (0) / 0 / - |
+| [Will Leeds United finish in the top 6 of the 2026-27 English](https://polymarket.com/market/will-leeds-united-finish-in-the-top-6-of-the-2026-27-english-premier-league-season) | 4 | 0.37 | 4.6% | 310/311 | 0.03 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
+| [Hotstuff FDV above $50M one day after launch?](https://polymarket.com/market/hotstuff-fdv-above-50m-one-day-after-launch) | 3 | 0.185 | 5.1% | 161/311 | 0.02 | 0 | 0 | 0 | 0 | +0.00 | 1 / 0 stops | 3 (3) / 1 / - |
+| [Will QFEX launch a token by June 30, 2027?](https://polymarket.com/market/will-qfex-launch-a-token-by-june-30-2027) | 3 | 0.255 | 12.3% | 43/311 | 0.01 | 0 | 0 | 0 | 0 | +0.00 | 3 / 0 stops | 0 (0) / 0 / - |
+| [Will Russia enter Khatnie by December 31, 2026?](https://polymarket.com/market/will-russia-enter-khatnie-by-december-31-2026) | 8 | 0.269 | 4.4% | 12/311 | 0.00 | 0 | 0 | 0 | 0 | +0.00 | 2 / 0 stops | 0 (0) / 0 / - |
+| [Will Exponent launch a token by December 31, 2027?](https://polymarket.com/market/will-exponent-launch-a-token-by-december-31-2027) | 3 | 0.435 | 0.0% | 311/311 | 0.00 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
