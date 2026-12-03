@@ -2,7 +2,7 @@
  {
   "q": "Will OpenAI's public ticker be $OAI?",
   "cid": "0xaf8b8621cd892486813e6ba58778593000837e520f34e046753e754e979e2a00",
-  "reward": 0.02707113010807464,
+  "reward": 0.02764048706842291,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -18,7 +18,7 @@
  {
   "q": "Will the Ornn H100 Index be between $2.50 and $3.00 on December 31, 2026?",
   "cid": "0xd2c635e1ae17b1eed6bbecfd58764daafe67e223df7725fd90ea314768253708",
-  "reward": 0.03142467102829977,
+  "reward": 0.03271130735120612,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -49,7 +49,7 @@
  {
   "q": "Will You Can See Everything win Best Picture at the 99th Academy Awards?",
   "cid": "0x93e8902bf20d0c1097f232a20d4c63b3ace27f624c4f198c0eb48d148b6cfff5",
-  "reward": 0.019240322461435616,
+  "reward": 0.019576152902208575,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -59,7 +59,7 @@
  {
   "q": "Will XRP dip to $0.60 by December 31, 2026?",
   "cid": "0xb5b45b3339b7e1638f2dad684180b3536c69dd5094196bc0ee394d2c425c4a3d",
-  "reward": 0.038803056100665444,
+  "reward": 0.039011157471446456,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -75,7 +75,7 @@
  {
   "q": "Will the Ornn H200 Index be at least $7.50 on December 31, 2026?",
   "cid": "0x6eb990d7210ce454ec236e143cf3c9d25ab0cad20dbbf2760bc04a756e16bb7a",
-  "reward": 0.17414675666014076,
+  "reward": 0.17639324045036256,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -116,7 +116,7 @@
  {
   "q": "Will the US economy be in a soft landing at the end of 2026?",
   "cid": "0x50e3ee8f93a464d04ea2cea6efff45c902f43642aedbf43f7afdc899e10f71d8",
-  "reward": 0.22178640597821242,
+  "reward": 0.2290698935927458,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -126,7 +126,7 @@
  {
   "q": "Will Tottenham Hotspur qualify for the 2027-28 UEFA Champions League?",
   "cid": "0x59c3a1c69c5506eb1f69d59147ab518faee25896db0572f26710e2286e5d499b",
-  "reward": 0.17635124308939934,
+  "reward": 0.17908803795484046,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -136,7 +136,7 @@
  {
   "q": "Will Hyperliquid dip to $40 by December 31, 2026?",
   "cid": "0x6da4587cbe08611824fbf6cea1d99a30c30decef4e6ca0ef3410927f5d281263",
-  "reward": 0.052987601604758836,
+  "reward": 0.054135179524634265,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -152,7 +152,7 @@
  {
   "q": "Will Darius Acuff Jr. win the 2026-27 NBA Rookie of the Year?",
   "cid": "0x9fdd044a58c60de1adfc85582c31852b3f34ba680270f0967fde73daf97c92eb",
-  "reward": 0.10180289465785249,
+  "reward": 0.10365030714730823,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -162,7 +162,7 @@
  {
   "q": "Will The Odyssey be the #1 searched movie on Google this year?",
   "cid": "0xaf0bd8bb48f7dfecb135e3867b0768e9ba296ed527a7d6b3de6839e9d985f8c2",
-  "reward": 0.0594340663854037,
+  "reward": 0.06050941645544676,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
