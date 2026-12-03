@@ -1,23 +1,23 @@
-# PMMM paper run — 2026-12-03 06:39 UTC, 2.75 h
+# PMMM paper run — 2026-12-03 06:39 UTC, 2.83 h
 
 12 markets, $200 each ($2,400 total), quotes at 75% of max spread.
 
-**Rewards accrued: $0.40  |  Trading P&L (marked at mid): $+0.00  |  Net: $+0.40**
-Per day at this pace: rewards $3.52, net $+3.52
+**Rewards accrued: $0.41  |  Trading P&L (marked at mid): $+0.00  |  Net: $+0.41**
+Per day at this pace: rewards $3.49, net $+3.49
 
-Worst case (all held shares sold at current best bids): trading P&L $+0.00, net $+0.40, per day $+3.52. Fills: 0; cash paid for shares still held: $0.00. Mode: quiet.
+Worst case (all held shares sold at current best bids): trading P&L $+0.00, net $+0.41, per day $+3.49. Fills: 0; cash paid for shares still held: $0.00. Mode: quiet.
 
 | Market | Pool $/d | Mid | Avg share | Scored min | Rewards $ | Fills | Merged sets | YES inv | NO inv | Trade P&L $ | Pauses | Tape trades (YES tok) / near mid / closest to my order |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| [Will the Ornn H200 Index be at least $7.50 on December 31, 2](https://polymarket.com/market/will-the-ornn-h200-index-be-at-least-7pt50-on-december-31-2026-20260709164949071) | 4 | 0.318 | 28.3% | 166/166 | 0.13 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
-| [Will the US economy be in a soft landing at the end of 2026?](https://polymarket.com/market/will-the-us-economy-be-in-a-soft-landing-at-the-end-of-2026) | 5 | 0.368 | 28.8% | 99/166 | 0.10 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 1 (1) / 1 / +5.8c |
-| [Will Tottenham Hotspur qualify for the 2027-28 UEFA Champion](https://polymarket.com/market/will-tottenham-hotspur-qualify-for-the-2027-28-uefa-champions-league) | 4 | 0.266 | 22.3% | 166/166 | 0.09 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
-| [Will Darius Acuff Jr. win the 2026-27 NBA Rookie of the Year](https://polymarket.com/market/will-darius-acuff-jrpt-win-the-2026-27-nba-rookie-of-the-year-20260624161716886) | 11 | 0.36 | 1.6% | 166/166 | 0.02 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
-| [Will the Ornn H100 Index be between $2.50 and $3.00 on Decem](https://polymarket.com/market/will-the-ornn-h100-index-be-between-2pt50-and-3pt00-on-december-31-2026-20260709164334627) | 4 | 0.298 | 4.1% | 163/166 | 0.02 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
-| [Will The Odyssey be the #1 searched movie on Google this yea](https://polymarket.com/market/will-the-odyssey-be-the-1-searched-movie-on-google-this-year-20260730181459216) | 4 | 0.585 | 9.5% | 63/166 | 0.02 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 6 (5) / 6 / +2.0c |
-| [Will You Can See Everything win Best Picture at the 99th Aca](https://polymarket.com/market/will-you-can-see-everything-win-best-picture-at-the-99th-academy-awards) | 22 | 0.368 | 0.4% | 166/166 | 0.01 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
-| [Will XRP dip to $0.60 by December 31, 2026?](https://polymarket.com/market/will-xrp-dip-to-0pt60-by-december-31-2026) | 3 | 0.125 | 4.1% | 100/166 | 0.01 | 0 | 0 | 0 | 0 | +0.00 | 1 / 0 stops | 0 (0) / 0 / - |
-| [Will Hyperliquid dip to $40 by December 31, 2026?](https://polymarket.com/market/will-hyperliquid-dip-to-40-by-december-31-2026-from-june-8-272) | 3 | 0.182 | 31.4% | 7/166 | 0.00 | 0 | 0 | 0 | 0 | +0.00 | 1 / 0 stops | 5 (1) / 4 / - |
-| [QFEX FDV above $200M one day after launch?](https://polymarket.com/market/qfex-fdv-above-200m-one-day-after-launch) | 3 | 0.49 | 15.7% | 11/166 | 0.00 | 0 | 0 | 0 | 0 | +0.00 | 3 / 0 stops | 0 (0) / 0 / - |
-| [Will OpenAI's public ticker be $OAI?](https://polymarket.com/market/will-openais-public-ticker-be-oai) | 10 | 0.425 | 2.8% | 6/166 | 0.00 | 0 | 0 | 0 | 0 | +0.00 | 1 / 0 stops | 0 (0) / 0 / - |
-| [Will Betmoar launch a token by September 30, 2027?](https://polymarket.com/market/will-betmoar-launch-a-token-by-september-30-2027) | 5 | 0.325 | 0.0% | 0/166 | 0.00 | 0 | 0 | 0 | 0 | +0.00 | 1 / 0 stops | 0 (0) / 0 / - |
+| [Will the Ornn H200 Index be at least $7.50 on December 31, 2](https://polymarket.com/market/will-the-ornn-h200-index-be-at-least-7pt50-on-december-31-2026-20260709164949071) | 4 | 0.317 | 27.7% | 171/171 | 0.13 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
+| [Will the US economy be in a soft landing at the end of 2026?](https://polymarket.com/market/will-the-us-economy-be-in-a-soft-landing-at-the-end-of-2026) | 5 | 0.368 | 28.8% | 99/171 | 0.10 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 1 (1) / 1 / +5.8c |
+| [Will Tottenham Hotspur qualify for the 2027-28 UEFA Champion](https://polymarket.com/market/will-tottenham-hotspur-qualify-for-the-2027-28-uefa-champions-league) | 4 | 0.266 | 22.1% | 171/171 | 0.09 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
+| [Will Darius Acuff Jr. win the 2026-27 NBA Rookie of the Year](https://polymarket.com/market/will-darius-acuff-jrpt-win-the-2026-27-nba-rookie-of-the-year-20260624161716886) | 11 | 0.36 | 1.6% | 171/171 | 0.02 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
+| [Will the Ornn H100 Index be between $2.50 and $3.00 on Decem](https://polymarket.com/market/will-the-ornn-h100-index-be-between-2pt50-and-3pt00-on-december-31-2026-20260709164334627) | 4 | 0.298 | 4.1% | 168/171 | 0.02 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
+| [Will The Odyssey be the #1 searched movie on Google this yea](https://polymarket.com/market/will-the-odyssey-be-the-1-searched-movie-on-google-this-year-20260730181459216) | 4 | 0.59 | 9.4% | 68/171 | 0.02 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 6 (5) / 6 / +2.0c |
+| [Will You Can See Everything win Best Picture at the 99th Aca](https://polymarket.com/market/will-you-can-see-everything-win-best-picture-at-the-99th-academy-awards) | 22 | 0.368 | 0.4% | 171/171 | 0.01 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
+| [Will XRP dip to $0.60 by December 31, 2026?](https://polymarket.com/market/will-xrp-dip-to-0pt60-by-december-31-2026) | 3 | 0.125 | 4.4% | 105/171 | 0.01 | 0 | 0 | 0 | 0 | +0.00 | 1 / 0 stops | 0 (0) / 0 / - |
+| [Will Hyperliquid dip to $40 by December 31, 2026?](https://polymarket.com/market/will-hyperliquid-dip-to-40-by-december-31-2026-from-june-8-272) | 3 | 0.182 | 31.4% | 7/171 | 0.00 | 0 | 0 | 0 | 0 | +0.00 | 1 / 0 stops | 5 (1) / 4 / - |
+| [QFEX FDV above $200M one day after launch?](https://polymarket.com/market/qfex-fdv-above-200m-one-day-after-launch) | 3 | 0.49 | 13.1% | 15/171 | 0.00 | 0 | 0 | 0 | 0 | +0.00 | 3 / 0 stops | 0 (0) / 0 / - |
+| [Will OpenAI's public ticker be $OAI?](https://polymarket.com/market/will-openais-public-ticker-be-oai) | 10 | 0.425 | 2.8% | 11/171 | 0.00 | 0 | 0 | 0 | 0 | +0.00 | 1 / 0 stops | 0 (0) / 0 / - |
+| [Will Betmoar launch a token by September 30, 2027?](https://polymarket.com/market/will-betmoar-launch-a-token-by-september-30-2027) | 5 | 0.28 | 0.0% | 0/171 | 0.00 | 0 | 0 | 0 | 0 | +0.00 | 1 / 0 stops | 0 (0) / 0 / - |

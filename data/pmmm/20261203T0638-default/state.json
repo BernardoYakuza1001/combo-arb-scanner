@@ -2,7 +2,7 @@
  {
   "q": "Will OpenAI's public ticker be $OAI?",
   "cid": "0xaf8b8621cd892486813e6ba58778593000837e520f34e046753e754e979e2a00",
-  "reward": 0.001171487541329189,
+  "reward": 0.002165373708356804,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -18,7 +18,7 @@
  {
   "q": "Will the Ornn H100 Index be between $2.50 and $3.00 on December 31, 2026?",
   "cid": "0xd2c635e1ae17b1eed6bbecfd58764daafe67e223df7725fd90ea314768253708",
-  "reward": 0.01872586159492352,
+  "reward": 0.019311544683928747,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -44,7 +44,7 @@
  {
   "q": "Will You Can See Everything win Best Picture at the 99th Academy Awards?",
   "cid": "0x93e8902bf20d0c1097f232a20d4c63b3ace27f624c4f198c0eb48d148b6cfff5",
-  "reward": 0.010794229192386201,
+  "reward": 0.011037220041555981,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -54,7 +54,7 @@
  {
   "q": "Will XRP dip to $0.60 by December 31, 2026?",
   "cid": "0xb5b45b3339b7e1638f2dad684180b3536c69dd5094196bc0ee394d2c425c4a3d",
-  "reward": 0.008513477851351384,
+  "reward": 0.009693127376502518,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -70,7 +70,7 @@
  {
   "q": "Will the Ornn H200 Index be at least $7.50 on December 31, 2026?",
   "cid": "0x6eb990d7210ce454ec236e143cf3c9d25ab0cad20dbbf2760bc04a756e16bb7a",
-  "reward": 0.1302686385364738,
+  "reward": 0.13160979335377526,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -80,7 +80,7 @@
  {
   "q": "QFEX FDV above $200M one day after launch?",
   "cid": "0xcece7c22c9ca264d5f9b8a7fde41a339ca82f4113a9dcf1c6accf9bf01fb0501",
-  "reward": 0.0036065593020498756,
+  "reward": 0.004102815334563467,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -116,7 +116,7 @@
  {
   "q": "Will Tottenham Hotspur qualify for the 2027-28 UEFA Champions League?",
   "cid": "0x59c3a1c69c5506eb1f69d59147ab518faee25896db0572f26710e2286e5d499b",
-  "reward": 0.08989783393575615,
+  "reward": 0.09205552265417011,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -142,7 +142,7 @@
  {
   "q": "Will Darius Acuff Jr. win the 2026-27 NBA Rookie of the Year?",
   "cid": "0x9fdd044a58c60de1adfc85582c31852b3f34ba680270f0967fde73daf97c92eb",
-  "reward": 0.01982399427879337,
+  "reward": 0.02041140227228959,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -152,7 +152,7 @@
  {
   "q": "Will The Odyssey be the #1 searched movie on Google this year?",
   "cid": "0xaf0bd8bb48f7dfecb135e3867b0768e9ba296ed527a7d6b3de6839e9d985f8c2",
-  "reward": 0.01664354813722458,
+  "reward": 0.01771795518068871,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
