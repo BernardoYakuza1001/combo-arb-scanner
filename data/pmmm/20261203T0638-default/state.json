@@ -2,7 +2,7 @@
  {
   "q": "Will OpenAI's public ticker be $OAI?",
   "cid": "0xaf8b8621cd892486813e6ba58778593000837e520f34e046753e754e979e2a00",
-  "reward": 0.00982181411044608,
+  "reward": 0.010765438628574353,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -18,7 +18,7 @@
  {
   "q": "Will the Ornn H100 Index be between $2.50 and $3.00 on December 31, 2026?",
   "cid": "0xd2c635e1ae17b1eed6bbecfd58764daafe67e223df7725fd90ea314768253708",
-  "reward": 0.02229228644510539,
+  "reward": 0.02307020145944509,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -44,7 +44,7 @@
  {
   "q": "Will You Can See Everything win Best Picture at the 99th Academy Awards?",
   "cid": "0x93e8902bf20d0c1097f232a20d4c63b3ace27f624c4f198c0eb48d148b6cfff5",
-  "reward": 0.012599164924275104,
+  "reward": 0.012833441185495533,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -70,7 +70,7 @@
  {
   "q": "Will the Ornn H200 Index be at least $7.50 on December 31, 2026?",
   "cid": "0x6eb990d7210ce454ec236e143cf3c9d25ab0cad20dbbf2760bc04a756e16bb7a",
-  "reward": 0.14010232184590865,
+  "reward": 0.14211313638208223,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -100,6 +100,11 @@
     "ts": 1796287589.7959461,
     "kind": "pause",
     "mid": 0.41500000000000004
+   },
+   {
+    "ts": 1796292614.8355627,
+    "kind": "pause",
+    "mid": 0.34500000000000003
    }
   ]
  },
@@ -116,7 +121,7 @@
  {
   "q": "Will Tottenham Hotspur qualify for the 2027-28 UEFA Champions League?",
   "cid": "0x59c3a1c69c5506eb1f69d59147ab518faee25896db0572f26710e2286e5d499b",
-  "reward": 0.11227353978871751,
+  "reward": 0.11522172155549817,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -142,7 +147,7 @@
  {
   "q": "Will Darius Acuff Jr. win the 2026-27 NBA Rookie of the Year?",
   "cid": "0x9fdd044a58c60de1adfc85582c31852b3f34ba680270f0967fde73daf97c92eb",
-  "reward": 0.024245492978847673,
+  "reward": 0.026480917608881008,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -152,7 +157,7 @@
  {
   "q": "Will The Odyssey be the #1 searched movie on Google this year?",
   "cid": "0xaf0bd8bb48f7dfecb135e3867b0768e9ba296ed527a7d6b3de6839e9d985f8c2",
-  "reward": 0.022815332119816144,
+  "reward": 0.02753239113460944,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
