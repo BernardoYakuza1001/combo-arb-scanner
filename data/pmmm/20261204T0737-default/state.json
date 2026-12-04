@@ -17,6 +17,11 @@
     "ts": 1796385095.1132405,
     "kind": "pause",
     "mid": 0.55
+   },
+   {
+    "ts": 1796389940.150284,
+    "kind": "pause",
+    "mid": 0.55
    }
   ]
  },
@@ -39,7 +44,7 @@
  {
   "q": "Variational FDV above $800M one day after launch?",
   "cid": "0xbd549c211a4b156b03a37401348ffaf6b8fcce0182e3bb48f58179ccd1fc4094",
-  "reward": 0.33269628588926276,
+  "reward": 0.34048755771558586,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -65,7 +70,7 @@
  {
   "q": "Will Tottenham Hotspur qualify for the 2027-28 UEFA Champions League?",
   "cid": "0x59c3a1c69c5506eb1f69d59147ab518faee25896db0572f26710e2286e5d499b",
-  "reward": 0.11001743687746365,
+  "reward": 0.11130393248402311,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -106,7 +111,7 @@
  {
   "q": "Will XRP dip to $0.60 by December 31, 2026?",
   "cid": "0xb5b45b3339b7e1638f2dad684180b3536c69dd5094196bc0ee394d2c425c4a3d",
-  "reward": 0.01116673939220802,
+  "reward": 0.011421020045973786,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
