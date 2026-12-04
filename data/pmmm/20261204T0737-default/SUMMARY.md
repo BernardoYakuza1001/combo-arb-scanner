@@ -1,20 +1,20 @@
-# PMMM paper run — 2026-12-04 07:39 UTC, 3.17 h
+# PMMM paper run — 2026-12-04 07:39 UTC, 3.25 h
 
 9 markets, $200 each ($1,800 total), quotes at 75% of max spread.
 
-**Rewards accrued: $0.50  |  Trading P&L (marked at mid): $+0.00  |  Net: $+0.50**
-Per day at this pace: rewards $3.80, net $+3.80
+**Rewards accrued: $0.52  |  Trading P&L (marked at mid): $+0.00  |  Net: $+0.52**
+Per day at this pace: rewards $3.84, net $+3.84
 
-Worst case (all held shares sold at current best bids): trading P&L $+0.00, net $+0.50, per day $+3.80. Fills: 0; cash paid for shares still held: $0.00. Mode: quiet.
+Worst case (all held shares sold at current best bids): trading P&L $+0.00, net $+0.52, per day $+3.84. Fills: 0; cash paid for shares still held: $0.00. Mode: quiet.
 
 | Market | Pool $/d | Mid | Avg share | Scored min | Rewards $ | Fills | Merged sets | YES inv | NO inv | Trade P&L $ | Pauses | Tape trades (YES tok) / near mid / closest to my order |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| [Variational FDV above $800M one day after launch?](https://polymarket.com/market/variational-fdv-above-800m-one-day-after-launch-842-835-884) | 50 | 0.725 | 5.0% | 114/191 | 0.20 | 0 | 0 | 0 | 0 | +0.00 | 1 / 0 stops | 11 (6) / 8 / - |
-| [Will the Ornn H200 Index be at least $7.50 on December 31, 2](https://polymarket.com/market/will-the-ornn-h200-index-be-at-least-7pt50-on-december-31-2026-20260709164949071) | 69 | 0.279 | 2.1% | 135/191 | 0.14 | 0 | 0 | 0 | 0 | +0.00 | 1 / 0 stops | 1 (1) / 1 / - |
-| [Will Tottenham Hotspur qualify for the 2027-28 UEFA Champion](https://polymarket.com/market/will-tottenham-hotspur-qualify-for-the-2027-28-uefa-champions-league) | 4 | 0.285 | 15.5% | 191/191 | 0.07 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
-| [Will Team Falcons Make a Roster Change by December 31?](https://polymarket.com/market/will-team-falcons-make-a-roster-change-by-december-31) | 3 | 0.742 | 14.6% | 191/191 | 0.06 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
-| [Will Apple’s market capitalization be between $4.50T and $5.](https://polymarket.com/market/will-apples-market-capitalization-be-between-4pt50t-and-5pt00t-at-the-end-of-2026-1785882876126) | 4 | 0.325 | 14.1% | 61/191 | 0.02 | 0 | 0 | 0 | 0 | +0.00 | 3 / 0 stops | 0 (0) / 0 / - |
-| [Will Manchester City finish in last place in the 2026-27 Eng](https://polymarket.com/market/will-manchester-city-finish-in-last-place-in-the-2026-27-english-premier-league-season) | 3 | 0.365 | 2.4% | 171/191 | 0.01 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
-| [Will XRP dip to $0.60 by December 31, 2026?](https://polymarket.com/market/will-xrp-dip-to-0pt60-by-december-31-2026) | 3 | 0.25 | 2.9% | 66/191 | 0.00 | 0 | 0 | 0 | 0 | +0.00 | 2 / 0 stops | 4 (1) / 4 / +1.5c |
-| [Will Eintracht Frankfurt qualify for the 2027-28 UEFA Europa](https://polymarket.com/market/will-eintracht-frankfurt-qualify-for-the-2027-28-uefa-europa-league) | 4 | 0.38 | 0.0% | 0/191 | 0.00 | 0 | 0 | 0 | 0 | +0.00 | 1 / 0 stops | 0 (0) / 0 / - |
-| [Will the highest score achieved by an Anthropic Claude model](https://polymarket.com/market/will-the-highest-score-achieved-by-an-anthropic-claude-model-on-humanitys-last-exam-in-2026-be-70-or-higher-20260723190836289) | 5 | 0.205 | 0.0% | 0/191 | 0.00 | 0 | 0 | 0 | 0 | +0.00 | 1 / 0 stops | 0 (0) / 0 / - |
+| [Variational FDV above $800M one day after launch?](https://polymarket.com/market/variational-fdv-above-800m-one-day-after-launch-842-835-884) | 50 | 0.725 | 5.2% | 119/196 | 0.21 | 0 | 0 | 0 | 0 | +0.00 | 1 / 0 stops | 11 (6) / 8 / - |
+| [Will the Ornn H200 Index be at least $7.50 on December 31, 2](https://polymarket.com/market/will-the-ornn-h200-index-be-at-least-7pt50-on-december-31-2026-20260709164949071) | 69 | 0.279 | 2.1% | 135/196 | 0.14 | 0 | 0 | 0 | 0 | +0.00 | 1 / 0 stops | 1 (1) / 1 / - |
+| [Will Tottenham Hotspur qualify for the 2027-28 UEFA Champion](https://polymarket.com/market/will-tottenham-hotspur-qualify-for-the-2027-28-uefa-champions-league) | 4 | 0.285 | 15.4% | 196/196 | 0.07 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
+| [Will Team Falcons Make a Roster Change by December 31?](https://polymarket.com/market/will-team-falcons-make-a-roster-change-by-december-31) | 3 | 0.742 | 14.6% | 196/196 | 0.06 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
+| [Will Apple’s market capitalization be between $4.50T and $5.](https://polymarket.com/market/will-apples-market-capitalization-be-between-4pt50t-and-5pt00t-at-the-end-of-2026-1785882876126) | 4 | 0.325 | 14.1% | 61/196 | 0.02 | 0 | 0 | 0 | 0 | +0.00 | 3 / 0 stops | 0 (0) / 0 / - |
+| [Will Manchester City finish in last place in the 2026-27 Eng](https://polymarket.com/market/will-manchester-city-finish-in-last-place-in-the-2026-27-english-premier-league-season) | 3 | 0.365 | 2.3% | 176/196 | 0.01 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
+| [Will XRP dip to $0.60 by December 31, 2026?](https://polymarket.com/market/will-xrp-dip-to-0pt60-by-december-31-2026) | 3 | 0.25 | 2.8% | 69/196 | 0.00 | 0 | 0 | 0 | 0 | +0.00 | 2 / 0 stops | 4 (1) / 4 / +1.5c |
+| [Will Eintracht Frankfurt qualify for the 2027-28 UEFA Europa](https://polymarket.com/market/will-eintracht-frankfurt-qualify-for-the-2027-28-uefa-europa-league) | 4 | 0.38 | 0.0% | 0/196 | 0.00 | 0 | 0 | 0 | 0 | +0.00 | 1 / 0 stops | 0 (0) / 0 / - |
+| [Will the highest score achieved by an Anthropic Claude model](https://polymarket.com/market/will-the-highest-score-achieved-by-an-anthropic-claude-model-on-humanitys-last-exam-in-2026-be-70-or-higher-20260723190836289) | 5 | 0.205 | 0.0% | 0/196 | 0.00 | 0 | 0 | 0 | 0 | +0.00 | 1 / 0 stops | 0 (0) / 0 / - |
