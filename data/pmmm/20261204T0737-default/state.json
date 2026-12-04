@@ -12,7 +12,7 @@
  {
   "q": "Will the Ornn H200 Index be at least $7.50 on December 31, 2026?",
   "cid": "0x6eb990d7210ce454ec236e143cf3c9d25ab0cad20dbbf2760bc04a756e16bb7a",
-  "reward": 0.04260272515374784,
+  "reward": 0.04610436823220807,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -22,7 +22,7 @@
  {
   "q": "Variational FDV above $800M one day after launch?",
   "cid": "0xbd549c211a4b156b03a37401348ffaf6b8fcce0182e3bb48f58179ccd1fc4094",
-  "reward": 0.0038186979975058533,
+  "reward": 0.004407175269085767,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -32,7 +32,7 @@
  {
   "q": "Will Tottenham Hotspur qualify for the 2027-28 UEFA Champions League?",
   "cid": "0x59c3a1c69c5506eb1f69d59147ab518faee25896db0572f26710e2286e5d499b",
-  "reward": 0.017257576594067642,
+  "reward": 0.019179802265517208,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -68,7 +68,7 @@
  {
   "q": "Will Team Falcons Make a Roster Change by December 31?",
   "cid": "0xa3e734946c526b17a5a7a366128877773ba79ab18e39fe3c49f8fa8a01a6b39f",
-  "reward": 0.010889602739546131,
+  "reward": 0.012399496004865784,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -78,7 +78,7 @@
  {
   "q": "Will Manchester City finish in last place in the 2026-27 English Premier League season?",
   "cid": "0xeee67c2a9013264ab31bb23a621cc60626cf98a7f71ab836f315d5d0db28e469",
-  "reward": 0.0029156654673193117,
+  "reward": 0.003492206018538754,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
