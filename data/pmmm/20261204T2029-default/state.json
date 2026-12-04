@@ -2,7 +2,7 @@
  {
   "q": "Predict.fun FDV above $1B one day after launch?",
   "cid": "0x22f1b2d9494340727bd949b2be955d42c643442eb581edbc3b6085315cea227a",
-  "reward": 0.13197125058750558,
+  "reward": 0.13716597353961174,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -38,7 +38,7 @@
  {
   "q": "Will the US economy be overheating at the end of 2026?",
   "cid": "0x4e54fc57fcd566b9c7a25fe7a6ed9596ffe1eb95489ba25575b1c4af0ac798f6",
-  "reward": 0.051150776445646515,
+  "reward": 0.05307984812827278,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -54,7 +54,7 @@
  {
   "q": "Will the Ornn H100 Index be between $2.50 and $3.00 on December 31, 2026?",
   "cid": "0xd2c635e1ae17b1eed6bbecfd58764daafe67e223df7725fd90ea314768253708",
-  "reward": 0.13678300859886774,
+  "reward": 0.13929618094370816,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -64,7 +64,7 @@
  {
   "q": "Arc FDV above $500M one day after launch?",
   "cid": "0x286b3fc97a7b2dfa5d5e0ee81fef4c5f5818b58cbb957f3edada978600c279a2",
-  "reward": 0.01750324813187724,
+  "reward": 0.01903309563501857,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -100,7 +100,7 @@
  {
   "q": "Will OpenAI\u2019s market cap be $1.5T or greater at market close on IPO day by December 31, 20",
   "cid": "0x258cf80073b2deb3b08b53bd96715db3924458eb6d80ad670089cc639aa00260",
-  "reward": 0.3313363695475564,
+  "reward": 0.334409883151122,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -120,7 +120,7 @@
  {
   "q": "Will Team Falcons Make a Roster Change by December 31?",
   "cid": "0xa3e734946c526b17a5a7a366128877773ba79ab18e39fe3c49f8fa8a01a6b39f",
-  "reward": 0.11569699618697864,
+  "reward": 0.11875174378951155,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -130,7 +130,7 @@
  {
   "q": "Will Brazil\u2019s Annual Inflation in 2026 be between 4.50% and 4.99%?",
   "cid": "0x37b4fd9e4e688b9fb124db1a58ae2c601bc87b1d283690b64885c09bfac66359",
-  "reward": 0.0944512791606742,
+  "reward": 0.09678513451069465,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
