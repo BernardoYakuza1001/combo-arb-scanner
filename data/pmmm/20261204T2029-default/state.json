@@ -2,7 +2,7 @@
  {
   "q": "Predict.fun FDV above $1B one day after launch?",
   "cid": "0x22f1b2d9494340727bd949b2be955d42c643442eb581edbc3b6085315cea227a",
-  "reward": 0.08186609353322932,
+  "reward": 0.08411182974433916,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -48,7 +48,7 @@
  {
   "q": "Will the Ornn H100 Index be between $2.50 and $3.00 on December 31, 2026?",
   "cid": "0xd2c635e1ae17b1eed6bbecfd58764daafe67e223df7725fd90ea314768253708",
-  "reward": 0.067283445421538,
+  "reward": 0.07303319968995022,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -94,7 +94,7 @@
  {
   "q": "Will OpenAI\u2019s market cap be $1.5T or greater at market close on IPO day by December 31, 20",
   "cid": "0x258cf80073b2deb3b08b53bd96715db3924458eb6d80ad670089cc639aa00260",
-  "reward": 0.17533539048057672,
+  "reward": 0.20321855828079746,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -104,7 +104,7 @@
  {
   "q": "Will Kyren Williams have 799.5+ rushing yards in the 2026-27 NFL regular season?",
   "cid": "0xcec16be0ae98bef7a7c70754efd3aecdab1fe5fb313f24eda32167fb26d699fe",
-  "reward": 0.0,
+  "reward": 0.00094916522979311,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -114,7 +114,7 @@
  {
   "q": "Will Team Falcons Make a Roster Change by December 31?",
   "cid": "0xa3e734946c526b17a5a7a366128877773ba79ab18e39fe3c49f8fa8a01a6b39f",
-  "reward": 0.05248569791009022,
+  "reward": 0.05594743517151358,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -124,7 +124,7 @@
  {
   "q": "Will Brazil\u2019s Annual Inflation in 2026 be between 4.50% and 4.99%?",
   "cid": "0x37b4fd9e4e688b9fb124db1a58ae2c601bc87b1d283690b64885c09bfac66359",
-  "reward": 0.04750308630800683,
+  "reward": 0.049638183120972824,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
