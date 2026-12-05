@@ -2,7 +2,7 @@
  {
   "q": "Predict.fun FDV above $1B one day after launch?",
   "cid": "0x22f1b2d9494340727bd949b2be955d42c643442eb581edbc3b6085315cea227a",
-  "reward": 0.1660023062193339,
+  "reward": 0.17943334388896004,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -12,7 +12,7 @@
  {
   "q": "Will Phantom launch a token by December 31, 2027?",
   "cid": "0x9f26a626d02ee873013a0cad975a052c128131fb458a3a281305177f13632e8e",
-  "reward": 0.008087309006876712,
+  "reward": 0.008442025152007811,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -38,7 +38,7 @@
  {
   "q": "Will the US economy be overheating at the end of 2026?",
   "cid": "0x4e54fc57fcd566b9c7a25fe7a6ed9596ffe1eb95489ba25575b1c4af0ac798f6",
-  "reward": 0.06311127514082837,
+  "reward": 0.06426253698614708,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -54,7 +54,7 @@
  {
   "q": "Will the Ornn H100 Index be between $2.50 and $3.00 on December 31, 2026?",
   "cid": "0xd2c635e1ae17b1eed6bbecfd58764daafe67e223df7725fd90ea314768253708",
-  "reward": 0.1556162972180846,
+  "reward": 0.1575801438302851,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -64,7 +64,7 @@
  {
   "q": "Arc FDV above $500M one day after launch?",
   "cid": "0x286b3fc97a7b2dfa5d5e0ee81fef4c5f5818b58cbb957f3edada978600c279a2",
-  "reward": 0.02556568799681528,
+  "reward": 0.026546116550646547,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -100,7 +100,7 @@
  {
   "q": "Will OpenAI\u2019s market cap be $1.5T or greater at market close on IPO day by December 31, 20",
   "cid": "0x258cf80073b2deb3b08b53bd96715db3924458eb6d80ad670089cc639aa00260",
-  "reward": 0.35329561445829105,
+  "reward": 0.35604439446670055,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -120,7 +120,7 @@
  {
   "q": "Will Team Falcons Make a Roster Change by December 31?",
   "cid": "0xa3e734946c526b17a5a7a366128877773ba79ab18e39fe3c49f8fa8a01a6b39f",
-  "reward": 0.1370895341733969,
+  "reward": 0.14014893416027374,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -130,7 +130,7 @@
  {
   "q": "Will Brazil\u2019s Annual Inflation in 2026 be between 4.50% and 4.99%?",
   "cid": "0x37b4fd9e4e688b9fb124db1a58ae2c601bc87b1d283690b64885c09bfac66359",
-  "reward": 0.11056275910281425,
+  "reward": 0.11259841007224813,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
