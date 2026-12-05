@@ -1,0 +1,134 @@
+[
+ {
+  "q": "Will David Sacks leave the Trump administration before 2027?",
+  "cid": "0x41e7c27975bd53fe08a5ab30960934bfea92b60b88f56ee9d9b42b8b0c97d98d",
+  "reward": 0.0021276985677390107,
+  "mtm": 0.0,
+  "yes": 0.0,
+  "no": 0.0,
+  "merged": 0.0,
+  "fills": []
+ },
+ {
+  "q": "Will there be at least 10000 measles cases in the U.S. in 2026?",
+  "cid": "0x1d916047bbca1be9808076a0590c17ff113fb92986a4b4bc7f0f962642158827",
+  "reward": 0.010634905760585511,
+  "mtm": 0.0,
+  "yes": 0.0,
+  "no": 0.0,
+  "merged": 0.0,
+  "fills": []
+ },
+ {
+  "q": "Will Slingshot launch a token by June 30, 2027?",
+  "cid": "0x0b68d4c53d651a4ef055f000898d8bc59e67bc8aedd8cd011c9b295fbdcdbf8b",
+  "reward": 0.0,
+  "mtm": 0.0,
+  "yes": 0.0,
+  "no": 0.0,
+  "merged": 0.0,
+  "fills": [
+   {
+    "ts": 1796501253.1176152,
+    "kind": "pause",
+    "mid": 0.65
+   }
+  ]
+ },
+ {
+  "q": "Will Liverpool finish in the top 4 of the 2026-27 English Premier League season?",
+  "cid": "0x82f1c3766c194d0d12fa27b5c6092dcf6f4ed641a9b32ce35d3735ac29efe43e",
+  "reward": 0.0002100754800231673,
+  "mtm": 0.0,
+  "yes": 0.0,
+  "no": 0.0,
+  "merged": 0.0,
+  "fills": []
+ },
+ {
+  "q": "Will Fuse launch a token by December 31, 2026?",
+  "cid": "0xca3611bc0c462d7815a9431488dc3f262e82a7af731c3a4d877ac8df1e19b824",
+  "reward": 0.0037201848068521754,
+  "mtm": 0.0,
+  "yes": 0.0,
+  "no": 0.0,
+  "merged": 0.0,
+  "fills": []
+ },
+ {
+  "q": "Will Reya launch a token by December 31, 2026?",
+  "cid": "0x5b534e0f41523ad9cce972e32e223b33fc8180cba7c1d9b849f62a6c00848eb1",
+  "reward": 0.0,
+  "mtm": 0.0,
+  "yes": 0.0,
+  "no": 0.0,
+  "merged": 0.0,
+  "fills": []
+ },
+ {
+  "q": "Will Microsoft be the third-largest company in the world by market cap on December 31?",
+  "cid": "0x9f5001a1e6542f81fc296bfcf73764a1c7ab2767d8c036441ab222a01da585e9",
+  "reward": 0.0,
+  "mtm": 0.0,
+  "yes": 0.0,
+  "no": 0.0,
+  "merged": 0.0,
+  "fills": []
+ },
+ {
+  "q": "Will Eintracht Frankfurt qualify for the 2027-28 UEFA Europa League?",
+  "cid": "0xab19bbbbc0817ece24929365e72a36f6bd50d074fd9e451414755d68117533f1",
+  "reward": 0.0,
+  "mtm": 0.0,
+  "yes": 0.0,
+  "no": 0.0,
+  "merged": 0.0,
+  "fills": [
+   {
+    "ts": 1796501343.1183708,
+    "kind": "pause",
+    "mid": 0.375
+   }
+  ]
+ },
+ {
+  "q": "Will Predict.fun launch a token by June 30, 2027?",
+  "cid": "0xb37bf0336b895f6b67b7f68bdb3a0ebcedfb9eb76b39301c4d4f4c81958bd6c0",
+  "reward": 0.0,
+  "mtm": 0.0,
+  "yes": 0.0,
+  "no": 0.0,
+  "merged": 0.0,
+  "fills": []
+ },
+ {
+  "q": "QFEX FDV above $500M one day after launch?",
+  "cid": "0x0f4ab44feca6873b25fa258b0d066688eb2f71fdd8431e9094d9d191dfdad955",
+  "reward": 0.0,
+  "mtm": 0.0,
+  "yes": 0.0,
+  "no": 0.0,
+  "merged": 0.0,
+  "fills": []
+ },
+ {
+  "q": "Arc FDV above $5B one day after launch?",
+  "cid": "0x7c123460eebb9f87a988db2260bc9f1971412694b729cfc4281d2d26739779cf",
+  "reward": 4.111597775151339e-32,
+  "mtm": 0.0,
+  "yes": 0.0,
+  "no": 0.0,
+  "merged": 0.0,
+  "fills": []
+ },
+ {
+  "q": "Will Zcash dip to $400 by December 31, 2026?",
+  "cid": "0x529c408856960854ab8217c815333c237cfc9b9eda180a750a4f6bb2306a7605",
+  "reward": 0.0,
+  "mtm": 0.0,
+  "yes": 0.0,
+  "no": 0.0,
+  "merged": 0.0,
+  "fills": []
+ }
+]
