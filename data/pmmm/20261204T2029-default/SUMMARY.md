@@ -1,23 +1,23 @@
-# PMMM paper run — 2026-12-04 20:31 UTC, 5.25 h
+# PMMM paper run — 2026-12-04 20:31 UTC, 5.33 h
 
 12 markets, $200 each ($2,400 total), quotes at 75% of max spread.
 
-**Rewards accrued: $1.59  |  Trading P&L (marked at mid): $-8.77  |  Net: $-7.18**
-Per day at this pace: rewards $7.27, net $-32.84
+**Rewards accrued: $1.62  |  Trading P&L (marked at mid): $-8.77  |  Net: $-7.16**
+Per day at this pace: rewards $7.28, net $-32.20
 
-Worst case (all held shares sold at current best bids): trading P&L $-8.77, net $-7.18, per day $-32.84. Fills: 1; cash paid for shares still held: $8.77. Mode: quiet.
+Worst case (all held shares sold at current best bids): trading P&L $-8.77, net $-7.16, per day $-32.20. Fills: 1; cash paid for shares still held: $8.77. Mode: quiet.
 
 | Market | Pool $/d | Mid | Avg share | Scored min | Rewards $ | Fills | Merged sets | YES inv | NO inv | Trade P&L $ | Pauses | Tape trades (YES tok) / near mid / closest to my order |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| [Will OpenAI’s market cap be $1.5T or greater at market close](https://polymarket.com/market/will-openais-market-cap-be-1pt5t-or-greater-at-market-close-on-ipo-day-by-december-31-2027-911) | 41 | 0.166 | 4.6% | 316/316 | 0.41 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 1 (0) / 1 / +0.3c |
-| [Will the Ornn H100 Index be between $2.50 and $3.00 on Decem](https://polymarket.com/market/will-the-ornn-h100-index-be-between-2pt50-and-3pt00-on-december-31-2026-20260709164334627) | 4 | 0.359 | 25.3% | 301/316 | 0.21 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
-| [Will Team Falcons Make a Roster Change by December 31?](https://polymarket.com/market/will-team-falcons-make-a-roster-change-by-december-31) | 3 | 0.742 | 30.6% | 316/316 | 0.20 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
-| [Will Brazil’s Annual Inflation in 2026 be between 4.50% and ](https://polymarket.com/market/will-brazils-annual-inflation-in-2026-be-between-4pt50-and-4pt99) | 3 | 0.142 | 22.2% | 316/316 | 0.15 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
-| [Will the US economy be overheating at the end of 2026?](https://polymarket.com/market/will-the-us-economy-be-overheating-at-the-end-of-2026) | 5 | 0.583 | 9.8% | 277/316 | 0.09 | 0 | 0 | 0 | 0 | +0.00 | 1 / 0 stops | 12 (5) / 12 / +0.4c |
-| [Arc FDV above $500M one day after launch?](https://polymarket.com/market/arc-fdv-above-500m-one-day-after-launch) | 3 | 0.53 | 10.2% | 139/316 | 0.03 | 0 | 0 | 0 | 0 | +0.00 | 1 / 0 stops | 3 (2) / 2 / - |
-| [Will Phantom launch a token by December 31, 2027?](https://polymarket.com/market/will-phantom-launch-a-token-by-december-31-2027) | 3 | 0.19 | 4.5% | 153/316 | 0.01 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
-| [Will Kyren Williams have 799.5+ rushing yards in the 2026-27](https://polymarket.com/market/kyren-williams-799pt5-rushing-yards-2026-27) | 4 | 0.78 | 12.9% | 5/316 | 0.00 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
-| [QFEX FDV above $500M one day after launch?](https://polymarket.com/market/qfex-fdv-above-500m-one-day-after-launch) | 3 | 0.24 | 0.0% | 2/316 | 0.00 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
-| [Will the highest score achieved by an Anthropic Claude model](https://polymarket.com/market/will-the-highest-score-achieved-by-an-anthropic-claude-model-on-humanitys-last-exam-in-2026-be-70-or-higher-20260723190836289) | 5 | 0.2 | 0.0% | 0/316 | 0.00 | 0 | 0 | 0 | 0 | +0.00 | 2 / 0 stops | 0 (0) / 0 / - |
-| [Will Daylight launch a token by December 31, 2027?](https://polymarket.com/market/will-daylight-launch-a-token-by-december-31-2027) | 3 | 0.32 | 0.0% | 0/316 | 0.00 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
-| [Predict.fun FDV above $1B one day after launch?](https://polymarket.com/market/predictfun-fdv-above-1b-one-day-after-launch) | 50 | 0.423 | 5.1% | 270/316 | 0.48 | 2 | 0 | 0 | 0 | -8.77 | 1 / 1 stops | 11 (4) / 11 / -2.1c |
+| [Will OpenAI’s market cap be $1.5T or greater at market close](https://polymarket.com/market/will-openais-market-cap-be-1pt5t-or-greater-at-market-close-on-ipo-day-by-december-31-2027-911) | 41 | 0.166 | 4.5% | 321/321 | 0.42 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 1 (0) / 1 / +0.3c |
+| [Will the Ornn H100 Index be between $2.50 and $3.00 on Decem](https://polymarket.com/market/will-the-ornn-h100-index-be-between-2pt50-and-3pt00-on-december-31-2026-20260709164334627) | 4 | 0.352 | 25.1% | 306/321 | 0.21 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
+| [Will Team Falcons Make a Roster Change by December 31?](https://polymarket.com/market/will-team-falcons-make-a-roster-change-by-december-31) | 3 | 0.742 | 30.5% | 321/321 | 0.20 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
+| [Will Brazil’s Annual Inflation in 2026 be between 4.50% and ](https://polymarket.com/market/will-brazils-annual-inflation-in-2026-be-between-4pt50-and-4pt99) | 3 | 0.142 | 22.1% | 321/321 | 0.15 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
+| [Will the US economy be overheating at the end of 2026?](https://polymarket.com/market/will-the-us-economy-be-overheating-at-the-end-of-2026) | 5 | 0.588 | 9.7% | 282/321 | 0.10 | 0 | 0 | 0 | 0 | +0.00 | 1 / 0 stops | 12 (5) / 12 / +0.4c |
+| [Arc FDV above $500M one day after launch?](https://polymarket.com/market/arc-fdv-above-500m-one-day-after-launch) | 3 | 0.53 | 10.2% | 139/321 | 0.03 | 0 | 0 | 0 | 0 | +0.00 | 1 / 0 stops | 3 (2) / 2 / - |
+| [Will Phantom launch a token by December 31, 2027?](https://polymarket.com/market/will-phantom-launch-a-token-by-december-31-2027) | 3 | 0.19 | 4.5% | 158/321 | 0.01 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
+| [Will Kyren Williams have 799.5+ rushing yards in the 2026-27](https://polymarket.com/market/kyren-williams-799pt5-rushing-yards-2026-27) | 4 | 0.78 | 12.9% | 5/321 | 0.00 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
+| [QFEX FDV above $500M one day after launch?](https://polymarket.com/market/qfex-fdv-above-500m-one-day-after-launch) | 3 | 0.24 | 0.0% | 2/321 | 0.00 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
+| [Will the highest score achieved by an Anthropic Claude model](https://polymarket.com/market/will-the-highest-score-achieved-by-an-anthropic-claude-model-on-humanitys-last-exam-in-2026-be-70-or-higher-20260723190836289) | 5 | 0.2 | 0.0% | 0/321 | 0.00 | 0 | 0 | 0 | 0 | +0.00 | 2 / 0 stops | 0 (0) / 0 / - |
+| [Will Daylight launch a token by December 31, 2027?](https://polymarket.com/market/will-daylight-launch-a-token-by-december-31-2027) | 3 | 0.32 | 0.0% | 0/321 | 0.00 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
+| [Predict.fun FDV above $1B one day after launch?](https://polymarket.com/market/predictfun-fdv-above-1b-one-day-after-launch) | 50 | 0.419 | 5.2% | 275/321 | 0.50 | 2 | 0 | 0 | 0 | -8.77 | 1 / 1 stops | 11 (4) / 11 / -2.1c |
