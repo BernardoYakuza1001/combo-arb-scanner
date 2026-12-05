@@ -2,7 +2,7 @@
  {
   "q": "Will David Sacks leave the Trump administration before 2027?",
   "cid": "0x41e7c27975bd53fe08a5ab30960934bfea92b60b88f56ee9d9b42b8b0c97d98d",
-  "reward": 0.0036298177877462693,
+  "reward": 0.004879560914348908,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -12,7 +12,7 @@
  {
   "q": "Will there be at least 10000 measles cases in the U.S. in 2026?",
   "cid": "0x1d916047bbca1be9808076a0590c17ff113fb92986a4b4bc7f0f962642158827",
-  "reward": 0.019810627421905085,
+  "reward": 0.028858399016103282,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -38,7 +38,7 @@
  {
   "q": "Will Liverpool finish in the top 4 of the 2026-27 English Premier League season?",
   "cid": "0x82f1c3766c194d0d12fa27b5c6092dcf6f4ed641a9b32ce35d3735ac29efe43e",
-  "reward": 0.0003851383800424733,
+  "reward": 0.0005602640723418414,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -48,7 +48,7 @@
  {
   "q": "Will Fuse launch a token by December 31, 2026?",
   "cid": "0xca3611bc0c462d7815a9431488dc3f262e82a7af731c3a4d877ac8df1e19b824",
-  "reward": 0.005962586012817308,
+  "reward": 0.007362992261508535,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -68,7 +68,7 @@
  {
   "q": "Will Microsoft be the third-largest company in the world by market cap on December 31?",
   "cid": "0x9f5001a1e6542f81fc296bfcf73764a1c7ab2767d8c036441ab222a01da585e9",
-  "reward": 0.0006352417006767746,
+  "reward": 0.0024775359705981378,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -114,7 +114,7 @@
  {
   "q": "Arc FDV above $5B one day after launch?",
   "cid": "0x7c123460eebb9f87a988db2260bc9f1971412694b729cfc4281d2d26739779cf",
-  "reward": 8.49823895615997e-32,
+  "reward": 0.0013340779349714624,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -129,6 +129,12 @@
   "yes": 0.0,
   "no": 0.0,
   "merged": 0.0,
-  "fills": []
+  "fills": [
+   {
+    "ts": 1796501898.122785,
+    "kind": "pause",
+    "mid": 0.22
+   }
+  ]
  }
 ]
