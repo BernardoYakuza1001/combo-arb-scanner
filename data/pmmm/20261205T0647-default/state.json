@@ -2,7 +2,7 @@
  {
   "q": "Will David Sacks leave the Trump administration before 2027?",
   "cid": "0x41e7c27975bd53fe08a5ab30960934bfea92b60b88f56ee9d9b42b8b0c97d98d",
-  "reward": 0.012200814969274188,
+  "reward": 0.017779618098439705,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -12,7 +12,7 @@
  {
   "q": "Predict.fun FDV above $1B one day after launch?",
   "cid": "0x22f1b2d9494340727bd949b2be955d42c643442eb581edbc3b6085315cea227a",
-  "reward": 0.016668029202512907,
+  "reward": 0.033441602092542516,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -38,7 +38,7 @@
  {
   "q": "Will Microsoft be the third-largest company in the world by market cap on December 31?",
   "cid": "0x9f5001a1e6542f81fc296bfcf73764a1c7ab2767d8c036441ab222a01da585e9",
-  "reward": 0.0005252436527437296,
+  "reward": 0.0007700944620849639,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -48,7 +48,7 @@
  {
   "q": "Will Hyperliquid hit $100 by September 30, 2027?",
   "cid": "0xa79e655fab0c7fbf5143b44ac59da165b7a65d77070fd7ab40ee0b8e2fd20c38",
-  "reward": 0.00517549121720432,
+  "reward": 0.00769938331083228,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -58,7 +58,7 @@
  {
   "q": "Will the 30-year Treasury yield dip below 5.15% before 2027?",
   "cid": "0x68a180ed856f8cca423d4ead77691be2468b73c519b4078865d177000a96a208",
-  "reward": 0.0055130593146836115,
+  "reward": 0.007839154466655132,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -84,7 +84,7 @@
  {
   "q": "Will Romeo Doubs have 6.5+ receiving touchdowns in the 2026-27 NFL regular season?",
   "cid": "0x7664621fb6d851596b773f09d65bf105887c53497d1044014bf128bb3c616cf7",
-  "reward": 0.003971919130063619,
+  "reward": 0.0059629921237391095,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -94,7 +94,7 @@
  {
   "q": "Will Papertrade launch a token by June 30, 2027?",
   "cid": "0x3bea0eba20dea61b7a6ac988f9dec037c7315f7c2e72ffa34a3fd3df20c94810",
-  "reward": 0.004889228324498465,
+  "reward": 0.007226327154994714,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -104,7 +104,7 @@
  {
   "q": "Will Team Falcons Make a Roster Change by December 31?",
   "cid": "0xa3e734946c526b17a5a7a366128877773ba79ab18e39fe3c49f8fa8a01a6b39f",
-  "reward": 0.006822308305829411,
+  "reward": 0.009923357535751872,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -114,7 +114,7 @@
  {
   "q": "Will Zcash dip to $400 by December 31, 2026?",
   "cid": "0x529c408856960854ab8217c815333c237cfc9b9eda180a750a4f6bb2306a7605",
-  "reward": 0.0033280006443571,
+  "reward": 0.006436510786639267,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -124,7 +124,7 @@
  {
   "q": "Will OpenAI\u2019s market cap be $1.5T or greater at market close on IPO day by December 31, 20",
   "cid": "0x258cf80073b2deb3b08b53bd96715db3924458eb6d80ad670089cc639aa00260",
-  "reward": 0.006648426656917382,
+  "reward": 0.009138657245131658,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
