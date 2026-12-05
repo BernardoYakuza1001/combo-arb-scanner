@@ -1,8 +1,8 @@
 # Combinatorial arbitrage report — verdict: **FAIL**
 
-Collected 20.99 days. Episodes 3654, qualifying 21 across 11 events; qualifying profit $274.74 (~$91.6/week).
+Collected 21.53 days. Episodes 3711, qualifying 24 across 12 events; qualifying profit $708.39 (~$230.3/week).
 
-Median time seen open (all episodes): 4.305 s; share lasting >= 10 s: 0.426. In-play at start: 0.595.
+Median time seen open (all episodes): 4.34 s; share lasting >= 10 s: 0.428. In-play at start: 0.591.
 
 | Gate | Met |
 |---|---|
@@ -13,16 +13,18 @@ Median time seen open (all episodes): 4.305 s; share lasting >= 10 s: 0.426. In-
 
 | Kind | Episodes | Qualifying | Qualifying profit |
 |---|---|---|---|
-| series | 102 | 1 | $1.62 |
+| series | 107 | 4 | $435.27 |
 | total | 809 | 13 | $255.69 |
-| margin | 1318 | 6 | $15.99 |
-| hit_up | 1048 | 1 | $1.43 |
+| margin | 1332 | 6 | $15.99 |
+| hit_up | 1086 | 1 | $1.43 |
 | hit_dn | 377 | 0 | $0.00 |
 
 ## Largest qualifying episodes
 
+- 2026-12-05T00:34:07.948Z Valorant: YFP Gaming vs Team Envy (BO3) - VCT Americas Kickoff: North America Qualifier Playoffs: edge 39.78%, $400.24 on 1008 sets, seen 93.43 s, in-play True | Map Handicap: NV (-1.5) vs YFP Gaming (+1.5) -> YFP Gaming + Games Total: O/U 2.5 Under
 - 2026-11-27T02:19:01.442Z Santiago Wanderers vs. Deportes Recoleta - More Markets: edge 9.94%, $95.77 on 1041 sets, seen 85.52 s, in-play True | Santiago Wanderers vs. Deportes Recoleta: O/U 4.5 Under + Santiago Wanderers vs. Deportes Recoleta: O/U 3.5 Over
 - 2026-11-27T02:19:01.442Z Santiago Wanderers vs. Deportes Recoleta - More Markets: edge 9.94%, $95.77 on 1041 sets, seen 87.01 s, in-play True | Santiago Wanderers vs. Deportes Recoleta: O/U 5.5 Under + Santiago Wanderers vs. Deportes Recoleta: O/U 3.5 Over
+- 2026-12-04T23:24:52.412Z Valorant: YFP Gaming vs Team Envy (BO3) - VCT Americas Kickoff: North America Qualifier Playoffs: edge 1.83%, $29.76 on 3677 sets, seen 4134.3 s, in-play True | Map Handicap: NV (-1.5) vs YFP Gaming (+1.5) -> YFP Gaming + Games Total: O/U 2.5 Under
 - 2026-11-30T02:01:23.285Z Raiders vs. Browns: edge 43.71%, $8.74 on 20 sets, seen 32.47 s, in-play True | Raiders vs. Browns: O/U 52.5 Over + Raiders vs. Browns: O/U 54.5 Under
 - 2026-11-30T02:01:23.285Z Raiders vs. Browns: edge 42.56%, $8.51 on 20 sets, seen 32.47 s, in-play True | Raiders vs. Browns: O/U 46.5 Over + Raiders vs. Browns: O/U 54.5 Under
 - 2026-11-30T02:01:30.363Z Raiders vs. Browns: edge 38.38%, $7.68 on 20 sets, seen 25.4 s, in-play True | Raiders vs. Browns: O/U 44.5 Over + Raiders vs. Browns: O/U 54.5 Under
@@ -34,5 +36,3 @@ Median time seen open (all episodes): 4.305 s; share lasting >= 10 s: 0.426. In-
 - 2026-11-27T10:11:46.378Z Jong Ajax Amsterdam vs. Heracles Almelo - More Markets: edge 1.53%, $4.33 on 428 sets, seen 62.51 s, in-play True | Spread: Jong Ajax Amsterdam (-4.5) -> Heracles Almelo + Spread: Jong Ajax Amsterdam (-2.5) -> Jong Ajax Amsterdam
 - 2026-11-16T00:09:36.428Z 49ers vs. Cowboys: edge 1.28%, $4.15 on 1379 sets, seen 39.65 s, in-play True | Spread: 49ers (-4.5) -> Cowboys + Spread: 49ers (-3.5) -> 49ers
 - 2026-11-27T10:05:49.507Z Counter-Strike: Imperial vs Wildcard (BO3) - PGL Major Singapore Stage 1: edge 2.14%, $4.04 on 246 sets, seen 59.43 s, in-play True | Counter-Strike: Imperial vs Wildcard - Map 2 Winner -> Imperial + Map 2 Rounds Handicap: Imperial (-3.5) vs Wildcard (+3.5) -> Wildcard
-- 2026-11-30T02:01:23.285Z Raiders vs. Browns: edge 19.79%, $3.96 on 20 sets, seen 32.47 s, in-play True | Raiders vs. Browns: O/U 34.5 Over + Raiders vs. Browns: O/U 54.5 Under
-- 2026-11-14T04:27:00.387Z Warriors vs. Spurs: edge 1.81%, $2.67 on 148 sets, seen 20.32 s, in-play True | Warriors vs. Spurs: O/U 222.5 Under + Warriors vs. Spurs: O/U 220.5 Over
