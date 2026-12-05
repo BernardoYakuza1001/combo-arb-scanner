@@ -1,17 +1,17 @@
 {
- "days": 21.53,
- "episodes": 3711,
+ "days": 21.98,
+ "episodes": 3743,
  "qualifying": 24,
  "qualifying_events": 12,
  "qualifying_profit_usd": 708.39,
- "weekly_profit_usd": 230.3,
+ "weekly_profit_usd": 225.57,
  "median_seen_s_all": 4.34,
- "share_seen_ge_min": 0.428,
+ "share_seen_ge_min": 0.429,
  "median_edge_all": 0.003588900000000006,
- "in_play_share": 0.591,
+ "in_play_share": 0.587,
  "by_kind": {
   "series": {
-   "episodes": 107,
+   "episodes": 112,
    "qualifying": 4,
    "profit_q": 435.2720352614998
   },
@@ -21,17 +21,17 @@
    "profit_q": 255.69044561799973
   },
   "margin": {
-   "episodes": 1332,
+   "episodes": 1334,
    "qualifying": 6,
    "profit_q": 15.993757924500127
   },
   "hit_up": {
-   "episodes": 1086,
+   "episodes": 1110,
    "qualifying": 1,
    "profit_q": 1.4320208174000157
   },
   "hit_dn": {
-   "episodes": 377,
+   "episodes": 378,
    "qualifying": 0,
    "profit_q": 0.0
   }
