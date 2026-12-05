@@ -1,23 +1,23 @@
-# PMMM paper run — 2026-12-05 06:48 UTC, 3.25 h
+# PMMM paper run — 2026-12-05 06:48 UTC, 3.33 h
 
 12 markets, $200 each ($2,400 total), quotes at 75% of max spread.
 
-**Rewards accrued: $0.99  |  Trading P&L (marked at mid): $+0.00  |  Net: $+0.99**
-Per day at this pace: rewards $7.28, net $+7.28
+**Rewards accrued: $1.01  |  Trading P&L (marked at mid): $+0.00  |  Net: $+1.01**
+Per day at this pace: rewards $7.25, net $+7.25
 
-Worst case (all held shares sold at current best bids): trading P&L $+0.00, net $+0.99, per day $+7.28. Fills: 0; cash paid for shares still held: $0.00. Mode: quiet.
+Worst case (all held shares sold at current best bids): trading P&L $+0.00, net $+1.01, per day $+7.25. Fills: 0; cash paid for shares still held: $0.00. Mode: quiet.
 
 | Market | Pool $/d | Mid | Avg share | Scored min | Rewards $ | Fills | Merged sets | YES inv | NO inv | Trade P&L $ | Pauses | Tape trades (YES tok) / near mid / closest to my order |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| [Predict.fun FDV above $1B one day after launch?](https://polymarket.com/market/predictfun-fdv-above-1b-one-day-after-launch) | 50 | 0.404 | 3.9% | 196/196 | 0.26 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 6 (2) / 6 / +2.6c |
-| [Will David Sacks leave the Trump administration before 2027?](https://polymarket.com/market/will-david-sacks-leave-the-trump-administration-before-2027) | 10 | 0.137 | 10.5% | 196/196 | 0.14 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
-| [Will Team Falcons Make a Roster Change by December 31?](https://polymarket.com/market/will-team-falcons-make-a-roster-change-by-december-31) | 3 | 0.742 | 29.2% | 196/196 | 0.12 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
-| [Will OpenAI’s market cap be $1.5T or greater at market close](https://polymarket.com/market/will-openais-market-cap-be-1pt5t-or-greater-at-market-close-on-ipo-day-by-december-31-2027-911) | 41 | 0.151 | 2.1% | 196/196 | 0.12 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 3 (3) / 3 / +2.6c |
-| [Will Papertrade launch a token by June 30, 2027?](https://polymarket.com/market/will-papertrade-launch-a-token-by-june-30-2027) | 5 | 0.19 | 13.3% | 196/196 | 0.09 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 1 (0) / 1 / +2.6c |
-| [Will Romeo Doubs have 6.5+ receiving touchdowns in the 2026-](https://polymarket.com/market/romeo-doubs-6pt5-receiving-touchdowns-2026-27) | 4 | 0.225 | 17.8% | 196/196 | 0.08 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
-| [Will Fuse launch a token by December 31, 2026?](https://polymarket.com/market/will-fuse-launch-a-token-by-december-31-2026) | 5 | 0.096 | 25.6% | 61/196 | 0.05 | 0 | 0 | 0 | 0 | +0.00 | 1 / 0 stops | 0 (0) / 0 / - |
-| [Will Hyperliquid hit $100 by September 30, 2027?](https://polymarket.com/market/will-hyperliquid-hit-100-by-september-30-2027) | 5 | 0.29 | 6.8% | 196/196 | 0.05 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 1 (0) / 1 / +3.0c |
-| [Will the 30-year Treasury yield dip below 5.15% before 2027?](https://polymarket.com/market/will-the-30-year-treasury-yield-dip-below-5pt15-before-2027) | 3 | 0.135 | 15.4% | 114/196 | 0.04 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 1 (1) / 1 / - |
-| [Will Zcash dip to $400 by December 31, 2026?](https://polymarket.com/market/will-zcash-dip-to-400-by-december-31-2026-from-august-24) | 3 | 0.18 | 15.0% | 90/196 | 0.03 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 1 (1) / 1 / - |
-| [Will Microsoft be the third-largest company in the world by ](https://polymarket.com/market/will-microsoft-be-the-third-largest-company-in-the-world-by-market-cap-on-december-31-20260806175740603) | 4 | 0.41 | 10.3% | 7/196 | 0.00 | 0 | 0 | 0 | 0 | +0.00 | 2 / 0 stops | 0 (0) / 0 / - |
-| [QFEX FDV above $500M one day after launch?](https://polymarket.com/market/qfex-fdv-above-500m-one-day-after-launch) | 3 | 0.245 | 4.6% | 9/196 | 0.00 | 0 | 0 | 0 | 0 | +0.00 | 1 / 0 stops | 0 (0) / 0 / - |
+| [Predict.fun FDV above $1B one day after launch?](https://polymarket.com/market/predictfun-fdv-above-1b-one-day-after-launch) | 50 | 0.404 | 3.8% | 201/201 | 0.27 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 6 (2) / 6 / +2.6c |
+| [Will David Sacks leave the Trump administration before 2027?](https://polymarket.com/market/will-david-sacks-leave-the-trump-administration-before-2027) | 10 | 0.137 | 10.4% | 201/201 | 0.15 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
+| [Will Team Falcons Make a Roster Change by December 31?](https://polymarket.com/market/will-team-falcons-make-a-roster-change-by-december-31) | 3 | 0.742 | 29.2% | 201/201 | 0.12 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
+| [Will OpenAI’s market cap be $1.5T or greater at market close](https://polymarket.com/market/will-openais-market-cap-be-1pt5t-or-greater-at-market-close-on-ipo-day-by-december-31-2027-911) | 41 | 0.151 | 2.0% | 201/201 | 0.12 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 3 (3) / 3 / +2.6c |
+| [Will Papertrade launch a token by June 30, 2027?](https://polymarket.com/market/will-papertrade-launch-a-token-by-june-30-2027) | 5 | 0.19 | 13.5% | 201/201 | 0.09 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 1 (0) / 1 / +2.6c |
+| [Will Romeo Doubs have 6.5+ receiving touchdowns in the 2026-](https://polymarket.com/market/romeo-doubs-6pt5-receiving-touchdowns-2026-27) | 4 | 0.225 | 18.1% | 201/201 | 0.09 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
+| [Will Fuse launch a token by December 31, 2026?](https://polymarket.com/market/will-fuse-launch-a-token-by-december-31-2026) | 5 | 0.096 | 23.7% | 66/201 | 0.05 | 0 | 0 | 0 | 0 | +0.00 | 1 / 0 stops | 0 (0) / 0 / - |
+| [Will Hyperliquid hit $100 by September 30, 2027?](https://polymarket.com/market/will-hyperliquid-hit-100-by-september-30-2027) | 5 | 0.295 | 7.0% | 201/201 | 0.05 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 3 (2) / 3 / +3.0c |
+| [Will the 30-year Treasury yield dip below 5.15% before 2027?](https://polymarket.com/market/will-the-30-year-treasury-yield-dip-below-5pt15-before-2027) | 3 | 0.12 | 15.1% | 117/201 | 0.04 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 1 (1) / 1 / - |
+| [Will Zcash dip to $400 by December 31, 2026?](https://polymarket.com/market/will-zcash-dip-to-400-by-december-31-2026-from-august-24) | 3 | 0.18 | 14.9% | 95/201 | 0.03 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 1 (1) / 1 / - |
+| [Will Microsoft be the third-largest company in the world by ](https://polymarket.com/market/will-microsoft-be-the-third-largest-company-in-the-world-by-market-cap-on-december-31-20260806175740603) | 4 | 0.41 | 10.3% | 7/201 | 0.00 | 0 | 0 | 0 | 0 | +0.00 | 2 / 0 stops | 0 (0) / 0 / - |
+| [QFEX FDV above $500M one day after launch?](https://polymarket.com/market/qfex-fdv-above-500m-one-day-after-launch) | 3 | 0.245 | 4.6% | 9/201 | 0.00 | 0 | 0 | 0 | 0 | +0.00 | 1 / 0 stops | 0 (0) / 0 / - |
