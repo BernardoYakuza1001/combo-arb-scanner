@@ -2,7 +2,7 @@
  {
   "q": "Will David Sacks leave the Trump administration before 2027?",
   "cid": "0x41e7c27975bd53fe08a5ab30960934bfea92b60b88f56ee9d9b42b8b0c97d98d",
-  "reward": 0.0727418422745264,
+  "reward": 0.07897874038670122,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -12,7 +12,7 @@
  {
   "q": "Predict.fun FDV above $1B one day after launch?",
   "cid": "0x22f1b2d9494340727bd949b2be955d42c643442eb581edbc3b6085315cea227a",
-  "reward": 0.11870052028483388,
+  "reward": 0.12501998693294308,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -48,13 +48,18 @@
     "ts": 1796454912.9968538,
     "kind": "pause",
     "mid": 0.36314861460000003
+   },
+   {
+    "ts": 1796458018.0179014,
+    "kind": "pause",
+    "mid": 0.36314861460000003
    }
   ]
  },
  {
   "q": "Will Hyperliquid hit $100 by September 30, 2027?",
   "cid": "0xa79e655fab0c7fbf5143b44ac59da165b7a65d77070fd7ab40ee0b8e2fd20c38",
-  "reward": 0.024214833517894926,
+  "reward": 0.026282244707522624,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -64,7 +69,7 @@
  {
   "q": "Will the 30-year Treasury yield dip below 5.15% before 2027?",
   "cid": "0x68a180ed856f8cca423d4ead77691be2468b73c519b4078865d177000a96a208",
-  "reward": 0.025119445661952674,
+  "reward": 0.028597995539347717,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -90,7 +95,7 @@
  {
   "q": "Will Romeo Doubs have 6.5+ receiving touchdowns in the 2026-27 NFL regular season?",
   "cid": "0x7664621fb6d851596b773f09d65bf105887c53497d1044014bf128bb3c616cf7",
-  "reward": 0.03032004858353287,
+  "reward": 0.034039682197458614,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -100,7 +105,7 @@
  {
   "q": "Will Papertrade launch a token by June 30, 2027?",
   "cid": "0x3bea0eba20dea61b7a6ac988f9dec037c7315f7c2e72ffa34a3fd3df20c94810",
-  "reward": 0.02887711223342781,
+  "reward": 0.02902288275760722,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -110,7 +115,7 @@
  {
   "q": "Will Team Falcons Make a Roster Change by December 31?",
   "cid": "0xa3e734946c526b17a5a7a366128877773ba79ab18e39fe3c49f8fa8a01a6b39f",
-  "reward": 0.04692322879918466,
+  "reward": 0.0531253272590296,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -130,7 +135,7 @@
  {
   "q": "Will OpenAI\u2019s market cap be $1.5T or greater at market close on IPO day by December 31, 20",
   "cid": "0x258cf80073b2deb3b08b53bd96715db3924458eb6d80ad670089cc639aa00260",
-  "reward": 0.030453885198622483,
+  "reward": 0.033711151003873396,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
