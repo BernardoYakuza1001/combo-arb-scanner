@@ -38,7 +38,7 @@
  {
   "q": "Will New York Giants win the 2026 NFC East?",
   "cid": "0xa82cb14f2a30bb85faf7cfefde5e2792a64eef16fa5018370cf6b92aaf13ee9a",
-  "reward": 0.036849919445961575,
+  "reward": 0.042201319016202145,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -48,7 +48,7 @@
  {
   "q": "Will the Detroit Lions make the 2027 NFL Playoffs?",
   "cid": "0xed4d9132cbccc21e09a4ffa6bee71bd3e2298eb3c52f8f62b44ffad6ef2cd563",
-  "reward": 0.004968494596792364,
+  "reward": 0.005875458717728143,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -94,12 +94,18 @@
  {
   "q": "GMGN FDV above $200M one day after launch",
   "cid": "0x46f40b14eff736735fae67b5576212cea35f96f44a54451d7cd85ff5cc2fa722",
-  "reward": 3.8724746246944374e-33,
+  "reward": 6.632405554544953e-05,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
   "merged": 0.0,
-  "fills": []
+  "fills": [
+   {
+    "ts": 1796589495.1055057,
+    "kind": "pause",
+    "mid": 0.275
+   }
+  ]
  },
  {
   "q": "Will Jahmyr Gibbs finish the 2026-27 NFL regular season with the most rushing yards?",
@@ -130,7 +136,7 @@
  {
   "q": "Will Brentford finish in the top 6 of the 2026-27 English Premier League season?",
   "cid": "0xc83693b7ee4bfd77fc723177eef4b796d73ebc2f50fcd2cc896c820845160631",
-  "reward": 1.2102025844326476e-31,
+  "reward": 1.3900684620823194e-31,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
