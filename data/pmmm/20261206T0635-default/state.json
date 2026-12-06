@@ -17,6 +17,11 @@
     "ts": 1796549328.1481035,
     "kind": "pause",
     "mid": 0.17500000000000002
+   },
+   {
+    "ts": 1796553138.177959,
+    "kind": "pause",
+    "mid": 0.12000000000000001
    }
   ]
  },
@@ -80,7 +85,7 @@
  {
   "q": "Will Gregor Kobel (Dortmund) record the most clean sheets in the 2026-27 Bundesliga season",
   "cid": "0xa8f432c2245de9cfd02ae60e86ed1b857ddb99d53331f27b0b2d4da33be05293",
-  "reward": 0.053691512994096795,
+  "reward": 0.054509037221842166,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -96,7 +101,7 @@
  {
   "q": "Will Aston Villa finish in the top 6 of the 2026-27 English Premier League season?",
   "cid": "0xd0ee7c69ad14eee3d75632734939cfc549f73eab9404e01fc4bdd01b09f8b5ed",
-  "reward": 0.016218910117288817,
+  "reward": 0.016641608655926194,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -112,7 +117,7 @@
  {
   "q": "Will Sunderland finish in last place in the 2026-27 English Premier League season?",
   "cid": "0x25e420b8c454f1f013c191e7d29e2125b774f38350e261b1a74ffb442f5ef76c",
-  "reward": 0.18909174021725975,
+  "reward": 0.1938534359044944,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -122,7 +127,7 @@
  {
   "q": "Will Brentford finish in the top 6 of the 2026-27 English Premier League season?",
   "cid": "0xc83693b7ee4bfd77fc723177eef4b796d73ebc2f50fcd2cc896c820845160631",
-  "reward": 0.024343656172401827,
+  "reward": 0.02484788417231346,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
