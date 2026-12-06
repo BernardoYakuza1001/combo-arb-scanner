@@ -2,7 +2,7 @@
  {
   "q": "Will Markwayne Mullin leave the Trump administration before 2027?",
   "cid": "0x51397c0612e3ccc1d9dfaf24ec9669deeb767f0c3bd2b42c591997fd13e5dd57",
-  "reward": 0.09699328449328512,
+  "reward": 0.10882173382173455,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -69,7 +69,13 @@
   "yes": 0.0,
   "no": 0.0,
   "merged": 0.0,
-  "fills": []
+  "fills": [
+   {
+    "ts": 1796541393.085927,
+    "kind": "pause",
+    "mid": 0.7335
+   }
+  ]
  },
  {
   "q": "Will Aston Villa finish in the top 6 of the 2026-27 English Premier League season?",
@@ -79,12 +85,18 @@
   "yes": 0.0,
   "no": 0.0,
   "merged": 0.0,
-  "fills": []
+  "fills": [
+   {
+    "ts": 1796541453.0864148,
+    "kind": "pause",
+    "mid": 0.28
+   }
+  ]
  },
  {
   "q": "Will Sunderland finish in last place in the 2026-27 English Premier League season?",
   "cid": "0x25e420b8c454f1f013c191e7d29e2125b774f38350e261b1a74ffb442f5ef76c",
-  "reward": 0.04345951908929838,
+  "reward": 0.04932808360506448,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -94,7 +106,7 @@
  {
   "q": "Will Brentford finish in the top 6 of the 2026-27 English Premier League season?",
   "cid": "0xc83693b7ee4bfd77fc723177eef4b796d73ebc2f50fcd2cc896c820845160631",
-  "reward": 0.004411017371631401,
+  "reward": 0.0049693192016307,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
