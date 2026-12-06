@@ -2,7 +2,7 @@
  {
   "q": "Will Markwayne Mullin leave the Trump administration before 2027?",
   "cid": "0x51397c0612e3ccc1d9dfaf24ec9669deeb767f0c3bd2b42c591997fd13e5dd57",
-  "reward": 0.026022588522588673,
+  "reward": 0.037851037851038064,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -43,7 +43,13 @@
   "yes": 0.0,
   "no": 0.0,
   "merged": 0.0,
-  "fills": []
+  "fills": [
+   {
+    "ts": 1796539683.0723433,
+    "kind": "pause",
+    "mid": 0.155
+   }
+  ]
  },
  {
   "q": "QFEX FDV above $500M one day after launch?",
@@ -58,7 +64,7 @@
  {
   "q": "Will Gregor Kobel (Dortmund) record the most clean sheets in the 2026-27 Bundesliga season",
   "cid": "0xa8f432c2245de9cfd02ae60e86ed1b857ddb99d53331f27b0b2d4da33be05293",
-  "reward": 0.010905623424759994,
+  "reward": 0.011402203876488323,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -78,7 +84,7 @@
  {
   "q": "Will Sunderland finish in last place in the 2026-27 English Premier League season?",
   "cid": "0x25e420b8c454f1f013c191e7d29e2125b774f38350e261b1a74ffb442f5ef76c",
-  "reward": 0.011220305840785236,
+  "reward": 0.015767908703125975,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -88,7 +94,7 @@
  {
   "q": "Will Brentford finish in the top 6 of the 2026-27 English Premier League season?",
   "cid": "0xc83693b7ee4bfd77fc723177eef4b796d73ebc2f50fcd2cc896c820845160631",
-  "reward": 0.0011659509649804237,
+  "reward": 0.0016889724494221485,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -98,7 +104,7 @@
  {
   "q": "Will Reya launch a token by December 31, 2026?",
   "cid": "0x5b534e0f41523ad9cce972e32e223b33fc8180cba7c1d9b849f62a6c00848eb1",
-  "reward": 0.007890462043051388,
+  "reward": 0.011477035698983838,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
