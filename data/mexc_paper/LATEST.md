@@ -1,14 +1,14 @@
-# MEXC paper carry v1 — 2026-12-05 17:17 UTC (day 22.1)
+# MEXC paper carry v1 — 2026-12-06 17:15 UTC (day 23.0)
 
-- Equity **$999.63** (start $1,000) | funding $7.92 | fees $0.77 | annualised -0.6%
-- Drawdown from start 0.04% (stop at 5%) -> ok
+- Equity **$999.37** (start $1,000) | funding $8.31 | fees $0.77 | annualised -1.0%
+- Drawdown from start 0.06% (stop at 5%) -> ok
 - Actions this run: none
 
 | coin | qty | entry spot | mark spot | entry perp | mark perp | funding | f30 at entry |
 |---|---|---|---|---|---|---|---|
-| JCT_USDT | 84331.0441 | 0.00197634 | 0.000627268 | 0.00195 | 0.000632 | $2.61 | 6.15% |
-| PLAY_USDT | 20262.2387 | 0.00822548 | 0.00529685 | 0.0082 | 0.005342 | $4.19 | 5.36% |
-| AGT_USDT | 3156.2018 | 0.0528061 | 0.022878 | 0.0518 | 0.02297 | $1.12 | 4.83% |
+| JCT_USDT | 84331.0441 | 0.00197634 | 0.000758 | 0.00195 | 0.00076 | $2.63 | 6.15% |
+| PLAY_USDT | 20262.2387 | 0.00822548 | 0.00568942 | 0.0082 | 0.005766 | $4.33 | 5.36% |
+| AGT_USDT | 3156.2018 | 0.0528061 | 0.02773 | 0.0518 | 0.0279 | $1.36 | 4.83% |
 
 Recent log:
 
