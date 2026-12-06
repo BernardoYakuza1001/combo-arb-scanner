@@ -7,7 +7,13 @@
   "yes": 0.0,
   "no": 0.0,
   "merged": 0.0,
-  "fills": []
+  "fills": [
+   {
+    "ts": 1796543823.1048617,
+    "kind": "pause",
+    "mid": 0.125
+   }
+  ]
  },
  {
   "q": "Will Eintracht Frankfurt qualify for the 2027-28 UEFA Europa League?",
@@ -96,7 +102,7 @@
  {
   "q": "Will Sunderland finish in last place in the 2026-27 English Premier League season?",
   "cid": "0x25e420b8c454f1f013c191e7d29e2125b774f38350e261b1a74ffb442f5ef76c",
-  "reward": 0.08539561862834309,
+  "reward": 0.0899236768355603,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -106,7 +112,7 @@
  {
   "q": "Will Brentford finish in the top 6 of the 2026-27 English Premier League season?",
   "cid": "0xc83693b7ee4bfd77fc723177eef4b796d73ebc2f50fcd2cc896c820845160631",
-  "reward": 0.009122933817060423,
+  "reward": 0.009686876936338936,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
