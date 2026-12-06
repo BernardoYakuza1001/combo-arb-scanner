@@ -1,0 +1,140 @@
+[
+ {
+  "q": "Will Liverpool finish in the top 4 of the 2026-27 English Premier League season?",
+  "cid": "0x82f1c3766c194d0d12fa27b5c6092dcf6f4ed641a9b32ce35d3735ac29efe43e",
+  "reward": 0.0,
+  "mtm": 0.0,
+  "yes": 0.0,
+  "no": 0.0,
+  "merged": 0.0,
+  "fills": []
+ },
+ {
+  "q": "Will Slingshot launch a token by June 30, 2027?",
+  "cid": "0x0b68d4c53d651a4ef055f000898d8bc59e67bc8aedd8cd011c9b295fbdcdbf8b",
+  "reward": 0.0,
+  "mtm": 0.0,
+  "yes": 0.0,
+  "no": 0.0,
+  "merged": 0.0,
+  "fills": [
+   {
+    "ts": 1796587755.0922608,
+    "kind": "pause",
+    "mid": 0.595
+   }
+  ]
+ },
+ {
+  "q": "Will Daylight launch a token by December 31, 2027?",
+  "cid": "0x95a916c96df9cb93235d5c6c659e15990ecf8fa1c21bef807d27f6513020d7d8",
+  "reward": 0.0,
+  "mtm": 0.0,
+  "yes": 0.0,
+  "no": 0.0,
+  "merged": 0.0,
+  "fills": []
+ },
+ {
+  "q": "Will New York Giants win the 2026 NFC East?",
+  "cid": "0xa82cb14f2a30bb85faf7cfefde5e2792a64eef16fa5018370cf6b92aaf13ee9a",
+  "reward": 0.009134016194745716,
+  "mtm": 0.0,
+  "yes": 0.0,
+  "no": 0.0,
+  "merged": 0.0,
+  "fills": []
+ },
+ {
+  "q": "Will the Detroit Lions make the 2027 NFL Playoffs?",
+  "cid": "0xed4d9132cbccc21e09a4ffa6bee71bd3e2298eb3c52f8f62b44ffad6ef2cd563",
+  "reward": 0.000538236052055142,
+  "mtm": 0.0,
+  "yes": 0.0,
+  "no": 0.0,
+  "merged": 0.0,
+  "fills": []
+ },
+ {
+  "q": "Will MFK Skalica be relegated from the 2026-27 Slovak Nik\u00e9 Liga?",
+  "cid": "0x5fa6fb73344f6545d25231d1cd84e0252190d79dd59e889996b25341840ffbc6",
+  "reward": 0.0,
+  "mtm": 0.0,
+  "yes": 0.0,
+  "no": 0.0,
+  "merged": 0.0,
+  "fills": []
+ },
+ {
+  "q": "Will Fuse launch a token by December 31, 2026?",
+  "cid": "0xca3611bc0c462d7815a9431488dc3f262e82a7af731c3a4d877ac8df1e19b824",
+  "reward": 0.0,
+  "mtm": 0.0,
+  "yes": 0.0,
+  "no": 0.0,
+  "merged": 0.0,
+  "fills": [
+   {
+    "ts": 1796587635.0913138,
+    "kind": "pause",
+    "mid": 0.33049999999999996
+   }
+  ]
+ },
+ {
+  "q": "QFEX FDV above $500M one day after launch?",
+  "cid": "0x0f4ab44feca6873b25fa258b0d066688eb2f71fdd8431e9094d9d191dfdad955",
+  "reward": 0.0,
+  "mtm": 0.0,
+  "yes": 0.0,
+  "no": 0.0,
+  "merged": 0.0,
+  "fills": []
+ },
+ {
+  "q": "GMGN FDV above $200M one day after launch",
+  "cid": "0x46f40b14eff736735fae67b5576212cea35f96f44a54451d7cd85ff5cc2fa722",
+  "reward": 0.0,
+  "mtm": 0.0,
+  "yes": 0.0,
+  "no": 0.0,
+  "merged": 0.0,
+  "fills": []
+ },
+ {
+  "q": "Will Jahmyr Gibbs finish the 2026-27 NFL regular season with the most rushing yards?",
+  "cid": "0x8488ccf93e5837e6a87f6dd5a8b87b1fe12618e7c6144fd76b6fd4505be69ff3",
+  "reward": 0.000676331109987857,
+  "mtm": 0.0,
+  "yes": 0.0,
+  "no": 0.0,
+  "merged": 0.0,
+  "fills": [
+   {
+    "ts": 1796587725.0920098,
+    "kind": "pause",
+    "mid": 0.635
+   }
+  ]
+ },
+ {
+  "q": "Will the Green Bay Packers make the 2027 NFL Playoffs?",
+  "cid": "0xea2ff6381abf8edcf408951db027d21047c94c47845f9c1dbfe2932d4f4e73ac",
+  "reward": 0.0,
+  "mtm": 0.0,
+  "yes": 0.0,
+  "no": 0.0,
+  "merged": 0.0,
+  "fills": []
+ },
+ {
+  "q": "Will Brentford finish in the top 6 of the 2026-27 English Premier League season?",
+  "cid": "0xc83693b7ee4bfd77fc723177eef4b796d73ebc2f50fcd2cc896c820845160631",
+  "reward": 2.36474748306487e-32,
+  "mtm": 0.0,
+  "yes": 0.0,
+  "no": 0.0,
+  "merged": 0.0,
+  "fills": []
+ }
+]
