@@ -2,7 +2,7 @@
  {
   "q": "Will Liverpool finish in the top 4 of the 2026-27 English Premier League season?",
   "cid": "0x82f1c3766c194d0d12fa27b5c6092dcf6f4ed641a9b32ce35d3735ac29efe43e",
-  "reward": 0.00790836203796635,
+  "reward": 0.008991724133200964,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -22,6 +22,11 @@
     "ts": 1796587755.0922608,
     "kind": "pause",
     "mid": 0.595
+   },
+   {
+    "ts": 1796594985.1479847,
+    "kind": "pause",
+    "mid": 0.52
    }
   ]
  },
@@ -38,7 +43,7 @@
  {
   "q": "Will New York Giants win the 2026 NFC East?",
   "cid": "0xa82cb14f2a30bb85faf7cfefde5e2792a64eef16fa5018370cf6b92aaf13ee9a",
-  "reward": 0.07152281045563744,
+  "reward": 0.07238444455532636,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -54,7 +59,7 @@
  {
   "q": "Will the Detroit Lions make the 2027 NFL Playoffs?",
   "cid": "0xed4d9132cbccc21e09a4ffa6bee71bd3e2298eb3c52f8f62b44ffad6ef2cd563",
-  "reward": 0.011758326862237685,
+  "reward": 0.012272890257647082,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -80,7 +85,7 @@
  {
   "q": "Will Fuse launch a token by December 31, 2026?",
   "cid": "0xca3611bc0c462d7815a9431488dc3f262e82a7af731c3a4d877ac8df1e19b824",
-  "reward": 0.044013858606618717,
+  "reward": 0.04911214626821667,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -138,7 +143,7 @@
  {
   "q": "Will the Green Bay Packers make the 2027 NFL Playoffs?",
   "cid": "0xea2ff6381abf8edcf408951db027d21047c94c47845f9c1dbfe2932d4f4e73ac",
-  "reward": 0.006435565184695929,
+  "reward": 0.007958153011939658,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
