@@ -54,7 +54,7 @@
  {
   "q": "Will Zcash dip to $400 by December 31, 2026?",
   "cid": "0x529c408856960854ab8217c815333c237cfc9b9eda180a750a4f6bb2306a7605",
-  "reward": 0.02592507213788686,
+  "reward": 0.029603190291547468,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -80,12 +80,18 @@
   "yes": 0.0,
   "no": 0.0,
   "merged": 0.0,
-  "fills": []
+  "fills": [
+   {
+    "ts": 1796555433.1954663,
+    "kind": "pause",
+    "mid": 0.24
+   }
+  ]
  },
  {
   "q": "Will Gregor Kobel (Dortmund) record the most clean sheets in the 2026-27 Bundesliga season",
   "cid": "0xa8f432c2245de9cfd02ae60e86ed1b857ddb99d53331f27b0b2d4da33be05293",
-  "reward": 0.05920734643392888,
+  "reward": 0.06000135549064787,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -101,7 +107,7 @@
  {
   "q": "Will Aston Villa finish in the top 6 of the 2026-27 English Premier League season?",
   "cid": "0xd0ee7c69ad14eee3d75632734939cfc549f73eab9404e01fc4bdd01b09f8b5ed",
-  "reward": 0.019107686090729444,
+  "reward": 0.01949902181978971,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -117,7 +123,7 @@
  {
   "q": "Will Sunderland finish in last place in the 2026-27 English Premier League season?",
   "cid": "0x25e420b8c454f1f013c191e7d29e2125b774f38350e261b1a74ffb442f5ef76c",
-  "reward": 0.2072345430745279,
+  "reward": 0.21244205427654397,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -127,7 +133,7 @@
  {
   "q": "Will Brentford finish in the top 6 of the 2026-27 English Premier League season?",
   "cid": "0xc83693b7ee4bfd77fc723177eef4b796d73ebc2f50fcd2cc896c820845160631",
-  "reward": 0.02790242823677202,
+  "reward": 0.02849537239230672,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
