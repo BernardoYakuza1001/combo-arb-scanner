@@ -2,7 +2,7 @@
  {
   "q": "Will Markwayne Mullin leave the Trump administration before 2027?",
   "cid": "0x51397c0612e3ccc1d9dfaf24ec9669deeb767f0c3bd2b42c591997fd13e5dd57",
-  "reward": 0.10882173382173455,
+  "reward": 0.12065018315018397,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -38,7 +38,7 @@
  {
   "q": "Will Zcash dip to $400 by December 31, 2026?",
   "cid": "0x529c408856960854ab8217c815333c237cfc9b9eda180a750a4f6bb2306a7605",
-  "reward": 0.0009477235679896888,
+  "reward": 0.0017421850366084626,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -96,7 +96,7 @@
  {
   "q": "Will Sunderland finish in last place in the 2026-27 English Premier League season?",
   "cid": "0x25e420b8c454f1f013c191e7d29e2125b774f38350e261b1a74ffb442f5ef76c",
-  "reward": 0.04932808360506448,
+  "reward": 0.054678602009929675,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -106,7 +106,7 @@
  {
   "q": "Will Brentford finish in the top 6 of the 2026-27 English Premier League season?",
   "cid": "0xc83693b7ee4bfd77fc723177eef4b796d73ebc2f50fcd2cc896c820845160631",
-  "reward": 0.0049693192016307,
+  "reward": 0.0055395795381371704,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
