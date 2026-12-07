@@ -1,39 +1,39 @@
-# Cross-venue perp funding — 2026-12-07 09:00 UTC
+# Cross-venue perp funding — 2026-12-07 23:18 UTC
 
 Short the perp on the high-funding venue, long the same coin's perp on the low one. Price-neutral; earns the funding difference.
 Net = funding over 7 days minus taker fees for open+close on both legs. 'Past 7d APR' = what the same pair actually paid over the last week.
 
 | Coin | Short on | Long on | Live APR | Past 7d APR | Net 7d (live) | Net 7d (past) | Price gap | Intervals h |
 |---|---|---|---|---|---|---|---|---|
-| SAPIEN | bitget | gate | 1274% | 4% | 24.21% | -0.14% | -0.26% | 4/4 |
-| EVAA | bitget | mexc | 1035% | 146% | 19.68% | 2.63% | +0.30% | 1/1 |
-| MSTU | bitget | mexc | 970% | 73% | 18.44% | 1.24% | -0.87% | 8/8 |
-| EWZS | gate | kucoin | 955% | 89% | 18.09% | 1.48% | -0.95% | 8/8 |
-| UB | mexc | kucoin | 733% | 21% | 13.90% | 0.23% | +0.11% | 4/4 |
-| NES | gate | mexc | 629% | 80% | 11.92% | 1.40% | -0.61% | 4/4 |
-| KORU | gate | bitget | 497% | 51% | 9.31% | 0.76% | -0.12% | 8/8 |
-| BULLA | gate | mexc | 483% | 0% | 9.11% | -0.14% | +0.74% | 1/1 |
-| OGN | gate | mexc | 470% | -25% | 8.88% | -0.62% | -0.62% | 4/4 |
-| TBT | mexc | gate | 464% | -17% | 8.77% | -0.48% | -0.20% | 8/8 |
-| SKUU | gate | mexc | 462% | 8% | 8.72% | 0.02% | -0.45% | 8/8 |
-| TSTBSC | gate | kucoin | 427% | -3% | 7.97% | -0.27% | +0.29% | 4/4 |
-| TLM | gate | mexc | 408% | 3% | 7.69% | -0.09% | +0.13% | 8/4 |
-| INX | gate | mexc | 401% | -5% | 7.55% | -0.24% | -0.35% | 4/4 |
-| THE | bitget | kucoin | 406% | 20% | 7.54% | 0.15% | -0.58% | 4/4 |
-| RAM | gate | bitget | 378% | 24% | 7.02% | 0.24% | +1.31% | 8/8 |
-| CYPH | gate | kucoin | 363% | 26% | 6.75% | 0.28% | -2.22% | 8/8 |
-| POWR | gate | mexc | 349% | 11% | 6.56% | 0.07% | -0.60% | 4/4 |
-| ACE | kucoin | hl | 350% | -349% | 6.50% | -6.90% | +0.28% | 4/1 |
-| RESOLV | hl | kucoin | 337% | 61% | 6.26% | 0.96% | +1.07% | 1/4 |
-| SAGA | hl | mexc | 309% | 35% | 5.79% | 0.54% | +0.77% | 1/4 |
-| AZTEC | hl | gate | 304% | -27% | 5.64% | -0.70% | +0.35% | 1/8 |
-| ACU | kucoin | mexc | 300% | 10% | 5.60% | 0.02% | -0.60% | 4/4 |
-| NAVER | gate | bitget | 288% | 72% | 5.30% | 1.15% | -0.43% | 4/8 |
-| TRIA | kucoin | gate | 284% | 36% | 5.22% | 0.47% | -0.31% | 4/4 |
-| RITUAL | mexc | gate | 264% | 3131% | 4.92% | 59.90% | +1.10% | 4/4 |
-| BIGTIME | gate | hl | 245% | -27% | 4.51% | -0.71% | +0.02% | 1/1 |
-| FOLKS | gate | kucoin | 242% | 12% | 4.42% | 0.01% | +0.24% | 8/4 |
-| FET | kucoin | hl | 231% | 25% | 4.23% | 0.27% | +0.03% | 8/1 |
-| RUNE | mexc | hl | 224% | 162% | 4.16% | 2.98% | -0.85% | 8/1 |
+| NES | gate | mexc | 822% | 131% | 15.63% | 2.37% | -0.71% | 4/4 |
+| TSTBSC | gate | kucoin | 534% | 8% | 10.03% | -0.06% | -0.25% | 4/4 |
+| UB | kucoin | mexc | 526% | -27% | 9.94% | -0.67% | -0.15% | 4/4 |
+| ZEST | kucoin | gate | 401% | 18% | 7.48% | 0.13% | +0.23% | 4/4 |
+| AZTEC | gate | mexc | 348% | 27% | 6.53% | 0.37% | +0.22% | 8/4 |
+| DRIFT | mexc | kucoin | 347% | 12% | 6.50% | 0.07% | -0.27% | 4/4 |
+| SAGA | hl | mexc | 281% | 50% | 5.27% | 0.83% | +0.78% | 1/4 |
+| T | mexc | gate | 270% | 49% | 5.03% | 0.81% | -0.19% | 4/4 |
+| TAC | mexc | gate | 268% | 12% | 5.00% | 0.09% | +0.34% | 4/4 |
+| EVAA | bitget | kucoin | 268% | 284% | 4.90% | 5.21% | +0.17% | 1/1 |
+| MSTU | gate | kucoin | 261% | 48% | 4.79% | 0.71% | -0.22% | 8/8 |
+| RESOLV | hl | mexc | 253% | 64% | 4.72% | 1.10% | +0.78% | 1/4 |
+| ON | gate | mexc | 243% | -11% | 4.51% | -0.34% | -0.21% | 4/4 |
+| ID | mexc | gate | 242% | -12% | 4.50% | -0.36% | +0.06% | 4/4 |
+| XEC | mexc | kucoin | 237% | 71% | 4.38% | 1.21% | +0.13% | 4/1 |
+| MEME | kucoin | gate | 232% | 1028% | 4.23% | 19.50% | -0.05% | 1/1 |
+| RUNE | mexc | hl | 226% | 170% | 4.21% | 3.12% | -0.91% | 8/1 |
+| BLESS | kucoin | bitget | 214% | 25% | 3.87% | 0.24% | -0.01% | 4/4 |
+| WLFI | mexc | hl | 209% | 62% | 3.87% | 1.05% | -0.17% | 4/1 |
+| IGV | gate | mexc | 204% | 33% | 3.77% | 0.49% | +0.47% | 8/8 |
+| BIGTIME | bitget | hl | 207% | 57% | 3.76% | 0.89% | -0.14% | 1/1 |
+| PHA | bitget | gate | 202% | 59% | 3.65% | 0.91% | -0.04% | 4/4 |
+| TRIA | mexc | kucoin | 185% | -24% | 3.39% | -0.62% | +0.39% | 4/4 |
+| ACE | hl | bitget | 182% | -261% | 3.28% | -5.21% | +0.55% | 1/1 |
+| POWR | mexc | kucoin | 178% | 26% | 3.25% | 0.34% | +0.14% | 4/4 |
+| POPCAT | bitget | kucoin | 174% | 31% | 3.10% | 0.35% | -0.17% | 4/4 |
+| VELO | gate | kucoin | 173% | 20% | 3.10% | 0.16% | -0.45% | 8/4 |
+| XDC | gate | kucoin | 170% | 34% | 3.03% | 0.43% | +0.82% | 4/4 |
+| PRL | kucoin | mexc | 160% | 15% | 2.90% | 0.13% | +0.06% | 4/4 |
+| EUL | bitget | kucoin | 161% | 50% | 2.85% | 0.72% | +0.08% | 1/1 |
 
-Both live and past-week net > 0.5%/week: 10 pairs: EVAA (bitget/mexc), MSTU (bitget/mexc), EWZS (gate/kucoin), NES (gate/mexc), KORU (gate/bitget), RESOLV (hl/kucoin), SAGA (hl/mexc), NAVER (gate/bitget), RITUAL (mexc/gate), RUNE (mexc/hl)
+Both live and past-week net > 0.5%/week: 13 pairs: NES (gate/mexc), SAGA (hl/mexc), T (mexc/gate), EVAA (bitget/kucoin), MSTU (gate/kucoin), RESOLV (hl/mexc), XEC (mexc/kucoin), MEME (kucoin/gate), RUNE (mexc/hl), WLFI (mexc/hl), BIGTIME (bitget/hl), PHA (bitget/gate), EUL (bitget/kucoin)
