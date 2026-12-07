@@ -1,23 +1,23 @@
-# PMMM paper run — 2026-12-07 07:05 UTC, 1.33 h
+# PMMM paper run — 2026-12-07 07:05 UTC, 1.42 h
 
 12 markets, $200 each ($2,400 total), quotes at 75% of max spread.
 
 **Rewards accrued: $0.16  |  Trading P&L (marked at mid): $+0.00  |  Net: $+0.16**
-Per day at this pace: rewards $2.80, net $+2.80
+Per day at this pace: rewards $2.76, net $+2.76
 
-Worst case (all held shares sold at current best bids): trading P&L $+0.00, net $+0.16, per day $+2.80. Fills: 0; cash paid for shares still held: $0.00. Mode: quiet.
+Worst case (all held shares sold at current best bids): trading P&L $+0.00, net $+0.16, per day $+2.76. Fills: 0; cash paid for shares still held: $0.00. Mode: quiet.
 
 | Market | Pool $/d | Mid | Avg share | Scored min | Rewards $ | Fills | Merged sets | YES inv | NO inv | Trade P&L $ | Pauses | Tape trades (YES tok) / near mid / closest to my order |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| [KOSPI all-time high before 2028?](https://polymarket.com/market/kospi-all-time-high-before-2028) | 10 | 0.21 | 10.6% | 80/81 | 0.06 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
-| [Venezuela election scheduled by December 31, 2026?](https://polymarket.com/market/venezuela-election-scheduled-by-december-31-2026) | 5 | 0.115 | 13.1% | 64/81 | 0.03 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 1 (0) / 1 / - |
-| [Will Liverpool finish in the top 4 of the 2026-27 English Pr](https://polymarket.com/market/will-liverpool-finish-in-the-top-4-of-the-2026-27-english-premier-league-season) | 4 | 0.755 | 10.6% | 70/81 | 0.02 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 1 (0) / 1 / - |
-| [Will Parma be relegated from the 2026-27 Serie A?](https://polymarket.com/market/will-parma-be-relegated-from-serie-a-2026-27) | 4 | 0.695 | 8.3% | 81/81 | 0.02 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
-| [Will FC Schalke 04 be relegated from the 2026-27 Bundesliga?](https://polymarket.com/market/will-fc-schalke-04-be-relegated-from-bundesliga-2026-27) | 4 | 0.49 | 5.4% | 81/81 | 0.01 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
-| [QFEX FDV above $300M one day after launch?](https://polymarket.com/market/qfex-fdv-above-300m-one-day-after-launch) | 3 | 0.425 | 9.4% | 44/81 | 0.01 | 0 | 0 | 0 | 0 | +0.00 | 1 / 0 stops | 1 (1) / 1 / - |
-| [Will Sunderland be relegated from the 2026-27 Premier League](https://polymarket.com/market/will-sunderland-be-relegated-from-premier-league-2026-27) | 4 | 0.295 | 4.1% | 81/81 | 0.01 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
-| [Will AC Milan finish in the top 4 of the 2026-27 Serie A sea](https://polymarket.com/market/will-ac-milan-finish-in-the-top-4-of-the-2026-27-serie-a-season) | 4 | 0.71 | 6.3% | 34/81 | 0.01 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
-| [GMGN FDV above $200M one day after launch](https://polymarket.com/market/gmgn-fdv-above-200m-one-day-after-launch) | 3 | 0.355 | 11.5% | 2/81 | 0.00 | 0 | 0 | 0 | 0 | +0.00 | 1 / 0 stops | 0 (0) / 0 / - |
-| [Will Daylight launch a token by December 31, 2027?](https://polymarket.com/market/will-daylight-launch-a-token-by-december-31-2027) | 3 | 0.355 | 0.0% | 0/81 | 0.00 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
-| [QFEX FDV above $500M one day after launch?](https://polymarket.com/market/qfex-fdv-above-500m-one-day-after-launch) | 3 | 0.245 | 0.0% | 0/81 | 0.00 | 0 | 0 | 0 | 0 | +0.00 | 2 / 0 stops | 0 (0) / 0 / - |
-| [Will Eintracht Frankfurt qualify for the 2027-28 UEFA Europa](https://polymarket.com/market/will-eintracht-frankfurt-qualify-for-the-2027-28-uefa-europa-league) | 4 | 0.21 | 0.0% | 0/81 | 0.00 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
+| [KOSPI all-time high before 2028?](https://polymarket.com/market/kospi-all-time-high-before-2028) | 10 | 0.21 | 10.2% | 85/86 | 0.06 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
+| [Venezuela election scheduled by December 31, 2026?](https://polymarket.com/market/venezuela-election-scheduled-by-december-31-2026) | 5 | 0.115 | 13.1% | 69/86 | 0.03 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 1 (0) / 1 / - |
+| [Will Liverpool finish in the top 4 of the 2026-27 English Pr](https://polymarket.com/market/will-liverpool-finish-in-the-top-4-of-the-2026-27-english-premier-league-season) | 4 | 0.755 | 10.4% | 75/86 | 0.02 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 1 (0) / 1 / - |
+| [Will Parma be relegated from the 2026-27 Serie A?](https://polymarket.com/market/will-parma-be-relegated-from-serie-a-2026-27) | 4 | 0.695 | 8.3% | 86/86 | 0.02 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
+| [Will FC Schalke 04 be relegated from the 2026-27 Bundesliga?](https://polymarket.com/market/will-fc-schalke-04-be-relegated-from-bundesliga-2026-27) | 4 | 0.49 | 5.4% | 86/86 | 0.01 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
+| [QFEX FDV above $300M one day after launch?](https://polymarket.com/market/qfex-fdv-above-300m-one-day-after-launch) | 3 | 0.425 | 9.4% | 44/86 | 0.01 | 0 | 0 | 0 | 0 | +0.00 | 1 / 0 stops | 1 (1) / 1 / - |
+| [Will Sunderland be relegated from the 2026-27 Premier League](https://polymarket.com/market/will-sunderland-be-relegated-from-premier-league-2026-27) | 4 | 0.295 | 4.1% | 86/86 | 0.01 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
+| [Will AC Milan finish in the top 4 of the 2026-27 Serie A sea](https://polymarket.com/market/will-ac-milan-finish-in-the-top-4-of-the-2026-27-serie-a-season) | 4 | 0.71 | 6.1% | 39/86 | 0.01 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
+| [GMGN FDV above $200M one day after launch](https://polymarket.com/market/gmgn-fdv-above-200m-one-day-after-launch) | 3 | 0.335 | 11.5% | 2/86 | 0.00 | 0 | 0 | 0 | 0 | +0.00 | 1 / 0 stops | 0 (0) / 0 / - |
+| [Will Daylight launch a token by December 31, 2027?](https://polymarket.com/market/will-daylight-launch-a-token-by-december-31-2027) | 3 | 0.355 | 0.0% | 0/86 | 0.00 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
+| [QFEX FDV above $500M one day after launch?](https://polymarket.com/market/qfex-fdv-above-500m-one-day-after-launch) | 3 | 0.245 | 0.0% | 0/86 | 0.00 | 0 | 0 | 0 | 0 | +0.00 | 2 / 0 stops | 0 (0) / 0 / - |
+| [Will Eintracht Frankfurt qualify for the 2027-28 UEFA Europa](https://polymarket.com/market/will-eintracht-frankfurt-qualify-for-the-2027-28-uefa-europa-league) | 4 | 0.21 | 0.0% | 0/86 | 0.00 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
