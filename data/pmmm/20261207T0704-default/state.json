@@ -2,7 +2,7 @@
  {
   "q": "KOSPI all-time high before 2028?",
   "cid": "0x7da384acfbd230df8409d0abad32ff3f3eaa1dda08ce48fca8ea1d894c09c765",
-  "reward": 0.08272815072716119,
+  "reward": 0.0828862653266179,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -12,7 +12,7 @@
  {
   "q": "Will Liverpool finish in the top 4 of the 2026-27 English Premier League season?",
   "cid": "0x82f1c3766c194d0d12fa27b5c6092dcf6f4ed641a9b32ce35d3735ac29efe43e",
-  "reward": 0.09060673030816886,
+  "reward": 0.091238075643412,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -59,7 +59,7 @@
  {
   "q": "QFEX FDV above $300M one day after launch?",
   "cid": "0xea087bbf43dc016aac7dede899f765008e9031521702909f8621b65befc75b34",
-  "reward": 0.08963332397436992,
+  "reward": 0.09188318004147464,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -96,7 +96,7 @@
  {
   "q": "Will Sunderland be relegated from the 2026-27 Premier League?",
   "cid": "0xdc052ce201d6c4de214f8b78eca517f9af15bff80bf8eef53b46dc58d89ca9a4",
-  "reward": 0.031244414331765422,
+  "reward": 0.03173912803510758,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -106,7 +106,7 @@
  {
   "q": "Venezuela election scheduled by December 31, 2026?",
   "cid": "0xc781e58a292d54eea740c30117a52fc6382d0aa282f286997032e7f4b6862ccd",
-  "reward": 0.13078330654843184,
+  "reward": 0.13238006473784403,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -116,7 +116,7 @@
  {
   "q": "Will Eintracht Frankfurt qualify for the 2027-28 UEFA Europa League?",
   "cid": "0xab19bbbbc0817ece24929365e72a36f6bd50d074fd9e451414755d68117533f1",
-  "reward": 0.010103688648877328,
+  "reward": 0.011507691597154113,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -152,7 +152,7 @@
  {
   "q": "Will Parma be relegated from the 2026-27 Serie A?",
   "cid": "0x51489c274f870fde9eb028eb24a289e595d720e03fb4194e5b9aa95d79f73cfd",
-  "reward": 0.06642059269399284,
+  "reward": 0.06757268951806178,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -162,7 +162,7 @@
  {
   "q": "Will FC Schalke 04 be relegated from the 2026-27 Bundesliga?",
   "cid": "0x9a4616ac13fb46acb17b1eda403b413c6aae85d5a472974f02a9644464e56f1d",
-  "reward": 0.0406530711457352,
+  "reward": 0.04127964289622767,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
