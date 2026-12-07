@@ -2,7 +2,7 @@
  {
   "q": "Will Liverpool finish in the top 4 of the 2026-27 English Premier League season?",
   "cid": "0x82f1c3766c194d0d12fa27b5c6092dcf6f4ed641a9b32ce35d3735ac29efe43e",
-  "reward": 0.03459965431200052,
+  "reward": 0.03544775896933099,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -48,7 +48,7 @@
  {
   "q": "Will New York Giants win the 2026 NFC East?",
   "cid": "0xa82cb14f2a30bb85faf7cfefde5e2792a64eef16fa5018370cf6b92aaf13ee9a",
-  "reward": 0.12398609343928495,
+  "reward": 0.12460495541263983,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -174,7 +174,7 @@
  {
   "q": "Will the Green Bay Packers make the 2027 NFL Playoffs?",
   "cid": "0xea2ff6381abf8edcf408951db027d21047c94c47845f9c1dbfe2932d4f4e73ac",
-  "reward": 0.04085671407496374,
+  "reward": 0.04136428140007497,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -184,7 +184,7 @@
  {
   "q": "Will Brentford finish in the top 6 of the 2026-27 English Premier League season?",
   "cid": "0xc83693b7ee4bfd77fc723177eef4b796d73ebc2f50fcd2cc896c820845160631",
-  "reward": 0.016323639528194465,
+  "reward": 0.0167292162977057,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
