@@ -2,7 +2,7 @@
  {
   "q": "KOSPI all-time high before 2028?",
   "cid": "0x7da384acfbd230df8409d0abad32ff3f3eaa1dda08ce48fca8ea1d894c09c765",
-  "reward": 0.05380479806937066,
+  "reward": 0.055803470025222776,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -12,7 +12,7 @@
  {
   "q": "Will Liverpool finish in the top 4 of the 2026-27 English Premier League season?",
   "cid": "0x82f1c3766c194d0d12fa27b5c6092dcf6f4ed641a9b32ce35d3735ac29efe43e",
-  "reward": 0.015284129708466002,
+  "reward": 0.015757958730553422,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -22,7 +22,7 @@
  {
   "q": "Will AC Milan finish in the top 4 of the 2026-27 Serie A season?",
   "cid": "0xedf0065d96aa3ff922bcca072dd6397bd49f9d8679ece106503f6486e57044ce",
-  "reward": 0.0030919862279242542,
+  "reward": 0.004247020995306317,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -42,7 +42,7 @@
  {
   "q": "QFEX FDV above $300M one day after launch?",
   "cid": "0xea087bbf43dc016aac7dede899f765008e9031521702909f8621b65befc75b34",
-  "reward": 0.008497356874868153,
+  "reward": 0.008609945144071207,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -62,13 +62,18 @@
     "ts": 1796628252.7184587,
     "kind": "pause",
     "mid": 0.245
+   },
+   {
+    "ts": 1796631132.745523,
+    "kind": "pause",
+    "mid": 0.245
    }
   ]
  },
  {
   "q": "Will Sunderland be relegated from the 2026-27 Premier League?",
   "cid": "0xdc052ce201d6c4de214f8b78eca517f9af15bff80bf8eef53b46dc58d89ca9a4",
-  "reward": 0.006620336805961562,
+  "reward": 0.007114303597319231,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -78,7 +83,7 @@
  {
   "q": "Venezuela election scheduled by December 31, 2026?",
   "cid": "0xc781e58a292d54eea740c30117a52fc6382d0aa282f286997032e7f4b6862ccd",
-  "reward": 0.02226261799713555,
+  "reward": 0.02455851896115157,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -114,7 +119,7 @@
  {
   "q": "Will Parma be relegated from the 2026-27 Serie A?",
   "cid": "0x51489c274f870fde9eb028eb24a289e595d720e03fb4194e5b9aa95d79f73cfd",
-  "reward": 0.01327616491458614,
+  "reward": 0.014276431557909395,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -124,7 +129,7 @@
  {
   "q": "Will FC Schalke 04 be relegated from the 2026-27 Bundesliga?",
   "cid": "0x9a4616ac13fb46acb17b1eda403b413c6aae85d5a472974f02a9644464e56f1d",
-  "reward": 0.008688761463648923,
+  "reward": 0.009346264537248534,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
