@@ -2,7 +2,7 @@
  {
   "q": "KOSPI all-time high before 2028?",
   "cid": "0x7da384acfbd230df8409d0abad32ff3f3eaa1dda08ce48fca8ea1d894c09c765",
-  "reward": 0.0689026276132945,
+  "reward": 0.07080702057312632,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -12,7 +12,7 @@
  {
   "q": "Will Liverpool finish in the top 4 of the 2026-27 English Premier League season?",
   "cid": "0x82f1c3766c194d0d12fa27b5c6092dcf6f4ed641a9b32ce35d3735ac29efe43e",
-  "reward": 0.026999950422786603,
+  "reward": 0.02938913788642991,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -22,7 +22,7 @@
  {
   "q": "Will AC Milan finish in the top 4 of the 2026-27 Serie A season?",
   "cid": "0xedf0065d96aa3ff922bcca072dd6397bd49f9d8679ece106503f6486e57044ce",
-  "reward": 0.00812243281279152,
+  "reward": 0.008729337542732911,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -42,7 +42,7 @@
  {
   "q": "QFEX FDV above $300M one day after launch?",
   "cid": "0xea087bbf43dc016aac7dede899f765008e9031521702909f8621b65befc75b34",
-  "reward": 0.008609945144071207,
+  "reward": 0.0103393531234792,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -79,7 +79,7 @@
  {
   "q": "Will Sunderland be relegated from the 2026-27 Premier League?",
   "cid": "0xdc052ce201d6c4de214f8b78eca517f9af15bff80bf8eef53b46dc58d89ca9a4",
-  "reward": 0.010536687619040938,
+  "reward": 0.011047001368478877,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -89,7 +89,7 @@
  {
   "q": "Venezuela election scheduled by December 31, 2026?",
   "cid": "0xc781e58a292d54eea740c30117a52fc6382d0aa282f286997032e7f4b6862ccd",
-  "reward": 0.040629825709263635,
+  "reward": 0.04292572667327964,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -125,7 +125,7 @@
  {
   "q": "Will Parma be relegated from the 2026-27 Serie A?",
   "cid": "0x51489c274f870fde9eb028eb24a289e595d720e03fb4194e5b9aa95d79f73cfd",
-  "reward": 0.021266623463651088,
+  "reward": 0.02229304008758002,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -135,7 +135,7 @@
  {
   "q": "Will FC Schalke 04 be relegated from the 2026-27 Bundesliga?",
   "cid": "0x9a4616ac13fb46acb17b1eda403b413c6aae85d5a472974f02a9644464e56f1d",
-  "reward": 0.013765908091495985,
+  "reward": 0.014389546023554304,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
