@@ -1,4 +1,4 @@
-# MEXC carry — ORDER TICKET for $1,000 (2026-12-06 17:15 UTC)
+# MEXC carry — ORDER TICKET for $1,000 (2026-12-07 21:57 UTC)
 
 You place these orders yourself in the MEXC app. Spot and futures are separate accounts:
 put about $500 in Spot and $500 in Futures (USDT-M).
@@ -12,9 +12,9 @@ Starting fresh? Open exactly this table (spot buy + futures short per coin), at 
 
 | Coin | Spot qty | Short contracts | Margin | Mark (spot / perp) |
 |---|---|---|---|---|
-| BROCCOLIF3B | 34,560.0000 | 3,456 | $167 | 0.00372704 / 0.003832 |
-| JCT | 80,500.0000 | 805 | $167 | 0.000758 / 0.00076 |
-| AGT | 3,100.0000 | 31 | $167 | 0.02773 / 0.0279 |
+| BROCCOLIF3B | 34,560.0000 | 3,456 | $167 | 0.00386961 / 0.003951 |
+| JCT | 80,500.0000 | 805 | $167 | 0.000826637 / 0.00083 |
+| AGT | 3,100.0000 | 31 | $167 | 0.02919 / 0.02933 |
 
 ## Safety rules (check daily)
 - Close a coin if the ticket says so (its 7-day funding turned negative).
