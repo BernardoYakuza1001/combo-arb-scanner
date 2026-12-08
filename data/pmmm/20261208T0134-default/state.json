@@ -1,0 +1,82 @@
+[
+ {
+  "q": "Will OpenAI not IPO by December 31, 2027?",
+  "cid": "0x761b434b358af3e666e36d33a6c3dbfe05bd151957729f62f6820c1c2f98e9b8",
+  "reward": 0.0033463450574173657,
+  "mtm": 0.0,
+  "yes": 0.0,
+  "no": 0.0,
+  "merged": 0.0,
+  "fills": []
+ },
+ {
+  "q": "Will Daylight launch a token by December 31, 2027?",
+  "cid": "0x95a916c96df9cb93235d5c6c659e15990ecf8fa1c21bef807d27f6513020d7d8",
+  "reward": 0.0,
+  "mtm": 0.0,
+  "yes": 0.0,
+  "no": 0.0,
+  "merged": 0.0,
+  "fills": []
+ },
+ {
+  "q": "Will Russia capture Kozacha Lopan by December 31, 2026?",
+  "cid": "0x2d7da8aeba11b38dc7733150b53a7b7f5fc6d8e68571d671a11377468bbd8b74",
+  "reward": 0.0,
+  "mtm": 0.0,
+  "yes": 0.0,
+  "no": 0.0,
+  "merged": 0.0,
+  "fills": []
+ },
+ {
+  "q": "Will MegaETH hit $0.10 by September 30, 2027?",
+  "cid": "0xabef63286743bad06f28537a59aa79203e51d96eabb9f28deaf509dd8700adc2",
+  "reward": 0.0028411041412656156,
+  "mtm": 0.0,
+  "yes": 0.0,
+  "no": 0.0,
+  "merged": 0.0,
+  "fills": []
+ },
+ {
+  "q": "QFEX FDV above $500M one day after launch?",
+  "cid": "0x0f4ab44feca6873b25fa258b0d066688eb2f71fdd8431e9094d9d191dfdad955",
+  "reward": 0.0,
+  "mtm": 0.0,
+  "yes": 0.0,
+  "no": 0.0,
+  "merged": 0.0,
+  "fills": []
+ },
+ {
+  "q": "Will Inde Navarrette rank in Google\u2019s Top 5 Most Searched Actors of 2026?",
+  "cid": "0x0502abf4f3562b14fce9038a2d39c5557ddfdbd148e8d3413a9414fa988298a1",
+  "reward": 0.0018591504408636556,
+  "mtm": 0.0,
+  "yes": 0.0,
+  "no": 0.0,
+  "merged": 0.0,
+  "fills": []
+ },
+ {
+  "q": "Will the Ornn H100 Index be between $2.50 and $3.00 on December 31, 2026?",
+  "cid": "0xd2c635e1ae17b1eed6bbecfd58764daafe67e223df7725fd90ea314768253708",
+  "reward": 0.0011900637547242283,
+  "mtm": 0.0,
+  "yes": 0.0,
+  "no": 0.0,
+  "merged": 0.0,
+  "fills": []
+ },
+ {
+  "q": "Will Brentford finish in the top 4 of the 2026-27 English Premier League season?",
+  "cid": "0xd5cdf0a1d604dbb57a603d09e6f4222c8aa3f8ca5ffa0839522e85db674fe69b",
+  "reward": 0.0001374901192288732,
+  "mtm": 0.0,
+  "yes": 0.0,
+  "no": 0.0,
+  "merged": 0.0,
+  "fills": []
+ }
+]
