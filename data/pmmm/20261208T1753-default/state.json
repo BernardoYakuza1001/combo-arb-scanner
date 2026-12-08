@@ -22,7 +22,7 @@
  {
   "q": "Will Villarreal finish 9th-24th in UCL league phase?",
   "cid": "0x89ad091cdd18425ebfa0627bfb056141b32ae2075e1ef83f44b9f767d65eba2a",
-  "reward": 0.01281178971566788,
+  "reward": 0.014214694724646454,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -43,7 +43,7 @@
  {
   "q": "Will the highest score achieved by an Anthropic Claude model on Humanity\u2019s Last Exam in 20",
   "cid": "0xddfa4331afe2cd3e4058f67f08404652f80a48e4792fa57f4284b7e3be2e3572",
-  "reward": 0.05392188125645114,
+  "reward": 0.05527591197441449,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -59,7 +59,7 @@
  {
   "q": "Will Inde Navarrette rank in Google\u2019s Top 5 Most Searched Actors of 2026?",
   "cid": "0x0502abf4f3562b14fce9038a2d39c5557ddfdbd148e8d3413a9414fa988298a1",
-  "reward": 0.01568524560948566,
+  "reward": 0.016341187443386623,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -75,7 +75,7 @@
  {
   "q": "Will Team Vitality Make a Roster Change by December 31?",
   "cid": "0x39c02a56e932101c74b42a53912052f0a3a3191a4ef50a8c108b7f72af136557",
-  "reward": 0.05422982623996496,
+  "reward": 0.05667353234418366,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -96,7 +96,7 @@
  {
   "q": "Will the Ornn H100 Index be between $2.50 and $3.00 on December 31, 2026?",
   "cid": "0xd2c635e1ae17b1eed6bbecfd58764daafe67e223df7725fd90ea314768253708",
-  "reward": 0.06376980176232902,
+  "reward": 0.06426201441541948,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
