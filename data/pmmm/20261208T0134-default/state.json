@@ -2,7 +2,7 @@
  {
   "q": "Will OpenAI not IPO by December 31, 2027?",
   "cid": "0x761b434b358af3e666e36d33a6c3dbfe05bd151957729f62f6820c1c2f98e9b8",
-  "reward": 0.09068559394644857,
+  "reward": 0.09243409627895635,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -38,7 +38,7 @@
  {
   "q": "Will MegaETH hit $0.10 by September 30, 2027?",
   "cid": "0xabef63286743bad06f28537a59aa79203e51d96eabb9f28deaf509dd8700adc2",
-  "reward": 0.025594238922450035,
+  "reward": 0.026161425764775655,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -101,7 +101,7 @@
  {
   "q": "Will the Ornn H100 Index be between $2.50 and $3.00 on December 31, 2026?",
   "cid": "0xd2c635e1ae17b1eed6bbecfd58764daafe67e223df7725fd90ea314768253708",
-  "reward": 0.04853595501545751,
+  "reward": 0.04939376737979337,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -111,7 +111,7 @@
  {
   "q": "Will Brentford finish in the top 4 of the 2026-27 English Premier League season?",
   "cid": "0xd5cdf0a1d604dbb57a603d09e6f4222c8aa3f8ca5ffa0839522e85db674fe69b",
-  "reward": 0.02872177988025573,
+  "reward": 0.02906212660569273,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
