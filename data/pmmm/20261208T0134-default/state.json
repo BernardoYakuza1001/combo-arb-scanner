@@ -2,7 +2,7 @@
  {
   "q": "Will OpenAI not IPO by December 31, 2027?",
   "cid": "0x761b434b358af3e666e36d33a6c3dbfe05bd151957729f62f6820c1c2f98e9b8",
-  "reward": 0.047443652147850894,
+  "reward": 0.0510544254062257,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -80,17 +80,23 @@
  {
   "q": "Will Inde Navarrette rank in Google\u2019s Top 5 Most Searched Actors of 2026?",
   "cid": "0x0502abf4f3562b14fce9038a2d39c5557ddfdbd148e8d3413a9414fa988298a1",
-  "reward": 0.08237312222945153,
+  "reward": 0.08303260744323114,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
   "merged": 0.0,
-  "fills": []
+  "fills": [
+   {
+    "ts": 1796706007.1032178,
+    "kind": "pause",
+    "mid": 0.745
+   }
+  ]
  },
  {
   "q": "Will the Ornn H100 Index be between $2.50 and $3.00 on December 31, 2026?",
   "cid": "0xd2c635e1ae17b1eed6bbecfd58764daafe67e223df7725fd90ea314768253708",
-  "reward": 0.035268957316076405,
+  "reward": 0.03609764678043758,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -100,7 +106,7 @@
  {
   "q": "Will Brentford finish in the top 4 of the 2026-27 English Premier League season?",
   "cid": "0xd5cdf0a1d604dbb57a603d09e6f4222c8aa3f8ca5ffa0839522e85db674fe69b",
-  "reward": 0.021525264905464796,
+  "reward": 0.022662686636434705,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
