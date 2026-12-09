@@ -1,19 +1,19 @@
-# PMMM paper run — 2026-12-09 03:28 UTC, 4.33 h
+# PMMM paper run — 2026-12-09 03:28 UTC, 4.42 h
 
 8 markets, $200 each ($1,600 total), quotes at 75% of max spread.
 
-**Rewards accrued: $1.24  |  Trading P&L (marked at mid): $-1.44  |  Net: $-0.20**
-Per day at this pace: rewards $6.85, net $-1.12
+**Rewards accrued: $1.26  |  Trading P&L (marked at mid): $-1.44  |  Net: $-0.18**
+Per day at this pace: rewards $6.83, net $-1.00
 
-Worst case (all held shares sold at current best bids): trading P&L $-1.44, net $-0.20, per day $-1.12. Fills: 1; cash paid for shares still held: $1.44. Mode: quiet.
+Worst case (all held shares sold at current best bids): trading P&L $-1.44, net $-0.18, per day $-1.00. Fills: 1; cash paid for shares still held: $1.44. Mode: quiet.
 
 | Market | Pool $/d | Mid | Avg share | Scored min | Rewards $ | Fills | Merged sets | YES inv | NO inv | Trade P&L $ | Pauses | Tape trades (YES tok) / near mid / closest to my order |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| [Will Inter Milan record the most clean sheets in the UCL lea](https://polymarket.com/market/will-inter-milan-record-the-most-clean-sheets-in-the-ucl-league-phase) | 20 | 0.531 | 28.6% | 261/261 | 1.04 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
-| [Will Hyperliquid hit $100 by September 30, 2027?](https://polymarket.com/market/will-hyperliquid-hit-100-by-september-30-2027) | 5 | 0.36 | 8.2% | 219/261 | 0.06 | 0 | 0 | 0 | 0 | +0.00 | 1 / 0 stops | 0 (0) / 0 / - |
-| [QFEX FDV above $500M one day after launch?](https://polymarket.com/market/qfex-fdv-above-500m-one-day-after-launch) | 3 | 0.24 | 7.3% | 1/261 | 0.00 | 0 | 0 | 0 | 0 | +0.00 | 1 / 0 stops | 0 (0) / 0 / - |
-| [Will Daylight launch a token by December 31, 2027?](https://polymarket.com/market/will-daylight-launch-a-token-by-december-31-2027) | 3 | 0.295 | 0.0% | 0/261 | 0.00 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
+| [Will Inter Milan record the most clean sheets in the UCL lea](https://polymarket.com/market/will-inter-milan-record-the-most-clean-sheets-in-the-ucl-league-phase) | 20 | 0.531 | 28.5% | 266/266 | 1.05 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
+| [Will Hyperliquid hit $100 by September 30, 2027?](https://polymarket.com/market/will-hyperliquid-hit-100-by-september-30-2027) | 5 | 0.355 | 8.2% | 224/266 | 0.06 | 0 | 0 | 0 | 0 | +0.00 | 1 / 0 stops | 0 (0) / 0 / - |
+| [QFEX FDV above $500M one day after launch?](https://polymarket.com/market/qfex-fdv-above-500m-one-day-after-launch) | 3 | 0.24 | 7.3% | 1/266 | 0.00 | 0 | 0 | 0 | 0 | +0.00 | 1 / 0 stops | 0 (0) / 0 / - |
+| [Will Daylight launch a token by December 31, 2027?](https://polymarket.com/market/will-daylight-launch-a-token-by-december-31-2027) | 3 | 0.295 | 0.0% | 0/266 | 0.00 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
 | [Anthropic + OpenAI vs Microsoft - higher valuation on Decemb](https://polymarket.com/market/anthropic-openai-vs-microsoft-higher-valuation-on-december-31) | 5 | None | 0.0% | 0/0 | 0.00 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
-| [Will Ethereal launch a token by December 31, 2026?](https://polymarket.com/market/will-ethereal-launch-a-token-by-december-31-2026) | 5 | 0.14 | 0.0% | 0/261 | 0.00 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
-| [Will MFK Skalica be relegated from the 2026-27 Slovak Niké L](https://polymarket.com/market/will-mfk-skalica-be-relegated-from-slovak-nike-liga-2026-27) | 4 | 0.27 | 0.0% | 0/261 | 0.00 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
-| [Will Euphoria be the #1 searched TV show on Google this year](https://polymarket.com/market/will-euphoria-be-the-1-searched-tv-show-on-google-this-year-20260730185304501) | 4 | 0.106 | 22.4% | 222/261 | 0.14 | 2 | 0 | 0 | 0 | -1.44 | 0 / 1 stops | 13 (4) / 4 / +1.7c |
+| [Will Ethereal launch a token by December 31, 2026?](https://polymarket.com/market/will-ethereal-launch-a-token-by-december-31-2026) | 5 | 0.14 | 0.0% | 0/266 | 0.00 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
+| [Will MFK Skalica be relegated from the 2026-27 Slovak Niké L](https://polymarket.com/market/will-mfk-skalica-be-relegated-from-slovak-nike-liga-2026-27) | 4 | 0.27 | 0.0% | 0/266 | 0.00 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
+| [Will Euphoria be the #1 searched TV show on Google this year](https://polymarket.com/market/will-euphoria-be-the-1-searched-tv-show-on-google-this-year-20260730185304501) | 4 | 0.109 | 22.1% | 227/266 | 0.14 | 2 | 0 | 0 | 0 | -1.44 | 0 / 1 stops | 14 (4) / 5 / +1.7c |
