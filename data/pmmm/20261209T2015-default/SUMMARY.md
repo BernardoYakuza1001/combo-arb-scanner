@@ -1,4 +1,4 @@
-# PMMM paper run — 2026-12-09 20:16 UTC, 2.58 h
+# PMMM paper run — 2026-12-09 20:16 UTC, 2.67 h
 
 4 markets, $200 each ($800 total), quotes at 75% of max spread.
 
@@ -9,7 +9,7 @@ Worst case (all held shares sold at current best bids): trading P&L $+0.00, net 
 
 | Market | Pool $/d | Mid | Avg share | Scored min | Rewards $ | Fills | Merged sets | YES inv | NO inv | Trade P&L $ | Pauses | Tape trades (YES tok) / near mid / closest to my order |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| [Will Octane (Don Toliver) win Best Rap Album at the 69th Ann](https://polymarket.com/market/will-octane-don-toliver-win-best-rap-album-at-the-69th-annual-grammy-awards-20260805190947710) | 7 | 0.645 | 10.1% | 150/156 | 0.07 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 4 (2) / 4 / +2.0c |
-| [QFEX FDV above $300M one day after launch?](https://polymarket.com/market/qfex-fdv-above-300m-one-day-after-launch) | 3 | 0.42 | 17.3% | 77/151 | 0.03 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
-| [Will Daylight launch a token by December 31, 2027?](https://polymarket.com/market/will-daylight-launch-a-token-by-december-31-2027) | 3 | 0.29 | 0.0% | 0/156 | 0.00 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
-| [Anthropic + OpenAI vs Microsoft - higher valuation on Decemb](https://polymarket.com/market/anthropic-openai-vs-microsoft-higher-valuation-on-december-31) | 5 | 0.225 | 0.0% | 0/145 | 0.00 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
+| [Will Octane (Don Toliver) win Best Rap Album at the 69th Ann](https://polymarket.com/market/will-octane-don-toliver-win-best-rap-album-at-the-69th-annual-grammy-awards-20260805190947710) | 7 | 0.645 | 10.2% | 155/161 | 0.08 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 4 (2) / 4 / +2.0c |
+| [QFEX FDV above $300M one day after launch?](https://polymarket.com/market/qfex-fdv-above-300m-one-day-after-launch) | 3 | 0.42 | 17.3% | 77/156 | 0.03 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
+| [Will Daylight launch a token by December 31, 2027?](https://polymarket.com/market/will-daylight-launch-a-token-by-december-31-2027) | 3 | 0.29 | 0.0% | 0/161 | 0.00 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
+| [Anthropic + OpenAI vs Microsoft - higher valuation on Decemb](https://polymarket.com/market/anthropic-openai-vs-microsoft-higher-valuation-on-december-31) | 5 | 0.225 | 0.0% | 0/150 | 0.00 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
