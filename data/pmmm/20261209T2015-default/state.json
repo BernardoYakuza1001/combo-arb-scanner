@@ -1,0 +1,42 @@
+[
+ {
+  "q": "QFEX FDV above $300M one day after launch?",
+  "cid": "0xea087bbf43dc016aac7dede899f765008e9031521702909f8621b65befc75b34",
+  "reward": 0.000272832428082887,
+  "mtm": 0.0,
+  "yes": 0.0,
+  "no": 0.0,
+  "merged": 0.0,
+  "fills": []
+ },
+ {
+  "q": "Will Daylight launch a token by December 31, 2027?",
+  "cid": "0x95a916c96df9cb93235d5c6c659e15990ecf8fa1c21bef807d27f6513020d7d8",
+  "reward": 0.0,
+  "mtm": 0.0,
+  "yes": 0.0,
+  "no": 0.0,
+  "merged": 0.0,
+  "fills": []
+ },
+ {
+  "q": "Anthropic + OpenAI vs Microsoft - higher valuation on December 31?",
+  "cid": "0xfbf0869b186734f26197fc7c96bded5ed05862b394839716df72c29eb3f4fd60",
+  "reward": 0.0,
+  "mtm": 0.0,
+  "yes": 0.0,
+  "no": 0.0,
+  "merged": 0.0,
+  "fills": []
+ },
+ {
+  "q": "Will Octane (Don Toliver) win Best Rap Album at the 69th Annual GRAMMY Awards?",
+  "cid": "0xcca33c7b76516c913082fc49284939c8eb8272b90623b5ca6b95cd451da732e0",
+  "reward": 0.0018853108069976563,
+  "mtm": 0.0,
+  "yes": 0.0,
+  "no": 0.0,
+  "merged": 0.0,
+  "fills": []
+ }
+]
