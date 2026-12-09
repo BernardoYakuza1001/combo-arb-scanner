@@ -2,12 +2,18 @@
  {
   "q": "QFEX FDV above $300M one day after launch?",
   "cid": "0xea087bbf43dc016aac7dede899f765008e9031521702909f8621b65befc75b34",
-  "reward": 0.030575788461192424,
+  "reward": 0.03111871775412172,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
   "merged": 0.0,
-  "fills": []
+  "fills": [
+   {
+    "ts": 1796858730.1783152,
+    "kind": "pause",
+    "mid": 0.405
+   }
+  ]
  },
  {
   "q": "Will Daylight launch a token by December 31, 2027?",
@@ -32,7 +38,7 @@
  {
   "q": "Will Octane (Don Toliver) win Best Rap Album at the 69th Annual GRAMMY Awards?",
   "cid": "0xcca33c7b76516c913082fc49284939c8eb8272b90623b5ca6b95cd451da732e0",
-  "reward": 0.09253020874036152,
+  "reward": 0.09559164318633023,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
