@@ -1,17 +1,17 @@
-# PMMM paper run — 2026-12-10 13:45 UTC, 0.08 h
+# PMMM paper run — 2026-12-10 13:45 UTC, 0.17 h
 
 6 markets, $200 each ($1,200 total), quotes at 75% of max spread.
 
 **Rewards accrued: $0.01  |  Trading P&L (marked at mid): $+0.00  |  Net: $+0.01**
-Per day at this pace: rewards $1.75, net $+1.75
+Per day at this pace: rewards $1.65, net $+1.65
 
-Worst case (all held shares sold at current best bids): trading P&L $+0.00, net $+0.01, per day $+1.75. Fills: 0; cash paid for shares still held: $0.00. Mode: quiet.
+Worst case (all held shares sold at current best bids): trading P&L $+0.00, net $+0.01, per day $+1.65. Fills: 0; cash paid for shares still held: $0.00. Mode: quiet.
 
 | Market | Pool $/d | Mid | Avg share | Scored min | Rewards $ | Fills | Merged sets | YES inv | NO inv | Trade P&L $ | Pauses | Tape trades (YES tok) / near mid / closest to my order |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| [Will Canada’s 2026 inflation be between 2.0% and 2.4%?](https://polymarket.com/market/will-canadas-2026-inflation-be-between-2pt0-and-2pt4) | 4 | 0.232 | 20.5% | 6/6 | 0.00 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
-| [Will Jon Ossoff announce a Presidential run before 2028?](https://polymarket.com/market/will-jon-ossoff-announce-a-presidential-run-before-2028-20260803143241614) | 5 | 0.675 | 12.8% | 6/6 | 0.00 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
-| [Will Daylight launch a token by December 31, 2027?](https://polymarket.com/market/will-daylight-launch-a-token-by-december-31-2027) | 3 | 0.295 | 0.0% | 0/6 | 0.00 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
+| [Will Canada’s 2026 inflation be between 2.0% and 2.4%?](https://polymarket.com/market/will-canadas-2026-inflation-be-between-2pt0-and-2pt4) | 4 | 0.232 | 20.5% | 11/11 | 0.01 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
+| [Will Jon Ossoff announce a Presidential run before 2028?](https://polymarket.com/market/will-jon-ossoff-announce-a-presidential-run-before-2028-20260803143241614) | 5 | 0.67 | 13.7% | 11/11 | 0.01 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
+| [Will Daylight launch a token by December 31, 2027?](https://polymarket.com/market/will-daylight-launch-a-token-by-december-31-2027) | 3 | 0.295 | 0.0% | 0/11 | 0.00 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
 | [Will Phantom launch a token by December 31, 2027?](https://polymarket.com/market/will-phantom-launch-a-token-by-december-31-2027) | 3 | None | 0.0% | 0/0 | 0.00 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
-| [Valantis FDV above $80M one day after launch?](https://polymarket.com/market/valantis-fdv-above-80m-one-day-after-launch) | 3 | 0.195 | 0.0% | 0/6 | 0.00 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
-| [QFEX FDV above $500M one day after launch?](https://polymarket.com/market/qfex-fdv-above-500m-one-day-after-launch) | 3 | 0.28 | 0.0% | 0/6 | 0.00 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
+| [Valantis FDV above $80M one day after launch?](https://polymarket.com/market/valantis-fdv-above-80m-one-day-after-launch) | 3 | 0.195 | 0.0% | 0/11 | 0.00 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
+| [QFEX FDV above $500M one day after launch?](https://polymarket.com/market/qfex-fdv-above-500m-one-day-after-launch) | 3 | 0.245 | 0.0% | 0/11 | 0.00 | 0 | 0 | 0 | 0 | +0.00 | 0 / 0 stops | 0 (0) / 0 / - |
