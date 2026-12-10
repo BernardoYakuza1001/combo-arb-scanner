@@ -12,7 +12,7 @@
  {
   "q": "Will Phantom launch a token by December 31, 2027?",
   "cid": "0x9f26a626d02ee873013a0cad975a052c128131fb458a3a281305177f13632e8e",
-  "reward": 0.0503307549535282,
+  "reward": 0.05260560554721177,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -43,7 +43,7 @@
  {
   "q": "Will Canada\u2019s 2026 inflation be between 2.0% and 2.4%?",
   "cid": "0x83859c8ef5712e17bde5a92cb027a9fdc41a7b1b76e6ee06bdd830215b5b1f5f",
-  "reward": 0.19393464672290842,
+  "reward": 0.1964992108121289,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
@@ -53,7 +53,7 @@
  {
   "q": "Will Jon Ossoff announce a Presidential run before 2028?",
   "cid": "0x466a62b2fae633e26f9b4c8426355f1b8b7acc01ff8b53b0858baa69c55b7ec9",
-  "reward": 0.10693117013207654,
+  "reward": 0.10843339463049005,
   "mtm": 0.0,
   "yes": 0.0,
   "no": 0.0,
