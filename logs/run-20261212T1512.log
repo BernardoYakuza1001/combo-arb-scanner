@@ -1,0 +1,300 @@
+2026-12-12 12:27:29 cycle 4245: polled 629 baskets / 396 tokens in 1.36s, hot 629, open 2, closed 15
+2026-12-12 12:28:16 cycle 4260: polled 628 baskets / 391 tokens in 1.75s, hot 628, open 1, closed 16
+2026-12-12 12:28:39 cycle 4275: polled 628 baskets / 391 tokens in 1.51s, hot 628, open 1, closed 16
+2026-12-12 12:28:40 events: tag sports page 1: 100 events in 0.9s (total 100)
+2026-12-12 12:28:41 events: tag sports page 2: 100 events in 0.6s (total 200)
+2026-12-12 12:28:42 events: tag sports page 3: 100 events in 0.9s (total 300)
+2026-12-12 12:28:42 events: tag esports page 1: 100 events in 0.7s (total 376)
+2026-12-12 12:28:43 events: tag esports page 2: 100 events in 0.6s (total 476)
+2026-12-12 12:28:43 events: tag esports page 3: 100 events in 0.4s (total 576)
+2026-12-12 12:28:44 events: tag crypto page 1: 100 events in 0.4s (total 676)
+2026-12-12 12:28:44 events: tag crypto page 2: 100 events in 0.3s (total 776)
+2026-12-12 12:28:44 events: tag crypto page 3: 100 events in 0.3s (total 876)
+2026-12-12 12:28:52 relation search took 7.1s
+2026-12-12 12:28:52 discovery: 876 events, 680 families, 32410 baskets, 6994 tokens, skipped {'sports_unmodelled_type': 9643, 'sports_bad_margin': 205}
+2026-12-12 12:29:39 cycle 4290: polled 627 baskets / 391 tokens in 1.52s, hot 627, open 1, closed 16
+2026-12-12 12:30:28 cycle 4305: polled 621 baskets / 385 tokens in 1.8s, hot 621, open 1, closed 16
+2026-12-12 12:30:52 cycle 4320: polled 621 baskets / 385 tokens in 1.39s, hot 621, open 1, closed 16
+2026-12-12 12:31:41 cycle 4335: polled 624 baskets / 388 tokens in 1.54s, hot 624, open 1, closed 16
+2026-12-12 12:32:05 cycle 4350: polled 624 baskets / 388 tokens in 1.4s, hot 624, open 1, closed 16
+2026-12-12 12:32:54 cycle 4365: polled 641 baskets / 393 tokens in 1.81s, hot 641, open 1, closed 16
+2026-12-12 12:33:42 cycle 4380: polled 630 baskets / 387 tokens in 1.4s, hot 630, open 1, closed 16
+2026-12-12 12:34:05 cycle 4395: polled 630 baskets / 387 tokens in 1.5s, hot 630, open 1, closed 16
+2026-12-12 12:34:53 cycle 4410: polled 635 baskets / 393 tokens in 1.52s, hot 635, open 1, closed 16
+2026-12-12 12:35:17 cycle 4425: polled 635 baskets / 393 tokens in 1.55s, hot 635, open 1, closed 16
+2026-12-12 12:36:05 cycle 4440: polled 636 baskets / 391 tokens in 1.67s, hot 636, open 1, closed 16
+2026-12-12 12:36:55 cycle 4455: polled 639 baskets / 393 tokens in 1.55s, hot 639, open 1, closed 16
+2026-12-12 12:37:20 cycle 4470: polled 639 baskets / 393 tokens in 1.51s, hot 639, open 1, closed 16
+2026-12-12 12:38:08 cycle 4485: polled 640 baskets / 384 tokens in 1.38s, hot 640, open 1, closed 16
+2026-12-12 12:38:32 cycle 4500: polled 640 baskets / 384 tokens in 1.63s, hot 640, open 1, closed 16
+2026-12-12 12:39:21 cycle 4515: polled 621 baskets / 378 tokens in 1.59s, hot 621, open 1, closed 16
+2026-12-12 12:40:12 cycle 4530: polled 621 baskets / 380 tokens in 1.59s, hot 621, open 1, closed 16
+2026-12-12 12:40:36 cycle 4545: polled 621 baskets / 380 tokens in 1.65s, hot 621, open 1, closed 16
+2026-12-12 12:41:25 cycle 4560: polled 628 baskets / 387 tokens in 1.38s, hot 628, open 1, closed 16
+2026-12-12 12:41:49 cycle 4575: polled 628 baskets / 387 tokens in 1.73s, hot 628, open 1, closed 16
+2026-12-12 12:42:38 cycle 4590: polled 627 baskets / 387 tokens in 1.52s, hot 627, open 1, closed 16
+2026-12-12 12:43:28 cycle 4605: polled 630 baskets / 383 tokens in 1.55s, hot 630, open 1, closed 16
+2026-12-12 12:43:51 cycle 4620: polled 630 baskets / 383 tokens in 1.62s, hot 630, open 1, closed 16
+2026-12-12 12:44:39 cycle 4635: polled 620 baskets / 379 tokens in 1.38s, hot 620, open 1, closed 16
+2026-12-12 12:45:02 cycle 4650: polled 620 baskets / 379 tokens in 1.41s, hot 620, open 1, closed 16
+2026-12-12 12:45:51 cycle 4665: polled 635 baskets / 391 tokens in 1.85s, hot 635, open 1, closed 16
+2026-12-12 12:46:38 cycle 4680: polled 630 baskets / 392 tokens in 1.35s, hot 630, open 1, closed 16
+2026-12-12 12:47:02 cycle 4695: polled 630 baskets / 392 tokens in 1.52s, hot 630, open 1, closed 16
+2026-12-12 12:47:53 cycle 4710: polled 626 baskets / 385 tokens in 1.6s, hot 626, open 1, closed 16
+2026-12-12 12:48:16 cycle 4725: polled 626 baskets / 385 tokens in 1.5s, hot 626, open 1, closed 16
+2026-12-12 12:49:06 cycle 4740: polled 628 baskets / 387 tokens in 1.54s, hot 628, open 1, closed 16
+2026-12-12 12:49:54 cycle 4755: polled 626 baskets / 387 tokens in 1.53s, hot 626, open 1, closed 16
+2026-12-12 12:50:19 cycle 4770: polled 626 baskets / 387 tokens in 1.76s, hot 626, open 1, closed 16
+2026-12-12 12:51:08 cycle 4785: polled 632 baskets / 389 tokens in 1.39s, hot 632, open 1, closed 16
+2026-12-12 12:51:32 cycle 4800: polled 632 baskets / 389 tokens in 1.59s, hot 632, open 1, closed 16
+2026-12-12 12:52:20 cycle 4815: polled 634 baskets / 393 tokens in 1.58s, hot 634, open 1, closed 16
+2026-12-12 12:53:10 cycle 4830: polled 634 baskets / 389 tokens in 1.39s, hot 634, open 1, closed 16
+2026-12-12 12:53:34 cycle 4845: polled 634 baskets / 389 tokens in 1.55s, hot 634, open 1, closed 16
+2026-12-12 12:54:24 cycle 4860: polled 632 baskets / 392 tokens in 1.65s, hot 632, open 1, closed 16
+2026-12-12 12:54:47 cycle 4875: polled 632 baskets / 392 tokens in 1.48s, hot 632, open 1, closed 16
+2026-12-12 12:55:38 cycle 4890: polled 635 baskets / 397 tokens in 1.66s, hot 635, open 2, closed 16
+2026-12-12 12:56:28 cycle 4905: polled 642 baskets / 398 tokens in 1.68s, hot 642, open 2, closed 16
+2026-12-12 12:56:52 cycle 4920: polled 642 baskets / 398 tokens in 1.51s, hot 642, open 2, closed 16
+2026-12-12 12:57:42 cycle 4935: polled 625 baskets / 385 tokens in 1.39s, hot 625, open 2, closed 16
+2026-12-12 12:58:05 cycle 4950: polled 625 baskets / 385 tokens in 1.41s, hot 625, open 2, closed 16
+2026-12-12 12:58:42 events: tag sports page 1: 100 events in 1.2s (total 100)
+2026-12-12 12:58:43 events: tag sports page 2: 100 events in 0.8s (total 200)
+2026-12-12 12:58:43 events: tag sports page 3: 100 events in 0.7s (total 300)
+2026-12-12 12:58:44 events: tag esports page 1: 100 events in 0.8s (total 377)
+2026-12-12 12:58:45 events: tag esports page 2: 100 events in 0.5s (total 477)
+2026-12-12 12:58:46 events: tag esports page 3: 100 events in 1.0s (total 577)
+2026-12-12 12:58:46 events: tag crypto page 1: 100 events in 0.1s (total 677)
+2026-12-12 12:58:46 events: tag crypto page 2: 100 events in 0.1s (total 777)
+2026-12-12 12:58:46 events: tag crypto page 3: 100 events in 0.1s (total 877)
+2026-12-12 12:58:53 relation search took 7.1s
+2026-12-12 12:58:53 discovery: 877 events, 662 families, 32490 baskets, 6994 tokens, skipped {'sports_unmodelled_type': 9690, 'sports_bad_margin': 216}
+2026-12-12 12:59:06 cycle 4965: polled 627 baskets / 383 tokens in 1.58s, hot 627, open 2, closed 16
+2026-12-12 12:59:55 cycle 4980: polled 629 baskets / 388 tokens in 1.55s, hot 629, open 2, closed 16
+2026-12-12 13:00:19 cycle 4995: polled 629 baskets / 388 tokens in 1.5s, hot 629, open 2, closed 16
+2026-12-12 13:01:08 cycle 5010: polled 628 baskets / 382 tokens in 1.38s, hot 628, open 2, closed 16
+2026-12-12 13:01:32 cycle 5025: polled 628 baskets / 382 tokens in 1.38s, hot 628, open 2, closed 16
+2026-12-12 13:02:20 cycle 5040: polled 637 baskets / 384 tokens in 1.65s, hot 637, open 2, closed 16
+2026-12-12 13:03:09 cycle 5055: polled 632 baskets / 389 tokens in 1.36s, hot 632, open 2, closed 16
+2026-12-12 13:03:33 cycle 5070: polled 632 baskets / 389 tokens in 1.58s, hot 632, open 2, closed 16
+2026-12-12 13:04:22 cycle 5085: polled 644 baskets / 385 tokens in 1.5s, hot 644, open 2, closed 16
+2026-12-12 13:04:46 cycle 5100: polled 644 baskets / 385 tokens in 1.35s, hot 644, open 2, closed 16
+2026-12-12 13:05:34 cycle 5115: polled 629 baskets / 385 tokens in 1.49s, hot 629, open 2, closed 16
+2026-12-12 13:06:22 cycle 5130: polled 634 baskets / 393 tokens in 1.47s, hot 634, open 2, closed 16
+2026-12-12 13:06:46 cycle 5145: polled 634 baskets / 393 tokens in 1.58s, hot 634, open 2, closed 16
+2026-12-12 13:07:35 cycle 5160: polled 630 baskets / 387 tokens in 1.61s, hot 630, open 2, closed 16
+2026-12-12 13:08:00 cycle 5175: polled 630 baskets / 387 tokens in 2.16s, hot 630, open 2, closed 16
+2026-12-12 13:08:48 cycle 5190: polled 645 baskets / 385 tokens in 1.38s, hot 645, open 2, closed 16
+2026-12-12 13:09:38 cycle 5205: polled 645 baskets / 385 tokens in 1.43s, hot 645, open 2, closed 16
+2026-12-12 13:10:02 cycle 5220: polled 645 baskets / 385 tokens in 1.36s, hot 645, open 2, closed 16
+2026-12-12 13:10:52 cycle 5235: polled 650 baskets / 391 tokens in 1.64s, hot 650, open 2, closed 16
+2026-12-12 13:11:17 cycle 5250: polled 650 baskets / 391 tokens in 1.57s, hot 650, open 2, closed 16
+2026-12-12 13:12:13 cycle 5265: polled 658 baskets / 391 tokens in 1.71s, hot 658, open 2, closed 16
+2026-12-12 13:13:10 cycle 5280: polled 649 baskets / 389 tokens in 1.73s, hot 649, open 2, closed 16
+2026-12-12 13:13:37 cycle 5295: polled 649 baskets / 389 tokens in 2.05s, hot 649, open 2, closed 16
+2026-12-12 13:14:30 cycle 5310: polled 649 baskets / 394 tokens in 1.52s, hot 649, open 2, closed 16
+2026-12-12 13:14:53 cycle 5325: polled 649 baskets / 394 tokens in 1.52s, hot 649, open 2, closed 16
+2026-12-12 13:15:43 cycle 5340: polled 642 baskets / 389 tokens in 1.6s, hot 642, open 2, closed 16
+2026-12-12 13:16:33 cycle 5355: polled 631 baskets / 383 tokens in 1.69s, hot 631, open 2, closed 16
+2026-12-12 13:16:57 cycle 5370: polled 631 baskets / 383 tokens in 1.57s, hot 631, open 2, closed 16
+2026-12-12 13:17:46 cycle 5385: polled 629 baskets / 382 tokens in 1.53s, hot 629, open 2, closed 16
+2026-12-12 13:18:10 cycle 5400: polled 629 baskets / 382 tokens in 1.35s, hot 629, open 2, closed 16
+2026-12-12 13:18:57 cycle 5415: polled 630 baskets / 379 tokens in 1.65s, hot 630, open 2, closed 16
+2026-12-12 13:19:46 cycle 5430: polled 632 baskets / 384 tokens in 1.72s, hot 632, open 2, closed 16
+2026-12-12 13:20:12 cycle 5445: polled 632 baskets / 384 tokens in 1.7s, hot 632, open 2, closed 16
+2026-12-12 13:21:01 cycle 5460: polled 639 baskets / 388 tokens in 1.8s, hot 639, open 2, closed 16
+2026-12-12 13:21:25 cycle 5475: polled 639 baskets / 388 tokens in 1.81s, hot 639, open 2, closed 16
+2026-12-12 13:22:13 cycle 5490: polled 635 baskets / 389 tokens in 1.88s, hot 635, open 2, closed 16
+2026-12-12 13:23:04 cycle 5505: polled 638 baskets / 384 tokens in 1.56s, hot 638, open 2, closed 16
+2026-12-12 13:23:28 cycle 5520: polled 638 baskets / 384 tokens in 1.54s, hot 638, open 2, closed 16
+2026-12-12 13:24:17 cycle 5535: polled 635 baskets / 387 tokens in 1.34s, hot 635, open 2, closed 16
+2026-12-12 13:24:40 cycle 5550: polled 635 baskets / 387 tokens in 1.78s, hot 635, open 2, closed 16
+2026-12-12 13:25:29 cycle 5565: polled 634 baskets / 386 tokens in 1.56s, hot 634, open 2, closed 16
+2026-12-12 13:26:18 cycle 5580: polled 632 baskets / 386 tokens in 1.81s, hot 632, open 2, closed 16
+2026-12-12 13:26:41 cycle 5595: polled 632 baskets / 386 tokens in 1.47s, hot 632, open 2, closed 16
+2026-12-12 13:27:29 cycle 5610: polled 637 baskets / 385 tokens in 1.43s, hot 637, open 2, closed 16
+2026-12-12 13:27:53 cycle 5625: polled 637 baskets / 385 tokens in 1.56s, hot 637, open 2, closed 16
+2026-12-12 13:28:42 events: tag sports page 1: 100 events in 1.6s (total 100)
+2026-12-12 13:28:43 events: tag sports page 2: 100 events in 0.8s (total 200)
+2026-12-12 13:28:45 events: tag sports page 3: 100 events in 1.7s (total 300)
+2026-12-12 13:28:45 events: tag esports page 1: 100 events in 0.6s (total 377)
+2026-12-12 13:28:46 events: tag esports page 2: 100 events in 0.3s (total 477)
+2026-12-12 13:28:46 events: tag esports page 3: 100 events in 0.4s (total 577)
+2026-12-12 13:28:46 events: tag crypto page 1: 100 events in 0.1s (total 677)
+2026-12-12 13:28:46 events: tag crypto page 2: 100 events in 0.1s (total 777)
+2026-12-12 13:28:47 events: tag crypto page 3: 100 events in 0.5s (total 877)
+2026-12-12 13:28:54 relation search took 6.8s
+2026-12-12 13:28:54 discovery: 877 events, 667 families, 31113 baskets, 6848 tokens, skipped {'sports_unmodelled_type': 10464, 'sports_bad_margin': 225}
+2026-12-12 13:28:55 cycle 5640: polled 638 baskets / 385 tokens in 1.43s, hot 638, open 2, closed 16
+2026-12-12 13:29:44 cycle 5655: polled 646 baskets / 388 tokens in 1.54s, hot 646, open 2, closed 16
+2026-12-12 13:30:08 cycle 5670: polled 646 baskets / 388 tokens in 1.6s, hot 646, open 2, closed 16
+2026-12-12 13:30:57 cycle 5685: polled 645 baskets / 385 tokens in 1.41s, hot 645, open 2, closed 16
+2026-12-12 13:31:20 cycle 5700: polled 645 baskets / 385 tokens in 1.88s, hot 645, open 2, closed 16
+2026-12-12 13:32:10 cycle 5715: polled 631 baskets / 381 tokens in 1.55s, hot 631, open 2, closed 16
+2026-12-12 13:32:59 cycle 5730: polled 642 baskets / 386 tokens in 1.57s, hot 642, open 2, closed 16
+2026-12-12 13:33:25 cycle 5745: polled 642 baskets / 386 tokens in 1.99s, hot 642, open 2, closed 16
+2026-12-12 13:34:15 cycle 5760: polled 628 baskets / 380 tokens in 1.39s, hot 628, open 2, closed 16
+2026-12-12 13:34:40 cycle 5775: polled 628 baskets / 380 tokens in 1.67s, hot 628, open 2, closed 16
+2026-12-12 13:35:29 cycle 5790: polled 627 baskets / 374 tokens in 1.47s, hot 627, open 2, closed 16
+2026-12-12 13:36:21 cycle 5805: polled 639 baskets / 381 tokens in 1.53s, hot 639, open 2, closed 16
+2026-12-12 13:36:45 cycle 5820: polled 639 baskets / 381 tokens in 1.85s, hot 639, open 2, closed 16
+2026-12-12 13:37:35 cycle 5835: polled 629 baskets / 368 tokens in 1.74s, hot 629, open 2, closed 16
+2026-12-12 13:37:59 cycle 5850: polled 629 baskets / 368 tokens in 1.36s, hot 629, open 2, closed 16
+2026-12-12 13:38:48 cycle 5865: polled 640 baskets / 374 tokens in 1.52s, hot 640, open 2, closed 16
+2026-12-12 13:39:38 cycle 5880: polled 640 baskets / 376 tokens in 1.68s, hot 640, open 2, closed 16
+2026-12-12 13:40:02 cycle 5895: polled 640 baskets / 376 tokens in 1.66s, hot 640, open 2, closed 16
+2026-12-12 13:40:52 cycle 5910: polled 643 baskets / 386 tokens in 1.72s, hot 643, open 2, closed 16
+2026-12-12 13:41:16 cycle 5925: polled 643 baskets / 386 tokens in 1.48s, hot 643, open 2, closed 16
+2026-12-12 13:42:06 cycle 5940: polled 627 baskets / 370 tokens in 1.43s, hot 627, open 2, closed 16
+2026-12-12 13:42:55 cycle 5955: polled 626 baskets / 371 tokens in 1.53s, hot 626, open 2, closed 16
+2026-12-12 13:43:19 cycle 5970: polled 626 baskets / 371 tokens in 1.7s, hot 626, open 2, closed 16
+2026-12-12 13:44:07 cycle 5985: polled 626 baskets / 372 tokens in 1.57s, hot 626, open 2, closed 16
+2026-12-12 13:44:32 cycle 6000: polled 626 baskets / 372 tokens in 1.59s, hot 626, open 2, closed 16
+2026-12-12 13:45:48 cycle 6015: polled 633 baskets / 370 tokens in 2.42s, hot 633, open 2, closed 16
+2026-12-12 13:47:05 cycle 6030: polled 631 baskets / 375 tokens in 2.53s, hot 631, open 2, closed 16
+2026-12-12 13:47:43 cycle 6045: polled 631 baskets / 375 tokens in 2.46s, hot 631, open 2, closed 16
+2026-12-12 13:49:02 cycle 6060: polled 649 baskets / 386 tokens in 2.62s, hot 649, open 2, closed 16
+2026-12-12 13:49:40 cycle 6075: polled 649 baskets / 386 tokens in 2.51s, hot 649, open 2, closed 16
+2026-12-12 13:50:31 cycle 6090: polled 650 baskets / 386 tokens in 1.79s, hot 650, open 2, closed 16
+2026-12-12 13:51:20 cycle 6105: polled 651 baskets / 388 tokens in 1.36s, hot 651, open 2, closed 16
+2026-12-12 13:51:44 cycle 6120: polled 651 baskets / 388 tokens in 1.37s, hot 651, open 2, closed 16
+2026-12-12 13:52:33 cycle 6135: polled 651 baskets / 388 tokens in 1.69s, hot 651, open 2, closed 16
+2026-12-12 13:52:58 cycle 6150: polled 651 baskets / 388 tokens in 1.82s, hot 651, open 2, closed 16
+2026-12-12 13:53:47 cycle 6165: polled 638 baskets / 384 tokens in 1.52s, hot 638, open 2, closed 16
+2026-12-12 13:54:36 cycle 6180: polled 641 baskets / 380 tokens in 1.34s, hot 641, open 2, closed 16
+2026-12-12 13:54:59 cycle 6195: polled 641 baskets / 380 tokens in 1.58s, hot 641, open 2, closed 16
+2026-12-12 13:55:48 cycle 6210: polled 646 baskets / 387 tokens in 1.52s, hot 646, open 2, closed 16
+2026-12-12 13:56:12 cycle 6225: polled 646 baskets / 387 tokens in 1.79s, hot 646, open 2, closed 16
+2026-12-12 13:56:59 cycle 6240: polled 644 baskets / 386 tokens in 1.5s, hot 644, open 1, closed 17
+2026-12-12 13:57:47 cycle 6255: polled 648 baskets / 386 tokens in 1.87s, hot 648, open 1, closed 17
+2026-12-12 13:58:10 cycle 6270: polled 648 baskets / 386 tokens in 1.63s, hot 648, open 1, closed 17
+2026-12-12 13:58:43 events: tag sports page 1: 100 events in 0.8s (total 100)
+2026-12-12 13:58:44 events: tag sports page 2: 100 events in 0.7s (total 200)
+2026-12-12 13:58:45 events: tag sports page 3: 100 events in 0.7s (total 300)
+2026-12-12 13:58:45 events: tag esports page 1: 100 events in 0.4s (total 378)
+2026-12-12 13:58:46 events: tag esports page 2: 100 events in 0.4s (total 478)
+2026-12-12 13:58:46 events: tag esports page 3: 100 events in 0.4s (total 578)
+2026-12-12 13:58:47 events: tag crypto page 1: 100 events in 0.6s (total 678)
+2026-12-12 13:58:47 events: tag crypto page 2: 100 events in 0.3s (total 778)
+2026-12-12 13:58:48 events: tag crypto page 3: 100 events in 0.9s (total 878)
+2026-12-12 13:58:55 relation search took 6.8s
+2026-12-12 13:58:55 discovery: 878 events, 674 families, 31414 baskets, 6980 tokens, skipped {'sports_unmodelled_type': 10511, 'sports_bad_margin': 221}
+2026-12-12 13:59:09 cycle 6285: polled 640 baskets / 378 tokens in 1.53s, hot 640, open 1, closed 17
+2026-12-12 13:59:33 cycle 6300: polled 640 baskets / 378 tokens in 1.37s, hot 640, open 1, closed 17
+2026-12-12 14:00:27 cycle 6315: polled 645 baskets / 384 tokens in 1.75s, hot 645, open 1, closed 17
+2026-12-12 14:01:25 cycle 6330: polled 641 baskets / 380 tokens in 2.05s, hot 641, open 1, closed 17
+2026-12-12 14:01:54 cycle 6345: polled 641 baskets / 380 tokens in 2.24s, hot 641, open 1, closed 17
+2026-12-12 14:02:54 cycle 6360: polled 640 baskets / 382 tokens in 1.97s, hot 640, open 1, closed 17
+2026-12-12 14:03:22 cycle 6375: polled 640 baskets / 382 tokens in 2.0s, hot 640, open 1, closed 17
+2026-12-12 14:04:15 cycle 6390: polled 652 baskets / 392 tokens in 1.63s, hot 652, open 1, closed 17
+2026-12-12 14:05:01 cycle 6405: polled 647 baskets / 388 tokens in 1.38s, hot 647, open 1, closed 17
+2026-12-12 14:05:25 cycle 6420: polled 647 baskets / 388 tokens in 1.48s, hot 647, open 1, closed 17
+2026-12-12 14:06:13 cycle 6435: polled 655 baskets / 389 tokens in 1.73s, hot 655, open 1, closed 17
+2026-12-12 14:06:37 cycle 6450: polled 655 baskets / 389 tokens in 1.79s, hot 655, open 1, closed 17
+2026-12-12 14:07:25 cycle 6465: polled 660 baskets / 396 tokens in 1.5s, hot 660, open 1, closed 17
+2026-12-12 14:08:14 cycle 6480: polled 654 baskets / 387 tokens in 1.64s, hot 654, open 1, closed 17
+2026-12-12 14:08:38 cycle 6495: polled 654 baskets / 387 tokens in 1.43s, hot 654, open 1, closed 17
+2026-12-12 14:09:28 cycle 6510: polled 654 baskets / 389 tokens in 1.42s, hot 654, open 1, closed 17
+2026-12-12 14:09:52 cycle 6525: polled 654 baskets / 389 tokens in 1.38s, hot 654, open 1, closed 17
+2026-12-12 14:10:43 cycle 6540: polled 650 baskets / 381 tokens in 1.59s, hot 650, open 1, closed 17
+2026-12-12 14:11:35 cycle 6555: polled 644 baskets / 383 tokens in 1.61s, hot 644, open 1, closed 17
+2026-12-12 14:11:59 cycle 6570: polled 644 baskets / 383 tokens in 1.68s, hot 644, open 1, closed 17
+2026-12-12 14:12:48 cycle 6585: polled 638 baskets / 383 tokens in 1.69s, hot 638, open 1, closed 17
+2026-12-12 14:13:12 cycle 6600: polled 638 baskets / 383 tokens in 1.37s, hot 638, open 1, closed 17
+2026-12-12 14:14:01 cycle 6615: polled 643 baskets / 391 tokens in 1.75s, hot 643, open 1, closed 17
+2026-12-12 14:14:52 cycle 6630: polled 636 baskets / 383 tokens in 2.13s, hot 636, open 1, closed 17
+2026-12-12 14:15:17 cycle 6645: polled 636 baskets / 383 tokens in 1.55s, hot 636, open 1, closed 17
+2026-12-12 14:16:07 cycle 6660: polled 639 baskets / 385 tokens in 1.59s, hot 639, open 1, closed 17
+2026-12-12 14:16:31 cycle 6675: polled 639 baskets / 385 tokens in 1.53s, hot 639, open 1, closed 17
+2026-12-12 14:17:23 cycle 6690: polled 636 baskets / 388 tokens in 1.45s, hot 636, open 1, closed 17
+2026-12-12 14:18:12 cycle 6705: polled 625 baskets / 376 tokens in 1.67s, hot 625, open 1, closed 17
+2026-12-12 14:18:37 cycle 6720: polled 625 baskets / 376 tokens in 1.97s, hot 625, open 1, closed 17
+2026-12-12 14:19:27 cycle 6735: polled 637 baskets / 379 tokens in 2.1s, hot 637, open 1, closed 17
+2026-12-12 14:19:51 cycle 6750: polled 637 baskets / 379 tokens in 1.51s, hot 637, open 1, closed 17
+2026-12-12 14:20:41 cycle 6765: polled 636 baskets / 378 tokens in 1.64s, hot 636, open 1, closed 17
+2026-12-12 14:21:28 cycle 6780: polled 640 baskets / 379 tokens in 1.57s, hot 640, open 1, closed 17
+2026-12-12 14:21:52 cycle 6795: polled 640 baskets / 379 tokens in 1.52s, hot 640, open 1, closed 17
+2026-12-12 14:22:40 cycle 6810: polled 643 baskets / 380 tokens in 1.53s, hot 643, open 1, closed 17
+2026-12-12 14:23:03 cycle 6825: polled 643 baskets / 380 tokens in 1.4s, hot 643, open 1, closed 17
+2026-12-12 14:24:00 cycle 6840: polled 640 baskets / 374 tokens in 1.64s, hot 640, open 1, closed 17
+2026-12-12 14:24:57 cycle 6855: polled 650 baskets / 385 tokens in 1.69s, hot 650, open 1, closed 17
+2026-12-12 14:25:25 cycle 6870: polled 650 baskets / 385 tokens in 1.75s, hot 650, open 1, closed 17
+2026-12-12 14:26:24 cycle 6885: polled 652 baskets / 379 tokens in 1.79s, hot 652, open 1, closed 17
+2026-12-12 14:26:51 cycle 6900: polled 652 baskets / 379 tokens in 1.83s, hot 652, open 1, closed 17
+2026-12-12 14:27:43 cycle 6915: polled 656 baskets / 388 tokens in 1.52s, hot 656, open 1, closed 17
+2026-12-12 14:28:33 cycle 6930: polled 653 baskets / 382 tokens in 1.56s, hot 653, open 1, closed 17
+2026-12-12 14:28:45 events: tag sports page 1: 100 events in 0.8s (total 100)
+2026-12-12 14:28:46 events: tag sports page 2: 100 events in 1.1s (total 200)
+2026-12-12 14:28:47 events: tag sports page 3: 100 events in 1.0s (total 300)
+2026-12-12 14:28:47 events: tag esports page 1: 100 events in 0.6s (total 377)
+2026-12-12 14:28:48 events: tag esports page 2: 100 events in 0.8s (total 477)
+2026-12-12 14:28:49 events: tag esports page 3: 100 events in 0.5s (total 577)
+2026-12-12 14:28:49 events: tag crypto page 1: 100 events in 0.1s (total 677)
+2026-12-12 14:28:49 events: tag crypto page 2: 100 events in 0.1s (total 777)
+2026-12-12 14:28:49 events: tag crypto page 3: 100 events in 0.4s (total 877)
+2026-12-12 14:28:56 relation search took 6.8s
+2026-12-12 14:28:56 discovery: 877 events, 701 families, 31945 baskets, 7220 tokens, skipped {'sports_unmodelled_type': 10574, 'sports_bad_margin': 220}
+2026-12-12 14:29:09 cycle 6945: polled 653 baskets / 382 tokens in 1.4s, hot 653, open 1, closed 17
+2026-12-12 14:29:59 cycle 6960: polled 663 baskets / 396 tokens in 1.4s, hot 663, open 1, closed 17
+2026-12-12 14:30:23 cycle 6975: polled 663 baskets / 396 tokens in 1.56s, hot 663, open 1, closed 17
+2026-12-12 14:31:15 cycle 6990: polled 657 baskets / 394 tokens in 1.56s, hot 657, open 1, closed 17
+2026-12-12 14:32:10 cycle 7005: polled 640 baskets / 381 tokens in 2.0s, hot 640, open 1, closed 17
+2026-12-12 14:32:38 cycle 7020: polled 640 baskets / 381 tokens in 1.4s, hot 640, open 1, closed 17
+2026-12-12 14:33:32 cycle 7035: polled 647 baskets / 387 tokens in 1.72s, hot 647, open 1, closed 17
+2026-12-12 14:34:00 cycle 7050: polled 647 baskets / 387 tokens in 2.04s, hot 647, open 1, closed 17
+2026-12-12 14:34:53 cycle 7065: polled 644 baskets / 385 tokens in 1.52s, hot 644, open 1, closed 17
+2026-12-12 14:35:50 cycle 7080: polled 638 baskets / 379 tokens in 1.55s, hot 638, open 1, closed 17
+2026-12-12 14:36:16 cycle 7095: polled 638 baskets / 379 tokens in 2.03s, hot 638, open 1, closed 17
+2026-12-12 14:37:12 cycle 7110: polled 641 baskets / 382 tokens in 1.82s, hot 641, open 1, closed 17
+2026-12-12 14:37:38 cycle 7125: polled 641 baskets / 382 tokens in 1.65s, hot 641, open 1, closed 17
+2026-12-12 14:38:29 cycle 7140: polled 639 baskets / 385 tokens in 1.56s, hot 639, open 1, closed 17
+2026-12-12 14:39:20 cycle 7155: polled 644 baskets / 388 tokens in 1.75s, hot 644, open 1, closed 17
+2026-12-12 14:39:43 cycle 7170: polled 644 baskets / 388 tokens in 1.63s, hot 644, open 1, closed 17
+2026-12-12 14:40:33 cycle 7185: polled 643 baskets / 390 tokens in 1.5s, hot 643, open 1, closed 17
+2026-12-12 14:40:56 cycle 7200: polled 643 baskets / 390 tokens in 1.36s, hot 643, open 1, closed 17
+2026-12-12 14:41:54 cycle 7215: polled 649 baskets / 395 tokens in 2.1s, hot 649, open 1, closed 17
+2026-12-12 14:43:00 cycle 7230: polled 640 baskets / 389 tokens in 1.86s, hot 640, open 1, closed 17
+2026-12-12 14:43:30 cycle 7245: polled 640 baskets / 389 tokens in 2.36s, hot 640, open 1, closed 17
+2026-12-12 14:44:31 cycle 7260: polled 657 baskets / 399 tokens in 1.9s, hot 657, open 1, closed 17
+2026-12-12 14:45:00 cycle 7275: polled 657 baskets / 399 tokens in 1.57s, hot 657, open 1, closed 17
+2026-12-12 14:45:49 cycle 7290: polled 653 baskets / 399 tokens in 1.52s, hot 653, open 1, closed 17
+2026-12-12 14:46:38 cycle 7305: polled 654 baskets / 400 tokens in 1.37s, hot 654, open 1, closed 17
+2026-12-12 14:47:01 cycle 7320: polled 654 baskets / 400 tokens in 1.47s, hot 654, open 1, closed 17
+2026-12-12 14:47:51 cycle 7335: polled 662 baskets / 405 tokens in 1.57s, hot 662, open 1, closed 17
+2026-12-12 14:48:16 cycle 7350: polled 662 baskets / 405 tokens in 1.66s, hot 662, open 1, closed 17
+2026-12-12 14:49:07 cycle 7365: polled 658 baskets / 401 tokens in 1.51s, hot 658, open 1, closed 17
+2026-12-12 14:49:58 cycle 7380: polled 653 baskets / 398 tokens in 1.66s, hot 653, open 1, closed 17
+2026-12-12 14:50:21 cycle 7395: polled 653 baskets / 398 tokens in 1.37s, hot 653, open 1, closed 17
+2026-12-12 14:51:55 cycle 7410: polled 635 baskets / 384 tokens in 2.38s, hot 635, open 1, closed 17
+2026-12-12 14:52:29 cycle 7425: polled 635 baskets / 384 tokens in 2.08s, hot 635, open 1, closed 17
+2026-12-12 14:53:38 cycle 7440: polled 634 baskets / 382 tokens in 2.29s, hot 634, open 1, closed 17
+2026-12-12 14:54:41 cycle 7455: polled 635 baskets / 388 tokens in 2.01s, hot 635, open 1, closed 17
+2026-12-12 14:55:16 cycle 7470: polled 635 baskets / 388 tokens in 2.64s, hot 635, open 1, closed 17
+2026-12-12 14:56:26 cycle 7485: polled 644 baskets / 389 tokens in 2.37s, hot 644, open 1, closed 17
+2026-12-12 14:57:00 cycle 7500: polled 644 baskets / 389 tokens in 2.23s, hot 644, open 1, closed 17
+2026-12-12 14:58:10 cycle 7515: polled 643 baskets / 384 tokens in 2.51s, hot 643, open 1, closed 17
+2026-12-12 14:59:06 events: tag sports page 1: 100 events in 0.9s (total 100)
+2026-12-12 14:59:07 events: tag sports page 2: 100 events in 0.8s (total 200)
+2026-12-12 14:59:08 events: tag sports page 3: 100 events in 1.7s (total 300)
+2026-12-12 14:59:09 events: tag esports page 1: 100 events in 0.3s (total 377)
+2026-12-12 14:59:09 events: tag esports page 2: 100 events in 0.4s (total 477)
+2026-12-12 14:59:10 events: tag esports page 3: 100 events in 0.6s (total 577)
+2026-12-12 14:59:10 events: tag crypto page 1: 100 events in 0.1s (total 677)
+2026-12-12 14:59:10 events: tag crypto page 2: 100 events in 0.1s (total 777)
+2026-12-12 14:59:10 events: tag crypto page 3: 100 events in 0.3s (total 877)
+2026-12-12 14:59:18 relation search took 7.4s
+2026-12-12 14:59:18 discovery: 877 events, 718 families, 34321 baskets, 7554 tokens, skipped {'sports_unmodelled_type': 10517, 'sports_bad_margin': 212}
+2026-12-12 14:59:25 cycle 7530: polled 642 baskets / 386 tokens in 1.67s, hot 642, open 1, closed 17
+2026-12-12 14:59:53 cycle 7545: polled 642 baskets / 386 tokens in 1.98s, hot 642, open 1, closed 17
+2026-12-12 15:00:54 cycle 7560: polled 629 baskets / 371 tokens in 1.69s, hot 629, open 1, closed 17
+2026-12-12 15:01:28 cycle 7575: polled 629 baskets / 371 tokens in 2.47s, hot 629, open 1, closed 17
+2026-12-12 15:02:53 cycle 7590: polled 636 baskets / 371 tokens in 2.75s, hot 636, open 1, closed 17
+2026-12-12 15:04:17 cycle 7605: polled 643 baskets / 374 tokens in 2.57s, hot 643, open 1, closed 17
+2026-12-12 15:04:56 cycle 7620: polled 643 baskets / 374 tokens in 2.54s, hot 643, open 1, closed 17
+2026-12-12 15:06:20 cycle 7635: polled 656 baskets / 381 tokens in 2.59s, hot 656, open 1, closed 17
+2026-12-12 15:06:54 cycle 7650: polled 656 baskets / 381 tokens in 2.51s, hot 656, open 1, closed 17
+2026-12-12 15:08:07 cycle 7665: polled 662 baskets / 381 tokens in 2.11s, hot 662, open 1, closed 17
+2026-12-12 15:09:19 cycle 7680: polled 650 baskets / 371 tokens in 2.27s, hot 650, open 1, closed 17
+2026-12-12 15:09:52 cycle 7695: polled 650 baskets / 371 tokens in 2.11s, hot 650, open 1, closed 17
+2026-12-12 15:11:06 cycle 7710: polled 645 baskets / 366 tokens in 1.84s, hot 645, open 1, closed 17
+2026-12-12 15:11:40 cycle 7725: polled 645 baskets / 366 tokens in 2.16s, hot 645, open 1, closed 17
+2026-12-12 15:12:54 max runtime reached after 7739 cycles
