@@ -1,4 +1,4 @@
-# PMMM paper run — 2026-12-12 05:43 UTC, 4.33 h
+# PMMM paper run — 2026-12-12 05:43 UTC, 4.42 h
 
 0 markets, $200 each ($0 total), quotes at 75% of max spread.
 
