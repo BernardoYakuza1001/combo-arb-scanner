@@ -1,6 +1,6 @@
 {
  "start": 1794587284498,
- "cash": 10.082724053253925,
+ "cash": 5.756757720410349,
  "positions": [
   {
    "symbol": "BROCCOLIF3B_USDT",
@@ -10,50 +10,48 @@
    "entry_perp": 0.004778,
    "margin": 166.66666666666666,
    "opened": 1794587365377,
-   "funding_ms": 1797120000000,
+   "funding_ms": 1797192000000,
    "f30_at_entry": 0.083216,
-   "funding": 5.961122869695137,
-   "mark_spot": 0.003741231934566478,
-   "mark_perp": 0.003803,
-   "perp_upnl": 33.70210128102984,
+   "funding": 5.939468146218699,
+   "mark_spot": 0.003938326432791482,
+   "mark_perp": 0.003967,
+   "perp_upnl": 28.033235014271995,
    "neg7": false
   },
   {
-   "symbol": "JCT_USDT",
-   "spot": "JCTUSDT",
-   "qty": 80514.49931854708,
-   "entry_spot": 0.002070020531423386,
-   "entry_perp": 0.00205,
+   "symbol": "BULLA_USDT",
+   "spot": "BULLAUSDT",
+   "qty": 26883.306349462368,
+   "entry_spot": 0.006199634245138146,
+   "entry_perp": 0.006196,
    "margin": 166.66666666666666,
-   "opened": 1794587365848,
-   "funding_ms": 1797120000000,
-   "f30_at_entry": 0.061483,
-   "funding": 2.6983104347082314,
-   "mark_spot": 0.000908,
-   "mark_perp": 0.000914,
-   "perp_upnl": 91.4644712258695,
-   "neg7": false
+   "opened": 1797206152264,
+   "funding_ms": 1797206152264,
+   "f30_at_entry": 0.317754,
+   "funding": 0.0,
+   "mark_spot": 0.006179999999999999,
+   "mark_perp": 0.006198,
+   "perp_upnl": -0.05376661269893187
   },
   {
-   "symbol": "AGT_USDT",
-   "spot": "AGTUSDT",
-   "qty": 3123.862888814096,
-   "entry_spot": 0.053352747095099906,
-   "entry_perp": 0.05299,
+   "symbol": "FIGHT_USDT",
+   "spot": "FIGHTUSDT",
+   "qty": 4425.092041914471,
+   "entry_spot": 0.037664,
+   "entry_perp": 0.037736,
    "margin": 166.66666666666666,
-   "opened": 1794587366336,
-   "funding_ms": 1797120000000,
-   "f30_at_entry": 0.048314,
-   "funding": 2.1959509374684174,
-   "mark_spot": 0.028269999999999997,
-   "mark_perp": 0.02835,
-   "perp_upnl": 76.97198158037934,
-   "neg7": false
+   "opened": 1797206152626,
+   "funding_ms": 1797206152626,
+   "f30_at_entry": 0.088662,
+   "funding": 0.0,
+   "mark_spot": 0.03754206832852224,
+   "mark_perp": 0.03774,
+   "perp_upnl": -0.017700368167675586
   }
  ],
- "fees": 0.7726601886179538,
- "funding": 10.855384241871784,
- "last_rotation": 1794587364590,
+ "fees": 1.5463556115416481,
+ "funding": 10.91484477944955,
+ "last_rotation": 1797206151517,
  "peak": 1002.96043464453,
  "history": [
   {
@@ -272,12 +270,23 @@
    "funding": 10.86,
    "fees": 0.77,
    "dd_from_start": -0.003
+  },
+  {
+   "t": "2026-12-13 23:55",
+   "equity": 1002.12,
+   "funding": 10.91,
+   "fees": 1.55,
+   "dd_from_start": -0.0021
   }
  ],
  "log": [
   "2026-11-13 16:29 OPEN BROCCOLIF3B_USDT qty 34566.2577 spot 0.00482166 perp 0.004778 (f30 8.32%)",
   "2026-11-13 16:29 OPEN JCT_USDT qty 80514.4993 spot 0.00207002 perp 0.00205 (f30 6.15%)",
-  "2026-11-13 16:29 OPEN AGT_USDT qty 3123.8629 spot 0.0533527 perp 0.05299 (f30 4.83%)"
+  "2026-11-13 16:29 OPEN AGT_USDT qty 3123.8629 spot 0.0533527 perp 0.05299 (f30 4.83%)",
+  "2026-12-13 23:55 CLOSE JCT_USDT (rotation) spot 0.000855 perp 0.000862 funding $2.73 basis $-2.18",
+  "2026-12-13 23:55 CLOSE AGT_USDT (rotation) spot 0.030923 perp 0.03102 funding $2.24 basis $-1.44",
+  "2026-12-13 23:55 OPEN BULLA_USDT qty 26883.3063 spot 0.00619963 perp 0.006196 (f30 31.78%)",
+  "2026-12-13 23:55 OPEN FIGHT_USDT qty 4425.0920 spot 0.037664 perp 0.037736 (f30 8.87%)"
  ],
  "stopped": false,
  "rules": {
