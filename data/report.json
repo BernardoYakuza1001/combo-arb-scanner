@@ -1,46 +1,46 @@
 {
- "days": 29.85,
- "episodes": 4379,
- "qualifying": 28,
- "qualifying_events": 14,
- "qualifying_profit_usd": 724.4,
- "weekly_profit_usd": 169.89,
- "median_seen_s_all": 4.51,
- "share_seen_ge_min": 0.437,
+ "days": 30.56,
+ "episodes": 4468,
+ "qualifying": 30,
+ "qualifying_events": 15,
+ "qualifying_profit_usd": 749.86,
+ "weekly_profit_usd": 171.77,
+ "median_seen_s_all": 4.5,
+ "share_seen_ge_min": 0.436,
  "median_edge_all": 0.003206799999999954,
- "in_play_share": 0.568,
+ "in_play_share": 0.571,
  "by_kind": {
   "series": {
-   "episodes": 153,
-   "qualifying": 7,
-   "profit_q": 447.4599283514998
+   "episodes": 158,
+   "qualifying": 9,
+   "profit_q": 472.92737170149985
   },
   "total": {
-   "episodes": 852,
+   "episodes": 858,
    "qualifying": 13,
    "profit_q": 255.69044561799973
   },
   "margin": {
-   "episodes": 1542,
+   "episodes": 1594,
    "qualifying": 7,
    "profit_q": 19.81260727800014
   },
   "hit_up": {
-   "episodes": 1442,
+   "episodes": 1467,
    "qualifying": 1,
    "profit_q": 1.4320208174000157
   },
   "hit_dn": {
-   "episodes": 390,
+   "episodes": 391,
    "qualifying": 0,
    "profit_q": 0.0
   }
  },
  "gate": {
   "enough_days": true,
-  "episodes": false,
+  "episodes": true,
   "distinct_events": true,
   "weekly_profit": true
  },
- "verdict": "FAIL"
+ "verdict": "PASS"
 }
