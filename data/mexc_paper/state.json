@@ -1,6 +1,6 @@
 {
  "start": 1794585929067,
- "cash": 1.1929293483131005,
+ "cash": 3.0145702218041297,
  "positions": [
   {
    "symbol": "FIGHT_USDT",
@@ -10,12 +10,13 @@
    "entry_perp": 0.037742,
    "margin": 166.66666666666666,
    "opened": 1797206028838,
-   "funding_ms": 1797206028838,
+   "funding_ms": 1797307200000,
    "f30_at_entry": 0.088662,
-   "funding": 0.0,
-   "mark_spot": 0.03759113512417048,
-   "mark_perp": 0.037743,
-   "perp_upnl": -0.004419342578602427
+   "funding": 0.98109755256808,
+   "mark_spot": 0.04084704893488028,
+   "mark_perp": 0.040976,
+   "perp_upnl": -14.292153899185958,
+   "neg7": false
   },
   {
    "symbol": "POWER_USDT",
@@ -25,12 +26,13 @@
    "entry_perp": 0.1094,
    "margin": 166.66666666666666,
    "opened": 1797206029003,
-   "funding_ms": 1797206029003,
+   "funding_ms": 1797307200000,
    "f30_at_entry": 0.044311,
-   "funding": 0.0,
-   "mark_spot": 0.109220762541458,
-   "mark_perp": 0.10941,
-   "perp_upnl": -0.015210976240449214
+   "funding": 0.1609019804691065,
+   "mark_spot": 0.11556999999999999,
+   "mark_perp": 0.11588,
+   "perp_upnl": -9.85671260381491,
+   "neg7": false
   },
   {
    "symbol": "PIEVERSE_USDT",
@@ -40,16 +42,17 @@
    "entry_perp": 4.8958,
    "margin": 166.66666666666666,
    "opened": 1797206029162,
-   "funding_ms": 1797206029162,
+   "funding_ms": 1797307200000,
    "f30_at_entry": 0.035425,
-   "funding": 0.0,
-   "mark_spot": 4.8818,
-   "mark_perp": 4.8962,
-   "perp_upnl": -0.013622506163253244
+   "funding": 0.679641340453843,
+   "mark_spot": 4.829220322488175,
+   "mark_perp": 4.8458,
+   "perp_upnl": 1.7028132704068673,
+   "neg7": false
   }
  ],
  "fees": 1.9890395243103691,
- "funding": 10.59262008167915,
+ "funding": 12.41426095517018,
  "last_rotation": 1797206028637,
  "peak": 1002.4220167715114,
  "history": [
@@ -283,6 +286,13 @@
    "funding": 10.59,
    "fees": 1.99,
    "dd_from_start": 0.0003
+  },
+  {
+   "t": "2026-12-15 05:19",
+   "equity": 1001.34,
+   "funding": 12.41,
+   "fees": 1.99,
+   "dd_from_start": -0.0013
   }
  ],
  "log": [

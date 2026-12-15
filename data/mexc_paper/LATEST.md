@@ -1,14 +1,14 @@
-# MEXC paper carry v1 — 2026-12-13 23:53 UTC (day 30.3)
+# MEXC paper carry v1 — 2026-12-15 05:19 UTC (day 31.6)
 
-- Equity **$999.68** (start $1,000) | funding $10.59 | fees $1.99 | annualised -0.4%
-- Drawdown from start 0.03% (stop at 5%) -> ok
-- Actions this run: rotation
+- Equity **$1,001.34** (start $1,000) | funding $12.41 | fees $1.99 | annualised 1.6%
+- Drawdown from start -0.13% (stop at 5%) -> ok
+- Actions this run: none
 
 | coin | qty | entry spot | mark spot | entry perp | mark perp | funding | f30 at entry |
 |---|---|---|---|---|---|---|---|
-| FIGHT_USDT | 4419.3426 | 0.037713 | 0.0375911 | 0.037742 | 0.037743 | $0.00 | 8.87% |
-| POWER_USDT | 1521.0976 | 0.10957 | 0.109221 | 0.1094 | 0.10941 | $0.00 | 4.43% |
-| PIEVERSE_USDT | 34.0563 | 4.89386 | 4.8818 | 4.8958 | 4.8962 | $0.00 | 3.54% |
+| FIGHT_USDT | 4419.3426 | 0.037713 | 0.040847 | 0.037742 | 0.040976 | $0.98 | 8.87% |
+| POWER_USDT | 1521.0976 | 0.10957 | 0.11557 | 0.1094 | 0.11588 | $0.16 | 4.43% |
+| PIEVERSE_USDT | 34.0563 | 4.89386 | 4.82922 | 4.8958 | 4.8458 | $0.68 | 3.54% |
 
 Recent log:
 
