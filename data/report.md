@@ -1,6 +1,6 @@
 # Combinatorial arbitrage report — verdict: **PASS**
 
-Collected 39.63 days. Episodes 5189, qualifying 36 across 20 events; qualifying profit $852.51 (~$150.6/week).
+Collected 39.91 days. Episodes 5195, qualifying 36 across 20 events; qualifying profit $852.51 (~$149.52/week).
 
 Median time seen open (all episodes): 2.81 s; share lasting >= 10 s: 0.402. In-play at start: 0.62.
 
@@ -13,11 +13,11 @@ Median time seen open (all episodes): 2.81 s; share lasting >= 10 s: 0.402. In-p
 
 | Kind | Episodes | Qualifying | Qualifying profit |
 |---|---|---|---|
-| series | 264 | 13 | $485.89 |
+| series | 265 | 13 | $485.89 |
 | total | 983 | 13 | $255.69 |
-| margin | 2046 | 9 | $109.50 |
-| hit_up | 1488 | 1 | $1.43 |
-| hit_dn | 408 | 0 | $0.00 |
+| margin | 2049 | 9 | $109.50 |
+| hit_up | 1489 | 1 | $1.43 |
+| hit_dn | 409 | 0 | $0.00 |
 
 ## Largest qualifying episodes
 
