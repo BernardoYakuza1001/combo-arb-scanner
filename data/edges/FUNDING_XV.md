@@ -1,39 +1,39 @@
-# Cross-venue perp funding — 2026-12-22 19:38 UTC
+# Cross-venue perp funding — 2026-12-23 01:45 UTC
 
 Short the perp on the high-funding venue, long the same coin's perp on the low one. Price-neutral; earns the funding difference.
 Net = funding over 7 days minus taker fees for open+close on both legs. 'Past 7d APR' = what the same pair actually paid over the last week.
 
 | Coin | Short on | Long on | Live APR | Past 7d APR | Net 7d (live) | Net 7d (past) | Price gap | Intervals h |
 |---|---|---|---|---|---|---|---|---|
-| INIT | gate | hl | 3454% | 783% | 66.04% | 14.83% | -1.80% | 4/1 |
-| FIGHT | kucoin | mexc | 1370% | 397% | 26.11% | 7.45% | +2.11% | 1/4 |
-| JELLYJELLY | kucoin | gate | 1295% | 330% | 24.61% | 6.12% | +1.22% | 4/4 |
-| XVG | kucoin | mexc | 1168% | 203% | 22.24% | 3.72% | +1.52% | 8/8 |
-| SQQQ | gate | mexc | 971% | 60% | 18.49% | 1.02% | +0.22% | 8/8 |
-| NES | gate | mexc | 969% | 338% | 18.44% | 6.34% | -1.06% | 4/4 |
-| EDU | kucoin | mexc | 876% | 116% | 16.65% | 2.07% | +1.58% | 8/8 |
-| DOLO | kucoin | mexc | 762% | 43% | 14.45% | 0.66% | -0.57% | 4/4 |
-| A | gate | kucoin | 750% | 1% | 14.16% | -0.20% | +0.68% | 4/4 |
-| AIO | mexc | kucoin | 725% | 139% | 13.75% | 2.50% | +0.44% | 4/4 |
-| SKYAI | mexc | kucoin | 628% | 29% | 11.89% | 0.40% | +0.42% | 4/4 |
-| BTW | gate | kucoin | 607% | 444% | 11.42% | 8.29% | -1.14% | 4/1 |
-| BR | kucoin | gate | 598% | 181% | 11.25% | 3.24% | +1.36% | 4/4 |
-| GTC | kucoin | mexc | 594% | 136% | 11.23% | 2.45% | +0.80% | 4/4 |
-| TAC | mexc | kucoin | 558% | 251% | 10.53% | 4.65% | +2.61% | 4/4 |
-| EVAA | kucoin | mexc | 544% | 51% | 10.26% | 0.81% | +0.07% | 4/4 |
-| ZHIPUHKD | bitget | gate | 526% | 41% | 9.87% | 0.57% | +0.58% | 8/8 |
-| APR | mexc | kucoin | 480% | 59% | 9.04% | 0.97% | +2.29% | 4/4 |
-| CROSS | bitget | gate | 478% | 11% | 8.94% | -0.01% | -0.12% | 4/4 |
-| 2Z | kucoin | mexc | 461% | 122% | 8.69% | 2.18% | +0.22% | 4/4 |
-| BMT | kucoin | mexc | 431% | 11% | 8.11% | 0.05% | +0.26% | 4/4 |
-| GRVT | kucoin | gate | 429% | 99% | 8.00% | 1.67% | +0.47% | 4/4 |
-| MIRA | kucoin | gate | 410% | 115% | 7.64% | 1.99% | +0.51% | 1/1 |
-| LUMIA | bitget | gate | 388% | 26% | 7.23% | 0.28% | -0.36% | 4/4 |
-| MEME | gate | hl | 378% | 142% | 7.07% | 2.53% | -0.11% | 4/1 |
-| BLESS | kucoin | mexc | 359% | 71% | 6.72% | 1.20% | +0.86% | 4/4 |
-| CC | hl | gate | 352% | -6% | 6.57% | -0.31% | +0.09% | 1/4 |
-| BWET | bitget | gate | 339% | -9% | 6.27% | -0.38% | -0.29% | 8/8 |
-| TRIA | mexc | kucoin | 322% | 145% | 6.02% | 2.62% | +0.89% | 4/4 |
-| KAT | kucoin | mexc | 303% | 141% | 5.65% | 2.54% | +0.22% | 1/1 |
+| INIT | bitget | kucoin | 2341% | -477% | 44.66% | -9.38% | -2.23% | 1/4 |
+| DOLO | kucoin | mexc | 1302% | 92% | 24.80% | 1.60% | +0.83% | 4/4 |
+| SQQQ | gate | mexc | 1009% | 105% | 19.22% | 1.88% | -0.12% | 8/8 |
+| SOPH | kucoin | hl | 991% | 308% | 18.79% | 5.70% | +3.00% | 4/1 |
+| FIGHT | kucoin | mexc | 925% | 442% | 17.59% | 8.32% | +0.33% | 1/4 |
+| MIRA | kucoin | bitget | 674% | 104% | 12.68% | 1.76% | +0.24% | 1/1 |
+| A | mexc | kucoin | 594% | 34% | 11.23% | 0.48% | +0.22% | 4/4 |
+| TAC | mexc | kucoin | 583% | 277% | 11.02% | 5.15% | +1.40% | 4/4 |
+| ZCSH | bitget | gate | 577% | 10% | 10.84% | -0.03% | -0.63% | 8/8 |
+| KNC | bitget | gate | 537% | -2% | 10.07% | -0.25% | -0.62% | 8/8 |
+| TOWNS | mexc | kucoin | 526% | 44% | 9.92% | 0.69% | +0.26% | 4/4 |
+| SKYAI | mexc | kucoin | 496% | 51% | 9.35% | 0.81% | +1.01% | 4/4 |
+| BWET | mexc | gate | 476% | -53% | 8.99% | -1.15% | -0.20% | 8/8 |
+| BICO | bitget | gate | 462% | 1% | 8.65% | -0.21% | +0.00% | 8/8 |
+| APR | mexc | kucoin | 450% | 83% | 8.48% | 1.44% | +1.24% | 4/4 |
+| BTW | gate | kucoin | 435% | 424% | 8.12% | 7.92% | -1.47% | 4/1 |
+| CROSS | bitget | gate | 385% | 31% | 7.17% | 0.38% | -0.13% | 4/4 |
+| BLESS | kucoin | mexc | 378% | 90% | 7.08% | 1.56% | +0.88% | 4/4 |
+| COTI | mexc | gate | 371% | -11% | 6.97% | -0.34% | -0.41% | 4/4 |
+| O | mexc | kucoin | 363% | -321% | 6.80% | -6.32% | -0.14% | 4/1 |
+| CYPH | gate | bitget | 359% | 3% | 6.66% | -0.16% | +1.52% | 8/8 |
+| AIO | mexc | kucoin | 351% | 154% | 6.57% | 2.79% | +0.73% | 4/4 |
+| DATA | bitget | gate | 347% | -3% | 6.43% | -0.28% | +0.51% | 4/4 |
+| DOS | gate | kucoin | 345% | 56% | 6.40% | 0.85% | +1.17% | 4/4 |
+| XEC | kucoin | mexc | 330% | -75% | 6.17% | -1.59% | -1.20% | 4/4 |
+| TRIA | mexc | kucoin | 329% | 167% | 6.14% | 3.04% | +0.83% | 4/4 |
+| GTC | kucoin | mexc | 310% | 158% | 5.78% | 2.88% | -0.61% | 4/4 |
+| COPPER | kucoin | mexc | 308% | 7% | 5.75% | -0.02% | +1.11% | 4/4 |
+| JCT | kucoin | gate | 309% | 85% | 5.71% | 1.41% | +0.42% | 4/4 |
+| CKB | kucoin | gate | 301% | 45% | 5.55% | 0.65% | -0.54% | 8/8 |
 
-Both live and past-week net > 0.5%/week: 23 pairs: INIT (gate/hl), FIGHT (kucoin/mexc), JELLYJELLY (kucoin/gate), XVG (kucoin/mexc), SQQQ (gate/mexc), NES (gate/mexc), EDU (kucoin/mexc), DOLO (kucoin/mexc), AIO (mexc/kucoin), BTW (gate/kucoin), BR (kucoin/gate), GTC (kucoin/mexc), TAC (mexc/kucoin), EVAA (kucoin/mexc), ZHIPUHKD (bitget/gate), APR (mexc/kucoin), 2Z (kucoin/mexc), GRVT (kucoin/gate), MIRA (kucoin/gate), MEME (gate/hl), BLESS (kucoin/mexc), TRIA (mexc/kucoin), KAT (kucoin/mexc)
+Both live and past-week net > 0.5%/week: 17 pairs: DOLO (kucoin/mexc), SQQQ (gate/mexc), SOPH (kucoin/hl), FIGHT (kucoin/mexc), MIRA (kucoin/bitget), TAC (mexc/kucoin), TOWNS (mexc/kucoin), SKYAI (mexc/kucoin), APR (mexc/kucoin), BTW (gate/kucoin), BLESS (kucoin/mexc), AIO (mexc/kucoin), DOS (gate/kucoin), TRIA (mexc/kucoin), GTC (kucoin/mexc), JCT (kucoin/gate), CKB (kucoin/gate)
