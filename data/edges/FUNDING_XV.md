@@ -1,39 +1,39 @@
-# Cross-venue perp funding — 2026-12-23 19:18 UTC
+# Cross-venue perp funding — 2026-12-24 01:55 UTC
 
 Short the perp on the high-funding venue, long the same coin's perp on the low one. Price-neutral; earns the funding difference.
 Net = funding over 7 days minus taker fees for open+close on both legs. 'Past 7d APR' = what the same pair actually paid over the last week.
 
 | Coin | Short on | Long on | Live APR | Past 7d APR | Net 7d (live) | Net 7d (past) | Price gap | Intervals h |
 |---|---|---|---|---|---|---|---|---|
-| DOLO | kucoin | mexc | 1928% | 135% | 36.82% | 2.42% | +0.80% | 4/4 |
-| DIA | mexc | gate | 1566% | -11% | 29.89% | -0.34% | +0.11% | 1/1 |
-| A | mexc | kucoin | 725% | 89% | 13.74% | 1.55% | +2.67% | 4/4 |
-| TLM | bitget | mexc | 617% | 9% | 11.67% | 0.01% | -0.13% | 4/4 |
-| FIGHT | kucoin | mexc | 536% | 499% | 10.11% | 9.40% | +1.04% | 1/4 |
-| VELVET | kucoin | gate | 510% | 28% | 9.57% | 0.33% | +0.25% | 4/4 |
-| RECALL | mexc | gate | 470% | 64% | 8.87% | 1.09% | +0.07% | 4/4 |
-| ZHIPUHKD | gate | bitget | 465% | -72% | 8.69% | -1.61% | -0.19% | 8/8 |
-| ARC | kucoin | gate | 459% | 43% | 8.59% | 0.61% | -0.45% | 4/4 |
-| JCT | kucoin | mexc | 451% | 114% | 8.49% | 2.02% | +0.55% | 4/4 |
-| PYBOBO | kucoin | mexc | 439% | 15% | 8.26% | 0.12% | +1.13% | 4/4 |
-| ZEST | kucoin | mexc | 419% | 125% | 7.87% | 2.23% | +0.40% | 4/4 |
-| MIRA | kucoin | gate | 418% | 145% | 7.80% | 2.56% | -0.04% | 1/1 |
-| INIT | kucoin | mexc | 402% | 262% | 7.55% | 4.86% | +0.10% | 4/4 |
-| TAC | mexc | kucoin | 400% | 309% | 7.52% | 5.76% | +0.54% | 4/4 |
-| GRIFFAIN | kucoin | mexc | 383% | -95% | 7.18% | -1.97% | +1.40% | 4/4 |
-| TRADOOR | kucoin | mexc | 379% | -7% | 7.11% | -0.29% | +0.62% | 4/4 |
-| TOWNS | kucoin | mexc | 362% | -40% | 6.79% | -0.93% | +0.53% | 4/4 |
-| CLO | kucoin | gate | 365% | 45% | 6.78% | 0.65% | -0.57% | 4/8 |
-| LAB | kucoin | gate | 363% | 71% | 6.74% | 1.14% | +0.99% | 4/4 |
-| 2Z | kucoin | mexc | 360% | 165% | 6.74% | 3.01% | -1.84% | 4/4 |
-| PROM | kucoin | mexc | 357% | 211% | 6.69% | 3.89% | +0.45% | 4/4 |
-| GIGGLE | kucoin | gate | 357% | 64% | 6.62% | 1.01% | +0.11% | 4/4 |
-| ANUU | gate | mexc | 351% | 153% | 6.60% | 2.79% | -1.24% | 8/8 |
-| ELSA | bitget | kucoin | 353% | 29% | 6.53% | 0.32% | +0.28% | 4/4 |
-| ARIA | kucoin | mexc | 319% | 293% | 5.96% | 5.45% | +0.04% | 4/4 |
-| EDU | kucoin | mexc | 312% | 145% | 5.82% | 2.63% | +1.08% | 8/8 |
-| CYS | kucoin | gate | 312% | 50% | 5.76% | 0.73% | +0.00% | 4/4 |
-| NAORIS | mexc | kucoin | 292% | 70% | 5.44% | 1.19% | +2.18% | 4/4 |
-| CLANKER | mexc | kucoin | 280% | 249% | 5.20% | 4.62% | +0.23% | 4/4 |
+| DIA | mexc | gate | 2389% | 19% | 45.68% | 0.23% | -0.49% | 1/1 |
+| BWET | mexc | bitget | 1488% | -4% | 28.38% | -0.24% | -0.12% | 8/8 |
+| GPRO | gate | kucoin | 1135% | 39% | 21.54% | 0.52% | +0.60% | 8/8 |
+| AXIS | gate | mexc | 1048% | 108% | 19.96% | 1.93% | +0.12% | 4/4 |
+| KOMA | mexc | kucoin | 882% | 193% | 16.76% | 3.55% | +1.13% | 4/4 |
+| CRML | gate | bitget | 647% | 28% | 12.18% | 0.31% | +0.36% | 8/8 |
+| BTW | kucoin | gate | 625% | -349% | 11.76% | -6.91% | +1.27% | 1/4 |
+| CYS | kucoin | gate | 580% | 68% | 10.90% | 1.08% | +1.03% | 4/4 |
+| CLANKER | mexc | kucoin | 573% | 268% | 10.83% | 4.97% | -0.58% | 4/4 |
+| ANUU | gate | mexc | 556% | 156% | 10.52% | 2.85% | -1.31% | 8/8 |
+| ZHIPUHKD | gate | bitget | 540% | -45% | 10.14% | -1.08% | -1.29% | 8/8 |
+| BROCCOLIF3B | gate | mexc | 531% | 34% | 10.04% | 0.52% | +0.56% | 8/4 |
+| A | mexc | kucoin | 525% | 118% | 9.90% | 2.11% | +0.40% | 4/4 |
+| TAC | mexc | kucoin | 481% | 334% | 9.07% | 6.24% | +0.26% | 4/4 |
+| SOPH | kucoin | hl | 462% | 356% | 8.66% | 6.62% | +0.87% | 4/1 |
+| POWER | kucoin | gate | 449% | 111% | 8.39% | 1.91% | +0.39% | 4/8 |
+| CELR | kucoin | mexc | 418% | 268% | 7.86% | 4.98% | +0.52% | 8/8 |
+| W | gate | mexc | 350% | -11% | 6.56% | -0.36% | +0.13% | 4/4 |
+| PROM | kucoin | mexc | 339% | 227% | 6.34% | 4.19% | -0.10% | 4/4 |
+| HANA | kucoin | gate | 341% | -51% | 6.33% | -1.20% | +0.00% | 4/8 |
+| LGELECTRONICS | gate | mexc | 332% | 29% | 6.23% | 0.42% | -1.37% | 4/4 |
+| EWZS | gate | mexc | 324% | 132% | 6.07% | 2.39% | -0.49% | 8/8 |
+| LUMIA | bitget | gate | 317% | 28% | 5.86% | 0.33% | -0.27% | 4/4 |
+| 2Z | kucoin | mexc | 313% | 181% | 5.85% | 3.31% | -1.76% | 4/4 |
+| FIGHT | kucoin | bitget | 316% | 527% | 5.83% | 9.87% | +1.21% | 1/4 |
+| NOT | kucoin | gate | 301% | 131% | 5.55% | 2.30% | +0.39% | 4/4 |
+| IRYS | kucoin | mexc | 297% | 44% | 5.54% | 0.68% | +0.50% | 4/4 |
+| TLM | gate | mexc | 294% | 66% | 5.49% | 1.13% | -0.11% | 8/4 |
+| DATA | bitget | mexc | 292% | 27% | 5.43% | 0.36% | +0.03% | 4/4 |
+| FHE | kucoin | mexc | 289% | 26% | 5.38% | 0.33% | +0.42% | 4/4 |
 
-Both live and past-week net > 0.5%/week: 21 pairs: DOLO (kucoin/mexc), A (mexc/kucoin), FIGHT (kucoin/mexc), RECALL (mexc/gate), ARC (kucoin/gate), JCT (kucoin/mexc), ZEST (kucoin/mexc), MIRA (kucoin/gate), INIT (kucoin/mexc), TAC (mexc/kucoin), CLO (kucoin/gate), LAB (kucoin/gate), 2Z (kucoin/mexc), PROM (kucoin/mexc), GIGGLE (kucoin/gate), ANUU (gate/mexc), ARIA (kucoin/mexc), EDU (kucoin/mexc), CYS (kucoin/gate), NAORIS (mexc/kucoin), CLANKER (mexc/kucoin)
+Both live and past-week net > 0.5%/week: 19 pairs: GPRO (gate/kucoin), AXIS (gate/mexc), KOMA (mexc/kucoin), CYS (kucoin/gate), CLANKER (mexc/kucoin), ANUU (gate/mexc), BROCCOLIF3B (gate/mexc), A (mexc/kucoin), TAC (mexc/kucoin), SOPH (kucoin/hl), POWER (kucoin/gate), CELR (kucoin/mexc), PROM (kucoin/mexc), EWZS (gate/mexc), 2Z (kucoin/mexc), FIGHT (kucoin/bitget), NOT (kucoin/gate), IRYS (kucoin/mexc), TLM (gate/mexc)
