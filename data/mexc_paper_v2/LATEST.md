@@ -1,14 +1,14 @@
-# MEXC paper carry v2 — 2026-12-24 15:45 UTC (day 41.0)
+# MEXC paper carry v2 — 2026-12-25 15:48 UTC (day 42.0)
 
-- Equity **$1,007.70** (start $1,000) | funding $16.94 | fees $1.55 | annualised 6.9%
-- Drawdown from start -0.77% (stop at 5%) -> ok
+- Equity **$1,008.68** (start $1,000) | funding $17.54 | fees $1.55 | annualised 7.5%
+- Drawdown from start -0.87% (stop at 5%) -> ok
 - Actions this run: none
 
 | coin | qty | entry spot | mark spot | entry perp | mark perp | funding | f30 at entry |
 |---|---|---|---|---|---|---|---|
-| BROCCOLIF3B_USDT | 34566.2577 | 0.00482166 | 0.00386817 | 0.004778 | 0.00393 | $7.39 | 8.32% |
-| BULLA_USDT | 26883.3063 | 0.00619963 | 0.005201 | 0.006196 | 0.005222 | $2.21 | 31.78% |
-| FIGHT_USDT | 4425.0920 | 0.037664 | 0.024835 | 0.037736 | 0.024856 | $2.36 | 8.87% |
+| BROCCOLIF3B_USDT | 34566.2577 | 0.00482166 | 0.00382085 | 0.004778 | 0.003864 | $7.62 | 8.32% |
+| BULLA_USDT | 26883.3063 | 0.00619963 | 0.005104 | 0.006196 | 0.005129 | $2.51 | 31.78% |
+| FIGHT_USDT | 4425.0920 | 0.037664 | 0.022748 | 0.037736 | 0.022805 | $2.43 | 8.87% |
 
 Recent log:
 
