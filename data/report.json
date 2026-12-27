@@ -1,22 +1,22 @@
 {
- "days": 43.57,
- "episodes": 5386,
+ "days": 43.9,
+ "episodes": 5390,
  "qualifying": 37,
  "qualifying_events": 21,
  "qualifying_profit_usd": 857.35,
- "weekly_profit_usd": 137.74,
- "median_seen_s_all": 2.185,
+ "weekly_profit_usd": 136.71,
+ "median_seen_s_all": 2.175,
  "share_seen_ge_min": 0.396,
  "median_edge_all": 0.003821700000000039,
  "in_play_share": 0.631,
  "by_kind": {
   "series": {
-   "episodes": 279,
+   "episodes": 280,
    "qualifying": 13,
    "profit_q": 485.88761872818736
   },
   "total": {
-   "episodes": 1009,
+   "episodes": 1012,
    "qualifying": 14,
    "profit_q": 260.5272418549997
   },
