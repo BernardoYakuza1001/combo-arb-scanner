@@ -1,39 +1,39 @@
-# Cross-venue perp funding — 2026-12-28 01:42 UTC
+# Cross-venue perp funding — 2026-12-28 12:28 UTC
 
 Short the perp on the high-funding venue, long the same coin's perp on the low one. Price-neutral; earns the funding difference.
 Net = funding over 7 days minus taker fees for open+close on both legs. 'Past 7d APR' = what the same pair actually paid over the last week.
 
 | Coin | Short on | Long on | Live APR | Past 7d APR | Net 7d (live) | Net 7d (past) | Price gap | Intervals h |
 |---|---|---|---|---|---|---|---|---|
-| PYBOBO | kucoin | mexc | 1554% | -385% | 29.64% | -7.55% | +1.85% | 4/4 |
-| SAHARA | kucoin | gate | 1513% | 34% | 28.79% | 0.42% | +0.68% | 4/1 |
-| THE | gate | bitget | 1340% | 12% | 25.49% | 0.01% | +0.04% | 4/4 |
-| CROSS | gate | bitget | 1067% | -89% | 20.24% | -1.93% | +0.20% | 4/4 |
-| SKDD | bitget | mexc | 908% | 49% | 17.25% | 0.77% | +0.37% | 8/1 |
-| M | kucoin | mexc | 843% | 96% | 16.01% | 1.69% | +1.02% | 4/4 |
-| RUNE | kucoin | gate | 650% | 102% | 12.24% | 1.73% | -0.82% | 8/8 |
-| NVD | bitget | mexc | 640% | 182% | 12.12% | 3.33% | +1.12% | 8/1 |
-| HYPER | kucoin | hl | 618% | 8% | 11.64% | -0.05% | +0.67% | 4/1 |
-| CVC | kucoin | gate | 595% | 132% | 11.19% | 2.32% | -0.11% | 4/4 |
-| VTHO | bitget | gate | 593% | 5% | 11.15% | -0.13% | -0.07% | 4/4 |
-| ID | bitget | gate | 523% | 19% | 9.81% | 0.15% | +0.00% | 4/4 |
-| BTW | kucoin | gate | 507% | -22% | 9.50% | -0.65% | +1.33% | 1/4 |
-| MAGMA | mexc | kucoin | 473% | 93% | 8.90% | 1.62% | +1.10% | 4/4 |
-| STAR | mexc | kucoin | 409% | 109% | 7.68% | 1.94% | +0.75% | 4/4 |
-| HANA | kucoin | gate | 400% | 101% | 7.45% | 1.71% | +0.14% | 4/8 |
-| SOXS | bitget | mexc | 346% | 13% | 6.48% | 0.09% | +0.28% | 8/1 |
-| DYM | bitget | mexc | 342% | 111% | 6.40% | 1.97% | -0.30% | 4/1 |
-| MOVE | kucoin | gate | 344% | 94% | 6.38% | 1.57% | +0.23% | 1/1 |
-| MOODENG | hl | kucoin | 334% | -49% | 6.19% | -1.15% | -0.02% | 1/4 |
-| ESP | kucoin | gate | 317% | 65% | 5.87% | 1.02% | -1.34% | 4/8 |
-| O | gate | mexc | 306% | -20% | 5.73% | -0.52% | -0.12% | 4/4 |
-| INX | gate | kucoin | 301% | -16% | 5.54% | -0.53% | +0.39% | 4/4 |
-| COPPER | kucoin | mexc | 297% | 108% | 5.54% | 1.90% | -0.13% | 4/4 |
-| CRML | bitget | gate | 299% | -23% | 5.52% | -0.67% | -0.09% | 8/8 |
-| ZIL | bitget | mexc | 294% | 3% | 5.47% | -0.11% | -0.09% | 4/4 |
-| CFG | kucoin | mexc | 291% | 115% | 5.42% | 2.04% | +0.05% | 4/4 |
-| POWR | kucoin | gate | 293% | 65% | 5.41% | 1.03% | -0.22% | 4/4 |
-| KAITO | gate | kucoin | 279% | -34% | 5.13% | -0.87% | -0.09% | 4/4 |
-| LGELECTRONICS | gate | mexc | 272% | 46% | 5.08% | 0.75% | +0.82% | 4/4 |
+| NVD | bitget | mexc | 2021% | 266% | 38.60% | 4.94% | +2.51% | 8/1 |
+| HOLO | kucoin | gate | 1840% | 98% | 35.06% | 1.65% | +0.24% | 4/4 |
+| KORU | bitget | mexc | 1120% | 76% | 21.32% | 1.30% | +1.22% | 8/1 |
+| ANDD | bitget | gate | 1045% | 30% | 19.83% | 0.35% | -0.71% | 8/8 |
+| PYBOBO | kucoin | mexc | 1007% | -255% | 19.15% | -5.05% | +1.06% | 4/4 |
+| SAMSUNG | gate | kucoin | 812% | 39% | 15.36% | 0.54% | +0.93% | 4/4 |
+| SKDD | gate | mexc | 785% | 119% | 14.91% | 2.14% | -0.46% | 1/1 |
+| HYPER | kucoin | hl | 776% | 39% | 14.67% | 0.54% | -0.21% | 4/1 |
+| ID | kucoin | gate | 694% | 74% | 13.08% | 1.20% | -0.42% | 4/4 |
+| EWZS | bitget | mexc | 653% | 62% | 12.36% | 1.02% | -0.31% | 8/8 |
+| DAMD | bitget | mexc | 614% | 129% | 11.61% | 2.31% | +0.00% | 8/8 |
+| MAGMA | mexc | kucoin | 524% | 122% | 9.88% | 2.18% | +0.90% | 4/4 |
+| ARIA | kucoin | gate | 524% | 232% | 9.83% | 4.24% | +0.72% | 4/4 |
+| NVDL | bitget | mexc | 456% | 31% | 8.59% | 0.44% | +0.45% | 8/1 |
+| SAHARA | kucoin | gate | 436% | 57% | 8.15% | 0.87% | +0.46% | 4/1 |
+| W | kucoin | gate | 430% | 18% | 8.02% | 0.13% | -0.65% | 4/4 |
+| THE | kucoin | mexc | 408% | 33% | 7.66% | 0.48% | +0.60% | 4/4 |
+| TBT | gate | mexc | 384% | -23% | 7.22% | -0.59% | +0.13% | 8/8 |
+| AIGENSYN | kucoin | gate | 372% | 93% | 6.91% | 1.56% | -0.26% | 4/4 |
+| DYM | bitget | gate | 369% | -0% | 6.85% | -0.22% | +0.00% | 4/4 |
+| BTW | kucoin | gate | 351% | -108% | 6.51% | -2.29% | +1.35% | 1/4 |
+| M | kucoin | mexc | 339% | 130% | 6.35% | 2.33% | +0.79% | 4/4 |
+| MOODENG | kucoin | hl | 296% | 54% | 5.46% | 0.83% | -0.05% | 4/1 |
+| BARD | kucoin | gate | 288% | 72% | 5.30% | 1.16% | +0.45% | 4/4 |
+| MIRA | kucoin | gate | 269% | 109% | 4.93% | 1.88% | -0.46% | 4/4 |
+| TRADOOR | kucoin | mexc | 265% | 58% | 4.92% | 0.95% | +0.43% | 4/4 |
+| CRO | gate | mexc | 259% | 74% | 4.83% | 1.27% | -0.10% | 8/8 |
+| RUNE | hl | mexc | 249% | -67% | 4.64% | -1.41% | +0.81% | 1/8 |
+| CAP | mexc | kucoin | 239% | 107% | 4.43% | 1.90% | +1.08% | 4/4 |
+| SIREN | kucoin | gate | 241% | -39% | 4.40% | -0.97% | +0.89% | 4/4 |
 
-Both live and past-week net > 0.5%/week: 15 pairs: SKDD (bitget/mexc), M (kucoin/mexc), RUNE (kucoin/gate), NVD (bitget/mexc), CVC (kucoin/gate), MAGMA (mexc/kucoin), STAR (mexc/kucoin), HANA (kucoin/gate), DYM (bitget/mexc), MOVE (kucoin/gate), ESP (kucoin/gate), COPPER (kucoin/mexc), CFG (kucoin/mexc), POWR (kucoin/gate), LGELECTRONICS (gate/mexc)
+Both live and past-week net > 0.5%/week: 20 pairs: NVD (bitget/mexc), HOLO (kucoin/gate), KORU (bitget/mexc), SAMSUNG (gate/kucoin), SKDD (gate/mexc), HYPER (kucoin/hl), ID (kucoin/gate), EWZS (bitget/mexc), DAMD (bitget/mexc), MAGMA (mexc/kucoin), ARIA (kucoin/gate), SAHARA (kucoin/gate), AIGENSYN (kucoin/gate), M (kucoin/mexc), MOODENG (kucoin/hl), BARD (kucoin/gate), MIRA (kucoin/gate), TRADOOR (kucoin/mexc), CRO (gate/mexc), CAP (mexc/kucoin)
