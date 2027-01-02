@@ -1,4 +1,4 @@
-# PMMM paper run — 2027-01-02 05:40 UTC, 4.92 h
+# PMMM paper run — 2027-01-02 05:40 UTC, 5.00 h
 
 0 markets, $200 each ($0 total), quotes at 75% of max spread.
 
